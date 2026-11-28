@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-28",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään uutisissa käsitellään muun muassa metsästykseen liittyviä oivalluksia ja käytännön kokemuksia peurojen metsästyksestä, henkilökohtaisia veitsivalintoja jokapäiväiseen käyttöön sekä susikannan säätelyyn liittyviä kysymyksiä Ruotsissa.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Metsästystyyleillä voi olla merkittävä rooli pokaalipeurojen saalistamisessa, ja artikkeli käsittelee, kuinka kirjailija on hyväksynyt oman roolinsa perinteisenä metsästäjänä. <a href=\"https://www.outdoorlife.com/hunting/im-not-a-trophy-deer-hunter/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Peurametsästyksessä käytettävät ajotaktiikat vaativat mukautuksia, mikäli metsästäjä haluaa saavuttaa menestystä suurten hirvieläinten kanssa. <a href=\"https://www.outdoorlife.com/hunting/old-school-whitetail-wisdom-deer-drives/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Kymmenen vuoden veitsien keräilyn jälkeen artikkelin kirjoittaja paljastaa, mitkä veitset ovat päässeet jokapäiväiseen käyttöönsä. <a href=\"https://www.outdoorlife.com/gear/my-favorite-edc-knives/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Michiganissa paikallinen metsästäjä kertoo, kuinka hän onnistui ampumaan ennätyskokoisen valkohäntäpeuran vaikeapääsyisessä suoalueessa, jonne suurin osa metsästäjistä ei yleensä eksy. <a href=\"https://www.outdoorlife.com/hunting/old-school-whitetail-wisdom-hunting-swamp-bucks/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Ruotsissa EU-komissio haluaa selvityksen siitä, miksi susikannan viitearvo on asetettu 220 yksilöön, kun se aiemmin oli 300. <a href=\"https://www.jaktojagare.se/kategorier/nyheter/eu-kommissionen-vill-veta-varfor-220-vargar-racker/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 5,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1822,
+  "output_tokens": 464,
+  "sources": [
+    {
+      "title": "Hunters Who Always Tag Giant Bucks Have One Thing in Common — and I Don’t Have It",
+      "url": "https://www.outdoorlife.com/hunting/im-not-a-trophy-deer-hunter/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "The Best Black Friday Saddle Hunting Deals",
+      "url": "https://www.outdoorlife.com/gear/black-friday-saddle-hunting-deals/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Old-School Whitetail Wisdom for Successful Deer Drives",
+      "url": "https://www.outdoorlife.com/hunting/old-school-whitetail-wisdom-deer-drives/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Barry Blanchard on His Many Lives, and the Tension Between Climbing and Family",
+      "url": "https://explorersweb.com/barry-blanchard-on-his-many-lives-and-the-tension-between-climbing-and-family/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "The Best Black Friday Bass Fishing Deals",
+      "url": "https://www.outdoorlife.com/gear/best-bass-fishing-black-friday-deals/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "After a Decade of Knife Collecting, These Are the Blades I Actually Carry",
+      "url": "https://www.outdoorlife.com/gear/my-favorite-edc-knives/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Black Friday Handgun Deals: 1911, 2011, H&K, Revolvers, and Much More",
+      "url": "https://www.outdoorlife.com/guns/black-friday-handgun-deals-2026/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "The Story of the Mickey Buck, Michigan’s State-Record Nontypical Swamp Buck",
+      "url": "https://www.outdoorlife.com/hunting/old-school-whitetail-wisdom-hunting-swamp-bucks/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "EU-kommissionen vill veta varför 220 vargar räcker",
+      "url": "https://www.jaktojagare.se/kategorier/nyheter/eu-kommissionen-vill-veta-varfor-220-vargar-racker/",
+      "source_name": "Jakt & Jägare"
+    },
+    {
+      "title": "This Handgun Is Responsible for the .22 LR Shortage, and It’s On Sale for Black Friday",
+      "url": "https://www.outdoorlife.com/guns/tx-22-black-friday-deal/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Save 30% on Tackle Bags and Gun Cases at Evolution Outdoor",
+      "url": "https://www.outdoorlife.com/gear/tackle-bags-and-gun-cases-evolution-outdoor-black-friday/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "10 Bass Pro Shops Black Friday Deals on Gear We’ve Actually Tested and Recommend",
+      "url": "https://www.outdoorlife.com/gear/bass-pro-shops-black-friday-deals-2026/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": []
+}
