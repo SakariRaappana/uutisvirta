@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-29",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään keskitytään metsästyksen ja varusteiden maailmaan, olipa kyseessä sitten fasaanin, oravan tai peuran metsästys. Lisäksi käsitellään historian tärkeimpiä patruunoita ja nautitaan kalastuksesta kiitospäivän hengessä.</p>\n<h2>Tärkeimmät uutiset</h2>\n<p><em>Ei tärkeitä uutisia tänään.</em></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Luota metsästyskoiraasi ja älä kiirehdi laukauksiesi kanssa. Näitä ja muita vinkkejä fasaaninmetsästykseen tarjoaa Outdoor Life. <a href=\"https://www.outdoorlife.com/hunting/23-pheasant-hunting-tips-and-tactics-to-put-more-roosters-in-your-bag/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Vanhan koulukunnan vinkit auttavat sinua talvisessa oravanmetsästyksessä: suosikkimetsässä saattaa olla enemmän oravia talvella kuin syyskuussa. <a href=\"https://www.outdoorlife.com/hunting/old-school-tactics-winter-squirrels/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Yksinäinen metsästäjä löysi legendaarisen Carrizoksen muulipeurapukin, josta cowboyt olivat puhuneet jo kolme vuotta. <a href=\"https://www.outdoorlife.com/hunting/old-school-mule-deer-hunt/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Outdoor Lifen entinen ammunnan toimittaja kertoo .22 Rimfire -patruunan alkuperästä ja merkityksestä, joka tekee siitä yhden historian tärkeimmistä patruunoista. <a href=\"https://www.outdoorlife.com/guns/origin-story-22-rimfire/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Kiitospäivänä vietettiin aikaa lohenkalastuksessa, joka tuotti 250 paunan saaliin. <a href=\"https://www.outdoorlife.com/fishing/thanksgiving-fishing-trip/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 5,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1751,
+  "output_tokens": 422,
+  "sources": [
+    {
+      "title": "23 Pheasant Hunting Tips and Tactics to Put More Roosters in Your Bag",
+      "url": "https://www.outdoorlife.com/hunting/23-pheasant-hunting-tips-and-tactics-to-put-more-roosters-in-your-bag/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Old-School Tips for Hunting Squirrels in the Snow",
+      "url": "https://www.outdoorlife.com/hunting/old-school-tactics-winter-squirrels/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "I Hunted the Legendary Mule Deer Buck of Carrizos",
+      "url": "https://www.outdoorlife.com/hunting/old-school-mule-deer-hunt/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "The .22 Rimfire Is the Most Important Cartridge Ever Made",
+      "url": "https://www.outdoorlife.com/guns/origin-story-22-rimfire/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Weekend Warm-Up: Adra",
+      "url": "https://explorersweb.com/weekend-warm-up-adra-2/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "We Spent Thanksgiving Floating for Giant King Salmon",
+      "url": "https://www.outdoorlife.com/fishing/thanksgiving-fishing-trip/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": []
+}

@@ -1,0 +1,208 @@
+{
+  "date": "2026-11-29",
+  "stream_slug": "politiikka",
+  "stream_name": "Politiikka",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään uutisissa korostuvat Espanjan vaalit, joissa keskustelua hallitsevat huoli asumisen kohtuuhintaisuudesta ja mahdollinen äärioikeiston nousu hallitukseen. Samanaikaisesti Ranska ja Yhdistynyt kuningaskunta vaativat Palestiinan vaalien järjestämistä alkuvuodesta 2027, ja Sveitsissä kansalaiset äänestävät asevientirajoitusten lieventämisestä. Lisäksi Euroopassa on edetty useissa poliittisissa ja sosiaalisissa kysymyksissä, kuten Saksassa ja Ranskassa.</p>\n<h2>Tärkeimmät uutiset</h2>\n<p>Tänään ei ollut yhtään erityistä syvään analyysiin menevää uutista, joten keskitymme lyhyempiin mainintoihin.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Espanjan vaalit keskittyvät huoliin asumisen kohtuuhintaisuudesta, ja näissä vaaleissa äärioikeiston nousu hallitukseen on mahdollista ensimmäistä kertaa vuosikymmeniin. <a href=\"https://www.france24.com/en/spanish-election-dominated-by-concerns-over-housing-affordability\">Lue lisää</a></li>\n<li>Ranska ja Yhdistynyt kuningaskunta sekä kuusi muuta maata vaativat Palestiinan vaaleja järjestettäväksi alkuvuodesta 2027 sen jälkeen kun marraskuun 28. päivälle suunnitellut vaalit peruutettiin. <a href=\"https://www.rfi.fr/en/international/20261129-france-uk-and-six-other-countries-call-for-palestinian-elections-in-early-2027\">Lue lisää</a></li>\n<li>Sveitsissä äänestetään tänään kansanäänestyksessä asevientirajoitusten lieventämisestä, mikä voi testata maan puolueettomuuden periaatteita. <a href=\"https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports\">Lue lisää</a></li>\n<li>Albaniassa tuhannet mielenosoittajat vaativat pääministeri Edi Raman eroa, mikä johti väkivaltaisuuksiin poliisin ja mielenosoittajien välillä Tiranassa. <a href=\"https://www.france24.com/en/clashes-erupt-in-albania-as-protesters-call-for-pm-edi-rama-to-resign\">Lue lisää</a></li>\n<li>Ranskassa ja muissa Euroopan maissa on huoli lasten kodittomuudesta samalla kun miljoonia asuntoja on tyhjillään, herättäen laajaa keskustelua asumiskriisistä. <a href=\"https://www.rfi.fr/en/france/20261129-france-housing-crisis-we-have-2-000-children-on-the-streets-while-there-are-empty-homes\">Lue lisää</a></li>\n<li>Rodrigo Duterten oikeudenkäynti alkaa Haagissa, jossa entinen Filippiinien presidentti kohta syytteet rikoksista ihmisyyttä vastaan hänen huumesotansa johdosta. <a href=\"https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs\">Lue lisää</a></li>\n<li>Taiwanin hallitseva puolue DPP saavutti parhaimman tuloksensa vuosikymmeneen paikallisvaaleissa, ratkaisun odotetaan herättävän närää Pekingissä. <a href=\"https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china\">Lue lisää</a></li>\n<li>Yhdistyneessä kuningaskunnassa eläkejärjestelmässä tapahtunut kyberhyökkäys pakotti monia verkkopalveluita pois käytöstä, mutta maksujen sanotaan etenevän normaalisti. <a href=\"https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf\">Lue lisää</a></li>\n<li>Rodrigo Duterten oikeudenkäynti Haagissa alkaa maanantaina ja hänestä voi tulla ensimmäinen aasialainen johtaja, joka vastaa rikossyytteisiin ICC:ssä huumesodan johdosta. <a href=\"https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 21,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 3165,
+  "output_tokens": 980,
+  "sources": [
+    {
+      "title": "Spanish election dominated by concerns over housing affordability",
+      "url": "https://www.france24.com/en/spanish-election-dominated-by-concerns-over-housing-affordability",
+      "source_name": "France 24 — Europe"
+    },
+    {
+      "title": "Spanish election dominated by housing issues and potential far-right gains",
+      "url": "https://www.france24.com/en/spanish-election-dominated-by-housing-issues-and-potential-far-right-gains",
+      "source_name": "France 24 — Europe"
+    },
+    {
+      "title": "Why are there so many systems for tracking inequality and deprivation?",
+      "url": "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle"
+    },
+    {
+      "title": "Dakar Biennale sees artists harness 'antifragility' to go from crisis to creation",
+      "url": "https://www.rfi.fr/en/culture/20261129-dakar-biennale-sees-artists-harness-antifragility-to-go-from-crisis-to-creation",
+      "source_name": "RFI English"
+    },
+    {
+      "title": "France, UK and six other countries call for Palestinian elections in early 2027",
+      "url": "https://www.rfi.fr/en/international/20261129-france-uk-and-six-other-countries-call-for-palestinian-elections-in-early-2027",
+      "source_name": "RFI English"
+    },
+    {
+      "title": "Clashes erupt in Albania as protesters call for PM Edi Rama to resign",
+      "url": "https://www.france24.com/en/clashes-erupt-in-albania-as-protesters-call-for-pm-edi-rama-to-resign",
+      "source_name": "France 24 — Europe"
+    },
+    {
+      "title": "Neutral Swiss vote on whether to ease restrictions on arms exports",
+      "url": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports",
+      "source_name": "France 24 — Europe"
+    },
+    {
+      "title": "The week in pictures: Women march against violence, EU talks turn tense and Houthis hit Saudi oil",
+      "url": "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil",
+      "source_name": "France 24 — Europe"
+    },
+    {
+      "title": "Switzerland votes on easing weapons export rules",
+      "url": "https://www.dw.com/en/switzerland-votes-on-easing-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle"
+    },
+    {
+      "title": "The unlikely hobby bringing young people back into nature",
+      "url": "https://www.france24.com/en/europe/20261129-the-unlikely-hobby-bringing-young-people-back-into-nature",
+      "source_name": "France 24 — Europe"
+    },
+    {
+      "title": "Socialist PM Sanchez hoping for election miracle as voting starts in Spain",
+      "url": "https://www.rfi.fr/en/international/20261129-socialist-pm-sanchez-prays-for-election-miracle-as-voting-starts-in-spain",
+      "source_name": "RFI English"
+    },
+    {
+      "title": "Germany news: Leftist BSW rules out limiting ties with far-right AfD",
+      "url": "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle"
+    },
+    {
+      "title": "Housing crisis: 'We have 2,000 children on the streets while homes are empty'",
+      "url": "https://www.rfi.fr/en/france/20261129-france-housing-crisis-we-have-2-000-children-on-the-streets-while-there-are-empty-homes",
+      "source_name": "RFI English"
+    },
+    {
+      "title": "Spain goes to the polls as right-wing bloc eyes victory",
+      "url": "https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle"
+    },
+    {
+      "title": "Spain goes to polls as Sanchez urges high turnout against far right",
+      "url": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
+      "source_name": "France 24 — Europe"
+    },
+    {
+      "title": "How East Germany boosted Vietnam's coffee industry",
+      "url": "https://www.dw.com/en/how-east-germany-boosted-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle"
+    },
+    {
+      "title": "How permanent crisis fuels an appetite for radical change",
+      "url": "https://www.dw.com/en/how-permanent-crisis-fuels-an-appetite-for-radical-change/a-80076740?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle"
+    },
+    {
+      "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+      "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+      "source_name": "The Guardian — World"
+    },
+    {
+      "title": "Bondi beach attack hero receives Australia's civilian bravery award",
+      "url": "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle"
+    },
+    {
+      "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+      "source_name": "The Guardian — World"
+    },
+    {
+      "title": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
+      "url": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle"
+    },
+    {
+      "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+      "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+      "source_name": "The Guardian — World"
+    },
+    {
+      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC News — World"
+    },
+    {
+      "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
+      "url": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle"
+    },
+    {
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC News — World"
+    },
+    {
+      "title": "UK pensions department confirms cyberattack",
+      "url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle"
+    },
+    {
+      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+      "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+      "source_name": "The Guardian — World"
+    },
+    {
+      "title": "Ukraine restricts media outlets from reporting on impact of Russian strikes",
+      "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+      "source_name": "France 24 — Europe"
+    },
+    {
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "source_name": "BBC News — World"
+    },
+    {
+      "title": "More people are using AI to follow the news, but can they trust what it tells them?",
+      "url": "https://www.rfi.fr/en/international/20261128-more-people-turn-to-ai-for-news-but-questions-remain-over-its-reliability",
+      "source_name": "RFI English"
+    },
+    {
+      "title": "Afghanistan: Several killed in blast near middle school",
+      "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle"
+    },
+    {
+      "title": "France protests violence against women and rising cost of living",
+      "url": "https://www.rfi.fr/en/france/20261128-france-protests-violence-against-women-and-cost-of-living",
+      "source_name": "RFI English"
+    },
+    {
+      "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
+      "url": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle"
+    },
+    {
+      "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+      "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+      "source_name": "The Guardian — World"
+    },
+    {
+      "title": "'Betrayal beyond comprehension': Readers react to Sweden's Centre Party U-turn",
+      "url": "https://www.thelocal.se/20261128/betrayal-beyond-comprehension-readers-react-to-swedens-centre-party-u-turn",
+      "source_name": "The Local Sweden"
+    },
+    {
+      "title": "French hard-left leader Mélenchon demands 'overhaul' of German ties",
+      "url": "https://www.rfi.fr/en/france/20261128-french-hard-left-leader-m%C3%A9lenchon-demands-overhaul-of-german-ties",
+      "source_name": "RFI English"
+    },
+    {
+      "title": "'An Affirmation of Our Shared European Values': Lawmakers and Diplomats Light Hanukkah Menorah at EU Parliament Celebration - Combat Antisemitism Movement",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNU52dmZsaHlKejlPbUVfWE1NQWhwb1luT2ZZWXJoMG5mRk1PNHVXQnVYZ1M0XzFXc2ZyREVXMzAzS2RzeE9zY1ZoakthdldfbzUta2pQX1ZSdWtUYXFqOElsbE52c0ZPeEFwNHNWSkJfOXVqMS1qcnRmaTF4QnBVcGtEejNfSi1aMUpmWUprV1JZQV90blVjMzNBWnpHb3cwM1hQZFlaM3RtQlNxdzNfdkhuUzkyWVRmMTlqZXFPQ2tjN3FFajdOcERWeUgySkM0aWZaQlFxdWg3MTh0enBRRHMzMFltVUdPNkpvQzEyNA?oc=5",
+      "source_name": "Google News: European Parliament"
+    },
+    {
+      "title": "Argentina fails to block oil drilling off Falkland Islands",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+      "source_name": "The Guardian — World"
+    },
+    {
+      "title": "Europe must unite or face ‘disappearing', warns former Bank of France chief",
+      "url": "https://www.rfi.fr/en/international/20261128-europe-must-unite-or-face-disappearance-warns-former-bank-of-france-fran%C3%A7ois-villeroy-de-galhau",
+      "source_name": "RFI English"
+    }
+  ],
+  "homepage_candidates": []
+}
