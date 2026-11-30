@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-30",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään esillä ovat useat Cyber Monday -tarjoukset monitoimityökaluista, veitsistä ja metsästysoptiikasta. Lisäksi raportoidaan Säpin muflonikannan tilasta ja perinteisten kaniinimetsästystaktiikoiden toimivuudesta nykypäivänä.</p>\n<h2>Tärkeimmät uutiset</h2>\n<p>Ei syvällistä analyysia tänään.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Leatherman tarjoaa 50% alennuksen bitkittien osalta ja 20% alennuksen suosituimmista monitoimityökaluista Cyber Mondayn kunniaksi. <a href=\"https://www.outdoorlife.com/gear/leatherman-cyber-monday-deals-2026/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Outdoor Life on testannut ja suosittelee kymmentä tarjouksessa olevaa veistä Cyber Mondayna. <a href=\"https://www.outdoorlife.com/gear/cyber-monday-knife-deals-2026/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Käytännön vinkkejä haulikon potkun hallintaan tarjolla – saatavuus myös ennen laukausta. <a href=\"https://www.outdoorlife.com/guns/heres-what-hunters-get-wrong-about-shotgun-recoil/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Kymmenen testattua tuotetta erinomaisilla Cyber Monday -tarjouksilla, jotka kannattaa hyödyntää. <a href=\"https://www.outdoorlife.com/gear/cyber-monday-deals-actually-worth-2026/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Bass Pro Shops tarjoaa parhaita Cyber Monday -tarjouksia metsästysvälineistä, optiikasta ja kalastusvälineistä. <a href=\"https://www.outdoorlife.com/gear/best-bass-pro-shops-cyber-monday-deals-2026/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Säpin muflonikanta on uhattuna ilvesten vuoksi. <a href=\"https://metsastajaliitto.fi/uutiset/sapin-ainutlaatuinen-muflonikanta-vaarassa-kadota-ilveksen-takia\">Lue lisää</a></p>\n</li>\n<li>\n<p>Robby Denning ja Braxton Hamilton keskustelevat ison muulipeuran metsästyksestä: milloin luovuttaa ja milloin jatkaa? <a href=\"https://www.rokslide.com/when-do-you-give-up-on-a-giant-buck-robby-braxtons-stories-from-the-season/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Vanhat kaniinimetsästystaktiikat voivat yhä toimia tehokkaasti, vaikka yksin ja ilman koiraa. <a href=\"https://www.outdoorlife.com/hunting/old-school-rabbit-hunting-tactics/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Ensimmäinen moderni jousimetsästäjä kertoo kokemuksestaan merkitä aavikkoisoille jousella. <a href=\"https://www.outdoorlife.com/hunting/bowhunting-desert-bighorn-sheep/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Viime hetken Black Friday -tarjoukset lämpötähtäimistä AGM:ltä, Pulsarilta ja ATN:ltä. <a href=\"https://www.outdoorlife.com/gear/black-friday-deals-on-thermal-scopes-2026/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 10,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 2353,
+  "output_tokens": 716,
+  "sources": [
+    {
+      "title": "Leatherman Cyber Monday Deals: Save on Multi-Tools and Bit Kits",
+      "url": "https://www.outdoorlife.com/gear/leatherman-cyber-monday-deals-2026/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Cyber Monday Knife Deals: 10 Knives We’ve Tested and Recommend",
+      "url": "https://www.outdoorlife.com/gear/cyber-monday-knife-deals-2026/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Denis Urubko Heads For Winter Broad Peak",
+      "url": "https://explorersweb.com/denis-urubko-heads-for-winter-broad-peak/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "Here’s What Hunters Get Wrong About Shotgun Recoil",
+      "url": "https://www.outdoorlife.com/guns/heres-what-hunters-get-wrong-about-shotgun-recoil/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "10 Cyber Monday Deals Actually Worth Buying: Gear We’ve Tested at the Lowest Prices We Could Find",
+      "url": "https://www.outdoorlife.com/gear/cyber-monday-deals-actually-worth-2026/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "The 17 Best Bass Pro Shops Cyber Monday Deals: Hunting Gear, Optics, Fishing Gear, Toys, and More",
+      "url": "https://www.outdoorlife.com/gear/best-bass-pro-shops-cyber-monday-deals-2026/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Säpin ainutlaatuinen muflonikanta vaarassa kadota ilveksen takia",
+      "url": "https://metsastajaliitto.fi/uutiset/sapin-ainutlaatuinen-muflonikanta-vaarassa-kadota-ilveksen-takia",
+      "source_name": "Metsästäjäliitto"
+    },
+    {
+      "title": "When Do You Give Up on a Giant Buck? Robby & Braxton’s Stories from the Season",
+      "url": "https://www.rokslide.com/when-do-you-give-up-on-a-giant-buck-robby-braxtons-stories-from-the-season/",
+      "source_name": "Rokslide"
+    },
+    {
+      "title": "Old-School Rabbit Hunting Tactics That Still Work Today",
+      "url": "https://www.outdoorlife.com/hunting/old-school-rabbit-hunting-tactics/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "How I Became the First Modern Bowhunter to Tag a Desert Bighorn",
+      "url": "https://www.outdoorlife.com/hunting/bowhunting-desert-bighorn-sheep/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Last Minute Black Friday Deals on Thermal Scopes from AGM, Pulsar, and ATN",
+      "url": "https://www.outdoorlife.com/gear/black-friday-deals-on-thermal-scopes-2026/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Traditional Whitetail Wisdom for Deer Hunting the Post-Rut Lull",
+      "url": "https://www.outdoorlife.com/hunting/old-school-whitetail-wisdom-for-deer-hunting-post-rut/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": []
+}

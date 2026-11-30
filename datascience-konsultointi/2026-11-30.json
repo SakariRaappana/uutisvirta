@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-30",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään huomio keskittyy Zürichiin, jossa startup Enact Intelligence on kerännyt merkittävän 30 miljoonan dollarin alkusijoituspotin. Tämä startup on saanut tukea tekoälytieteen pioneereilta, mikä nostaa Zürichin profiilia fyysisen tekoälyn kehityksen keskuksena.</p>\n<h2>Tärkeimmät uutiset</h2>\n<p>Ei tärkeitä uutisia tänään.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Zürichissä sijaitseva startup Enact Intelligence on kerännyt 30 miljoonan dollarin rahoituksen, jota tukevat merkittävät tekoälyalan vaikuttajat kuten Yann LeCun ja Thomas Wolf. Tämä osoittaa alueen potentiaalin fyysisen tekoälyn osaamiskeskuksena. <a href=\"https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 1,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1042,
+  "output_tokens": 212,
+  "sources": [
+    {
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+      "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "source_name": "MIT Technology Review — AI"
+    }
+  ],
+  "homepage_candidates": []
+}
