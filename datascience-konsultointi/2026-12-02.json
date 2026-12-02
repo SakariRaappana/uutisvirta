@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-02",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään Microsoft julkaisi Durable Extensionin Microsoft Agent Frameworkille yleisesti saataville (GA). Uusi päivitys keskittyy kestävämpien tekoälyagenttien tuotantoon. Lisäksi muita AI-uutisia kryptografian, yritysturvallisuuden ja verkkomodernisoinnin parista.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework</h3>\n<p>Microsoft on virallisesti julkaissut Durable Extensionin Microsoft Agent Frameworkille yleiseen käyttöön (GA). Tämä julkaisu tuo kestävää suorituskykyä ja vahvempaa arkkitehtuuria tekoälyagenttien tuotantoon, vastaten kehittäjien tarpeeseen luoda entistä luotettavampia ja pitkäikäisempiä agenttiratkaisuja. Laajennus liittyy erityisesti kestävän suorituksen ja kestävän tehtävänhallinnan (DTS) parantamiseen, keskittyen Python- ja .NET-käyttäjien tarpeisiin agenttikehityksessä. Uudistukset on suunniteltu parantamaan agenttien kykyä hallita monimutkaisia tehtäviä ja sopeutua dynaamisiin ympäristöihin tehokkaammin. <strong><a href=\"https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Anthropic on esitellyt merkittävän läpimurron kryptografiassa, mikä voi vaikuttaa algoritmeihin, joita käytetään suojautumaan kvanttitietokoneiden hyökkäyksiltä. <a href=\"https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually\">Lue lisää</a></p>\n</li>\n<li>\n<p>Yritysten turvallisuutta pyritään parantamaan AI:n avulla, kun tekoälyä hyödynnetään havaintojen ja vastausten tehostamiseksi. Tämä voi lisätä yritysten kykyä suojautua uhkia vastaan reaaliajassa. <a href=\"https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response\">Lue lisää</a></p>\n</li>\n<li>\n<p>Yritysverkot ovat yhä kovemmalla kuormituksella, kun tekoälyteknologia lisää verkon kysyntää. Modernisointi agenttimaisen tekoälyn avulla on nousemassa ajankohtaiseksi ratkaisuksi. <a href=\"https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization\">Lue lisää</a></p>\n</li>\n<li>\n<p>Anthropic'in kryptografialäpimurto aiheuttaa keskustelua sen vaikutuksista tulevaisuuden tietoturvaan, etenkin kvanttitietokoneiden aikakaudella. <a href=\"https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 5,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 2130,
+  "output_tokens": 685,
+  "sources": [
+    {
+      "title": "Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework",
+      "url": "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/",
+      "source_name": "Microsoft Agent Framework Blog"
+    },
+    {
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source_name": "MIT Technology Review — AI"
+    }
+  ],
+  "homepage_candidates": [
+    {
+      "title": "Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework",
+      "source_name": "Microsoft Agent Framework Blog",
+      "source_url": "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga/",
+      "published_at": "2026-12-01T16:49:06+00:00",
+      "summary": "Explore the five core engineering design decisions behind the GA release of the Durable Extension for Microsoft Agent Framework in .NET and Python: Schema 2.0.0 state separation, sealed history ownership, automatic byte-budgeted retention, zero-downtime v1-to-v2 rolling upgrades, and unified DTS Das",
+      "why_relevant": "Tämä koskee suoraan Microsoft Agent Frameworkin GA-julkaisua ja Durable Extensionin arkkitehtuuripäätöksiä, jotka voivat muuttaa sitä, miten rakennat tuotantokelpoisia agentteja finanssiasiakkaille.",
+      "homepage_eligible": true,
+      "homepage_score": 88,
+      "keep_days": 5,
+      "personal_relevance": 5,
+      "strategic_importance": 5,
+      "actionability": 5,
+      "novelty": 5,
+      "event_key": "microsoft-agent-framework-durable-extension-ga",
+      "category": "tärkea"
+    }
+  ]
+}

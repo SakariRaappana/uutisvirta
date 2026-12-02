@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-02",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Yhdysvaltain kongressi on hyväksynyt uuden säädöksen, joka nopeuttaa kehityshankkeita julkisilla mailla. Tämä voi merkittävästi vaikuttaa luonnon monimuotoisuuden suojeluun alueilla, joita pidetään tärkeinä eränkävijöiden ja vaeltajien keskuudessa. Lisäksi muualla maailmassa erämaa-alueilla on tehty uusia reittilöytöjä ja metsästykseen liittyviä tapahtumia on sattunut Pohjois-Amerikassa.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>Kongressi hyväksyi BAAJA-lain, joka nopeuttaa kehityshankkeita julkisilla mailla</h3>\n<p>Yhdysvaltain kongressi on hyväksynyt laajan lupauudistuslainsäädännön BAAJA:n, joka tähtää kehityshankkeiden nopeampaan toteuttamiseen julkisilla mailla. Tämä uusi lainsäädäntö voi vaikuttaa suuresti maa-aluiden käyttöön liittyviin lupiin ja ympäristönsuojeluun, sillä sen myötä hankkeet voivat edetä nykyistä nopeammin vähentäen byrokratiaa. Toisaalta, tämä saattaa aiheuttaa huolta ympäristövaikutuksista alueilla, joita käytetään muun muassa vaellukseen ja metsästykseen, erityisesti luonnon monimuotoisuuden säilyttämisen kannalta merkittävillä alueilla. Lain kritisoijat pelkäävät, että luonnon kauneutta uhkaa suuri rakennusinto, kun taas kannattajat näkevät tämän tarjoavan mahdollisuuksia taloudelliselle kasvulle ja infrastruktuurin parantamiselle. <strong><a href=\"https://www.outdoorlife.com/conservation/house-passes-baaja-permitting-reform/\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Montanassa metsästäjä joutui karhun hyökkäyksen kohteeksi, vaikka käytti sen torjumiseen karhusumutetta. 19-vuotias metsästäjä oli hirvijahdissa perheensä kanssa lähellä Yellowstonen kansallispuistoa. <a href=\"https://www.outdoorlife.com/survival/montana-hunter-mauled-bear-attack/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Kolme paikallista kiipeilijää avasi uuden kiipeilyreitin lähes 3 000 metrin korkeuteen Cerro Fortalezan huipulle Torres del Painen massiivissa Patagoniassa hyödyntäen hyvää kevätsäätä. <a href=\"https://explorersweb.com/patagonia-early-birds-open-new-route-on-torres-del-paines-second-highest-peak/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Perinteinen ajokoirilla tapahtuva sakaalien metsästys osoittautui jännittävämmäksi kuin kirjoittaja oli odottanut, kun yksi koirista hyppäsi suoraan hänen kurkkuunsa. <a href=\"https://www.outdoorlife.com/hunting/hunting-coyotes-with-hounds/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Käyttötestien perusteella viisi parasta metsästyspuukkoa alle 60 dollarin hintaan esiteltiin, mukaan lukien USA:ssa valmistettuja ja teränvaihdettavia malleja. <a href=\"https://www.outdoorlife.com/gear/6-best-hunting-knives/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Kolme sudenparia on kadonnut viime vuosina Mullsjön alueen reviireiltä Ruotsissa, ja nyt myös Brängenreviirin pariskunnasta ei ole enää jälkiä. Susitutkija Olof Liberg arvioi, että salametsästys on todennäköisin syy katoamisiin. <a href=\"https://www.jaktojagare.se/kategorier/nyheter/vargpar-saknas-utanfor-mullsjo-jrf-kritiserar-teori-om-tjuvjakt/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Ontariolainen lihametsästäjä oli juuri asettumassa passiin, kun hän huomasi suuren peuran lähestyvän, minkä jälkeen hän merkitsi mahtavan 224-tuumaisen pukin. <a href=\"https://www.outdoorlife.com/hunting/ontario-meat-hunter-tags-giant-buck/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 7,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 3677,
+  "output_tokens": 942,
+  "sources": [
+    {
+      "title": "Congress Passes BAAJA, the Massive Permitting Bill That Will Fast-Track Development on Public Lands",
+      "url": "https://www.outdoorlife.com/conservation/house-passes-baaja-permitting-reform/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "‘It Attacked His Head.’ Montana Hunter Mauled by Bear Despite Deploying Bear Spray",
+      "url": "https://www.outdoorlife.com/survival/montana-hunter-mauled-bear-attack/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Last Minute Deals on Hunting Gear and Optics at Cabela’s",
+      "url": "https://www.outdoorlife.com/gear/cabelas-last-minute-deals/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "“How’d You Guys Like to Spend the Night in Jail?” Jim Zumbo’s Biggest Deer Hunting Mishaps",
+      "url": "https://www.outdoorlife.com/hunting/deer-hunting-mishaps-zumbo/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Two of the Best EDC Knives Are on Sale",
+      "url": "https://www.outdoorlife.com/gear/civivi-we-knives-cyber-week/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Why Haven’t We Found Bigfoot? This Wyoming Biologist Has a Theory",
+      "url": "https://www.outdoorlife.com/conservation/scientific-case-for-bigfoot/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Patagonia Early Birds Open New Route on Torres del Paine's Second-Highest Peak",
+      "url": "https://explorersweb.com/patagonia-early-birds-open-new-route-on-torres-del-paines-second-highest-peak/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "The Mississippi Backwoods Swamps Were Full of Deer, But Tagging a Buck Was No Easy Task",
+      "url": "https://www.outdoorlife.com/hunting/the-mississippi-backwoods-swaps-were-full-of-deer-but-tagging-a-buck-was-no-easy-task/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "“She Launched Straight for My Throat.” This Is What It Was Like Hunting Coyotes With Hounds",
+      "url": "https://www.outdoorlife.com/hunting/hunting-coyotes-with-hounds/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Suomen Ladun Ulkoilukalenteri 2027 kutsuu koko perheen ja kaikki sukupolvet liikkumaan yhdessä vuoden jokaisena kuukautena",
+      "url": "https://www.suomenlatu.fi/suomen-ladun-ulkoilukalenteri-2027-kutsuu-koko-perheen-ja-kaikki-sukupolvet-liikkumaan-yhdessa-vuoden-jokaisena-kuukautena/",
+      "source_name": "Suomen Latu"
+    },
+    {
+      "title": "The 6 Best Hunting Knives Under $60: USA Made, Replaceable Blade, Butchering, and Ultralight Options",
+      "url": "https://www.outdoorlife.com/gear/6-best-hunting-knives/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Vargpar saknas utanför Mullsjö – JRF kritiserar teori om tjuvjakt",
+      "url": "https://www.jaktojagare.se/kategorier/nyheter/vargpar-saknas-utanfor-mullsjo-jrf-kritiserar-teori-om-tjuvjakt/",
+      "source_name": "Jakt & Jägare"
+    },
+    {
+      "title": "‘I Was Just Looking to Fill My Freezer,’ Says Hunter Who Tagged 224-Inch Buck",
+      "url": "https://www.outdoorlife.com/hunting/ontario-meat-hunter-tags-giant-buck/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": []
+}
