@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-04",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään uutisissa keskitytään tekoälyagenttien aiheuttamaan muutokseen pilvi-infrastruktuurissa, tekoälyhallinnan uudelleenajatteluun skaalautuvassa mittakaavassa ja kahden AI-työskentelytilan rinnakkaisrakentamiseen.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>AWS tutkii tekoälyagenttien myötä kehittyvän pilvialustan uusia haasteita, erityisesti liittyen datainfrastruktuuriin ja kontekstuaalisiin kysymyksiin. <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1XM2ZNcWJLaTNYSUIxcjRzMVRSYV85b29KT25fNG5oNlZESlVlRlktdDVYQ1BMdDROZjJuaTB0eVg0aXV3ME1oTFN5ZDhZZXNmbWM3OWVTbGJlUEdBR3JEYklMcVdpRXdpcFVyRDdrM1lMWDg?oc=5\">Lue lisää</a></p>\n</li>\n<li>\n<p>MIT Technology Review pohtii tekoälyn hallinnan uudelleenajattelua laajamittaisesti, korostaen hyvän suunnittelun merkitystä, jossa ratkaisut jäävät lähes huomaamattomiksi mutta tehokkaiksi. <a href=\"https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Tekoälyjärjestelmissä ihmisen läsnäolon merkitys päätöksenteossa arvioidaan suhteessa tulosten parantamiseen, kun AI-ratkaisujen ennustetaan ratkaisevan 80 % yleisimmistä asiakaskysymyksistä. <a href=\"https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 3,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1319,
+  "output_tokens": 436,
+  "sources": [
+    {
+      "title": "The AI Agent Boom Unlocks a New Cloud Frontier: AWS Explores the Data Infrastructure and \"Context\" Challenges Behind Autonomous Agents - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XM2ZNcWJLaTNYSUIxcjRzMVRSYV85b29KT25fNG5oNlZESlVlRlktdDVYQ1BMdDROZjJuaTB0eVg0aXV3ME1oTFN5ZDhZZXNmbWM3OWVTbGJlUEdBR3JEYklMcVdpRXdpcFVyRDdrM1lMWDg?oc=5",
+      "source_name": "Google News: AI agents architecture"
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "source_name": "MIT Technology Review — AI"
+    }
+  ],
+  "homepage_candidates": []
+}

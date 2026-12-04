@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-04",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään uutisaiheissa korostuvat näkemykset metsästyskulttuurissa ja mentoroinnin tarpeesta. Lisäksi esillä ovat jääkalastuksen hyödyt sekä mielenkiintoiset tarinat Pohjois-Karolinasta ja Alaskasta, jotka tarjoavat uusia näkymiä eränkäyntiin ja sen haasteisiin.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Vesilintumetsästyskulttuurissa pohditaan, että aina kun ammutaan naaras sorsa, tulisi myös ostaa ylimääräinen lisenssi. Tämä keskustelu korostaa metsästyskulttuurin monisävyisiä näkemyksiä ja osoittaa, että metsästäjien saalismäärät eivät ole suurin ongelma. <a href=\"https://www.outdoorlife.com/hunting/shooting-hen-mallards/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Rakentamalla oman liikkuvan jääkalastusleirin, voit hyödyntää talven parhaat kalastusmahdollisuudet. Tämä talven projekti edellyttää vain telttaa ja vähäisiä tarvikkeita. <a href=\"https://www.outdoorlife.com/fishing/ice-fishing-camp/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Ruotsalainen mielipidekirjoitus korostaa tarvetta saada lisää mentoreita metsästykseen, sillä monet metsästysseurat ikääntyvät ja kaipaavat nuoria jäseniä tuomaan uutta energiaa ja teknistä osaamista. <a href=\"https://www.jaktojagare.se/kategorier/opinion/ledare-vi-behover-varandra/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Pohjois-Karolinassa metsästäjä kaatoi elämänsä karhun, jolla oli kaunis vaaleanruskea turkki. Karhu sai kutsumanimen &quot;Baldy&quot; sen erityislaatuisen ulkonäön vuoksi. <a href=\"https://www.outdoorlife.com/hunting/hunter-tags-massive-blond-bruin-in-north-carolina/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Alaskan erämaassa kadonneen ansastajan tapauksen yhteydessä etsintäryhmä löysi odottamatonta. Tarina herättää kysymyksiä ansastajan mahdollisesta kohtalosta susien kynsissä. <a href=\"https://www.outdoorlife.com/survival/crist-kolby-trapper-mystery/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Ruotsissa metsästyksen aloittaneet kohtaavat haasteita metsästyspaikkojen löytämisessä, vaikka heillä on jo jägarexamen ja muut tarvittavat valmiudet tehty. Tämä on monelle aloittelijalle todellinen koetinkivi. <a href=\"https://www.jaktojagare.se/kategorier/nyheter/den-vilda-jakten-pa-jakten/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Nina Rudebrand sai jägarexameninsa kesäkuussa ja odotti aseenkantolupaansa, kun hän ilmoittautui ensimmäiseen metsästykseensä. Aluksi hän kieltäytyi osallistumasta, koska lupa ei ollut vielä valmis. Tämä näyttää innostuksen metsästyksen aloittamiseen. <a href=\"https://www.jaktojagare.se/kategorier/nyheter/battre-an-svampplockning/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 7,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 2038,
+  "output_tokens": 729,
+  "sources": [
+    {
+      "title": "‘For Every Hen You Kill, Buy an Extra Duck Stamp.’ A New Way to Think About Shooting (or Not) Hen Mallards",
+      "url": "https://www.outdoorlife.com/hunting/shooting-hen-mallards/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "How to Build Your Own Mobile Ice Fishing Camp",
+      "url": "https://www.outdoorlife.com/fishing/ice-fishing-camp/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "‘You Will Lose All Fear.’ Three Friends Were Lost at Sea for 8 Days and It Changed Their Lives Forever",
+      "url": "https://www.outdoorlife.com/survival/lost-at-sea-8-days/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "LEDARE: Vi behöver varandra",
+      "url": "https://www.jaktojagare.se/kategorier/opinion/ledare-vi-behover-varandra/",
+      "source_name": "Jakt & Jägare"
+    },
+    {
+      "title": "‘I Shot the Bear of a Lifetime.’ Hunter Tags Massive Blond Bruin in North Carolina",
+      "url": "https://www.outdoorlife.com/hunting/hunter-tags-massive-blond-bruin-in-north-carolina/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "A Seasoned Trapper Disappeared in the Alaskan Wilderness. The Search Party Found More Than It Bargained For",
+      "url": "https://www.outdoorlife.com/survival/crist-kolby-trapper-mystery/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Den vilda jakten på … jakten",
+      "url": "https://www.jaktojagare.se/kategorier/nyheter/den-vilda-jakten-pa-jakten/",
+      "source_name": "Jakt & Jägare"
+    },
+    {
+      "title": "“Bättre än svampplockning”",
+      "url": "https://www.jaktojagare.se/kategorier/nyheter/battre-an-svampplockning/",
+      "source_name": "Jakt & Jägare"
+    }
+  ],
+  "homepage_candidates": []
+}
