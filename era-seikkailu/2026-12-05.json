@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-05",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään Yhdysvaltain senaatti hyväksyi lakiesityksen, joka nopeuttaa julkisten maa-alueiden myyntiä. Lisäksi uutisissa kerrotaan uusista metsästys- ja retkeilystrategioista ja huolestuttavista karhuiskutilastoista.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>Yhdysvaltain senaatti hyväksyi lakiesityksen nopeuttamaan julkisten maa-alueiden myyntiä</h3>\n<p>Yhdysvaltain senaatti on hyväksynyt lakiesityksen, joka on suunniteltu nopeuttamaan liittovaltion maa-alueiden myyntiprosesseja. Lakiesitys on herättänyt laajaa kritiikkiä ja huolta ympäristöjärjestöjen keskuudessa, sillä sen pelätään johtavan laajempiin yksityistämisiin ja rajoittavan julkista pääsyä luonnonalueille. Tämä muutos voi vaikuttaa huomattavasti eränkävijöiden, vaeltajien ja metsästäjien pääsyyn näille alueille. Esityksen tukijat puolustavat sitä väittämällä, että se selkeyttää ja tehostaa prosesseja, kun taas vastustajat varoittavat sen uhkaavan luonnonsuojelun etuja. <strong><a href=\"https://www.outdoorlife.com/conservation/senate-approved-bill-federal-lands/\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Opas villisorsan valmistamiseen ammattilaisten tyyliin kattaa kaikki vaiheet, myös jalkojen ja sydämen käytön. <a href=\"https://www.outdoorlife.com/hunting/how-to-cook-wild-duck-like-a-pro-including-the-legs-and-hearts/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Cape Codissa havaittiin valtava peura, joka pakeni erikoista reittiä kahdessa eri ajossa, jotta Fred sai lopulta toisen mahdollisuuden. <a href=\"https://www.outdoorlife.com/hunting/this-big-buck-developed-a-bizarre-strategy-for-escaping-deer-drives/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Jos et ole vielä saanut peuraasi tällä kaudella, on aika ottaa tiukat keinot käyttöön talven tullessa. <a href=\"https://www.outdoorlife.com/hunting/3-last-chance-tactics-for-tagging-your-buck-this-season/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Uusi makeanveden kala voi olla yhtä herkullinen kuin tunnetut merikalat, mutta monet eivät ole vielä kokeilleet sitä. <a href=\"https://www.outdoorlife.com/fishing/this-might-be-the-most-delicious-freshwater-fish-of-all-time-and-youve-never-tried-it/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Karhuhyökkäykset ovat olleet jyrkässä kasvussa vuonna 2026, ja karhusumute on usein epäonnistunut torjumaan hyökkäyksiä. <a href=\"https://www.outdoorlife.com/survival/bear-attacks-surge-in-2026/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Texasista on tullut eräänlainen &quot;Jurassic Park&quot; katoavalle villieläimistölle, jossa korkea-aitaisia tiloja on varustettu eksoottisilla lajeilla. <a href=\"https://www.outdoorlife.com/conservation/jurassic-park-texas-exotic-wildlife/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 7,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 3618,
+  "output_tokens": 743,
+  "sources": [
+    {
+      "title": "How to Cook Wild Duck Like a Pro (Including the Legs and Hearts)",
+      "url": "https://www.outdoorlife.com/hunting/how-to-cook-wild-duck-like-a-pro-including-the-legs-and-hearts/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Hyvää vapaaehtoisten päivää",
+      "url": "https://www.suomenlatu.fi/hyvaa-vapaaehtoisten-paivaa/",
+      "source_name": "Suomen Latu"
+    },
+    {
+      "title": "This Big Buck Developed a Bizarre Strategy for Escaping Deer Drives",
+      "url": "https://www.outdoorlife.com/hunting/this-big-buck-developed-a-bizarre-strategy-for-escaping-deer-drives/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "3 Last-Chance Tactics for Tagging Your Buck This Season",
+      "url": "https://www.outdoorlife.com/hunting/3-last-chance-tactics-for-tagging-your-buck-this-season/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "This Might Be the Most Delicious Freshwater Fish of All Time (and You’ve Never Tried It)",
+      "url": "https://www.outdoorlife.com/fishing/this-might-be-the-most-delicious-freshwater-fish-of-all-time-and-youve-never-tried-it/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "‘Terrible Things Are Afoot.’ The Senate Just Passed a Bill Designed to Expedite Public-Land Sales",
+      "url": "https://www.outdoorlife.com/conservation/senate-approved-bill-federal-lands/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "'Free Soloing' on the Great Wall of China",
+      "url": "https://explorersweb.com/free-soloing-on-the-great-wall-of-china/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "Bear Attacks Have Spiked and Bear Spray Often Fails, According to This New Database",
+      "url": "https://www.outdoorlife.com/survival/bear-attacks-surge-in-2026/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "There’s a Jurassic Park for the World’s Vanishing Wildlife — It’s Called Texas",
+      "url": "https://www.outdoorlife.com/conservation/jurassic-park-texas-exotic-wildlife/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": []
+}
