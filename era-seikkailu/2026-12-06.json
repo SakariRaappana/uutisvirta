@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-06",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tämän päivän lyhytmaininnat käsittelevät Etelämantereen merkitystä erämaanäkökulmasta sekä vinkkejä villisorsan valmistamiseen. Vaikka syväanalyysiä ei tällä kertaa ole, artikkelit tarjoavat kiinnostavia näkökulmia eräelämästä ja ruoanlaitosta.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p><strong>Antarctica Might Be Our Last, Most Elusive Wilderness</strong><br />\nEtelämanner on kiehtonut seikkailijoita ja tuottanut historiaan suuria selviytymiskertomuksia. Nykyään alue, jota vierailijat näkevät, on kuitenkin tarkoin valvottu ja hallinnoitu. <a href=\"https://www.outdoorlife.com/adventure/antarctica-might-be-our-last-most-elusive-wilderness/\">Lue lisää</a></p>\n</li>\n<li>\n<p><strong>How to Cook Wild Duck Like a Pro (Including the Legs and Hearts)</strong><br />\nArtikkelissa esitellään kaikkea, mitä tarvitaan villisorsan valmistukseen, mukaan lukien jalat ja sydämet, jotta voit valmistaa riistaruokaa kuin ammattilainen. <a href=\"https://www.outdoorlife.com/hunting/how-to-cook-wild-duck-like-a-pro-including-the-legs-and-hearts/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 2,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1512,
+  "output_tokens": 291,
+  "sources": [
+    {
+      "title": "Hyvää itsenäisyyspäivää 2026",
+      "url": "https://metsastajaliitto.fi/uutiset/hyvaa-itsenaisyyspaivaa-2026",
+      "source_name": "Metsästäjäliitto"
+    },
+    {
+      "title": "Antarctica Might Be Our Last, Most Elusive Wilderness",
+      "url": "https://www.outdoorlife.com/adventure/antarctica-might-be-our-last-most-elusive-wilderness/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "The Life and Times of a Marauding Mountain Lion",
+      "url": "https://www.outdoorlife.com/hunting/the-life-and-times-of-a-marauding-mountain-lion/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Weekend Warm-Up: Alex Honnold Climbs Angola",
+      "url": "https://explorersweb.com/weekend-warm-up-alex-honnold-climbs-angola/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "How to Cook Wild Duck Like a Pro (Including the Legs and Hearts)",
+      "url": "https://www.outdoorlife.com/hunting/how-to-cook-wild-duck-like-a-pro-including-the-legs-and-hearts/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": []
+}
