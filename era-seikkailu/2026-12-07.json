@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-07",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Ruotsissa Förvaltningsrätten on antanut hyväksynnän 72 susien lisenssimetsästykselle, mikä voi vaikuttaa merkittävästi alueen susikantaan ja metsästysjärjestelyihin. Outdoor Life käsittelee eri metsästysaiheita kuten lumikenäjäniksen metsästystä, kiväärin suojauksen vaikutuksia tarkkuuteen sekä klassisen Bowie-puukon historiaa.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>Förvaltningsrätten hyväksyy 72 suden lisenssimetsästyksen</h3>\n<p>Ruotsissa Förvaltningsrätten on päättänyt antaa luvan 72 suden lisenssimetsästykseen, mikä on herättänyt laajaa keskustelua alueella. Päätöksellä pyritään hallitsemaan susikantojen kokoa ja vähentämään susien aiheuttamia ongelmia paikallisille asukkaille ja karjankasvattajille. Päätös on ollut kiistanalainen, sillä monet luonnonsuojelujärjestöt vastustavat metsästystä ja ovat huolestuneita susikantojen tulevaisuudesta. Toisaalta metsästystä puoltavat tahot pitävät ratkaisua välttämättömänä susikantojen hallitsemiseksi ja ihmisten, sekä karjan, suojelemiseksi. Asia on ollut vireillä pitkään, ja päätöksen odotetaan johtavan käytännön järjestelyjen aloittamiseen lähitulevaisuudessa. <strong><a href=\"https://www.jaktojagare.se/kategorier/nyheter/forvaltningsratten-sager-ja-till-licensjakt-pa-72-vargar/\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Lumikenäjäniksen metsästys ikivihreässä suopuistossa tarjoaa haasteita ja jännitystä, mikä tekee tästä metsästystavasta yhden talven parhaista. <a href=\"https://www.outdoorlife.com/hunting/chasing-snowshoe-hares-in-an-evergreen-swamp-is-the-best-winter-hunt/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Testi neljällä metsästyskiväärillä vahvistaa, että vanha kikka teipata kiväärin piipun suu ei vaikuta kiväärin tarkkuuteen. <a href=\"https://www.outdoorlife.com/guns/tape-rifle-muzzle-accuracy-test/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Pitkäaikainen muulipeuran metsästäjä kertoo 30. kaudestaan ja sen suurimmasta peurapystistä – vanhemmat pukit osoittautuvat viisaammiksi. <a href=\"https://www.outdoorlife.com/hunting/old-mule-deer-bucks-are-smarter/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Bowie-veitsen kehitystä tarkastellaan yhtenä suurimpana veitsidesignina ja sen merkitystä modernien veitsien joukossa. <a href=\"https://www.outdoorlife.com/gear/how-the-bowie-became-americas-blade/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 5,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 2798,
+  "output_tokens": 672,
+  "sources": [
+    {
+      "title": "Chasing Snowshoe Hares in an Evergreen Swamp Is the Best Winter Hunt",
+      "url": "https://www.outdoorlife.com/hunting/chasing-snowshoe-hares-in-an-evergreen-swamp-is-the-best-winter-hunt/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Förvaltningsrätten säger ja till licensjakt på 72 vargar",
+      "url": "https://www.jaktojagare.se/kategorier/nyheter/forvaltningsratten-sager-ja-till-licensjakt-pa-72-vargar/",
+      "source_name": "Jakt & Jägare"
+    },
+    {
+      "title": "Will This Old-School Trick Protect Your Rifle or Hurt Its Accuracy?",
+      "url": "https://www.outdoorlife.com/guns/tape-rifle-muzzle-accuracy-test/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Suomen Ladun puheenjohtaja Anna-Liisa Louko edusti Suomen Latua itsenäisyyspäivän juhlavastaanotolla",
+      "url": "https://www.suomenlatu.fi/suomen-ladun-puheenjohtaja-anna-liisa-louko-edusti-suomen-latua-itsenaisyyspaivan-juhlavastaanotolla/",
+      "source_name": "Suomen Latu"
+    },
+    {
+      "title": "I Had Tagged a Mule Deer for 29 Consecutive Seasons. My 30th Buck Was the Biggest Yet",
+      "url": "https://www.outdoorlife.com/hunting/old-mule-deer-bucks-are-smarter/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "How the Bowie Knife Became America’s Blade",
+      "url": "https://www.outdoorlife.com/gear/how-the-bowie-became-americas-blade/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [
+    {
+      "title": "Förvaltningsrätten säger ja till licensjakt på 72 vargar",
+      "source_name": "Jakt & Jägare",
+      "source_url": "https://www.jaktojagare.se/kategorier/nyheter/forvaltningsratten-sager-ja-till-licensjakt-pa-72-vargar/",
+      "published_at": "2026-12-07T15:46:39+00:00",
+      "summary": "Förvaltningsrätten i Luleå avslår överklagandena mot 2027 års licensjakt på varg i samtliga fem län. Länsstyrelsernas beslut om jakt på högst 72 vargar står därmed fast i första instans. I sin prövning lägger rätten vikt vid att länsstyrelserna har utgått från 300 vargar när de bedömt hur stort utta",
+      "why_relevant": "Päätös vahvistaa 72 suden licenssjaktin Ruotsissa ja on suoraan relevantti Pohjois-Ruotsin metsästysretkien, sorkka-/riistatilanteen ja alueen metsästysstrategian kannalta.",
+      "homepage_eligible": true,
+      "homepage_score": 88,
+      "keep_days": 4,
+      "personal_relevance": 5,
+      "strategic_importance": 5,
+      "actionability": 4,
+      "novelty": 5,
+      "event_key": "sweden-wolf-license-hunt-72-2027",
+      "category": "tärkea"
+    }
+  ]
+}
