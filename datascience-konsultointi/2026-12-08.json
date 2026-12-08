@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-08",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Microsoft Foundry on lanseerannut uusia koodikehyksiä isännöidyille agenteille, kuten OpenCode ja Pi, ja .NET:n A2A-agentti on saavuttanut Release Candidate -vaiheen. Lisäksi helpotettiin agenttien käyttöönottoa omassa AKS-klusterissa ja laajennettiin Azure Speech LLM:n tukea kielille ja paikallisille variaatioille.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>Foundry isännöidyt agentit: aja koodikehyksiä, kuten OpenCode ja Pi</h3>\n<p>Microsoft Foundry on esitellyt uuden ominaisuuden isännöidyille agenteilleen, mikä mahdollistaa koodikehysten, kuten OpenCode ja Pi, käytön. Tämä parantaa agenttien suorituskykyä ja laajentaa mahdollisuuksia niiden koodaamiseen ja toimintojen automatisointiin. Foundry Agent Service auttaa hallinnoimaan ja suorittamaan näitä koodikehyksiä, mikä tekee prosessista sujuvamman ja tehokkaamman. Tämä uudistus tukee agenttien monipuolista soveltamista erilaisiin liiketoimintaympäristöihin. <strong><a href=\"https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/\">Lue alkuperäinen →</a></strong></p>\n<h3>A2A-agentti .NET:lle saavuttaa Release Candidate -vaiheen</h3>\n<p>Microsoft Agent Framework on julkaissut A2A-agentin .NET-alustalle Release Candidate -vaiheessa. Tämä päivitys tuo merkittäviä parannuksia agenttien väliseen kommunikaatioon ja toiminnallisuuteen .NET-ympäristössä. A2A-agentti on keskeisessä roolissa, kun kehitetään järjestelmiä, jotka vaativat monimutkaista agenttien välistä viestintää. Tämä julkaisu on tärkeä askel .NET-ympäristön kehittäjille, jotka haluavat hyödyntää agenttien kommunikointikykyjä laajasti. <strong><a href=\"https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate/\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Foundry Agent Service -isännöidyt agentit voidaan nyt ottaa käyttöön omassa Azure Kubernetes Service (AKS) -klusterissa julkisen esikatselun myötä. Tämä antaa käyttäjille enemmän joustavuutta hallita agenttejaan. <a href=\"https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Microsoft julkaisi Azure Speech LLM 11-2026 -päivityksen, joka laajentaa monikielistä transkriptiokykyä 103 kieleen yli 166 paikalliseen variaatioon, parantaen prosessoinnin nopeutta ja tunnistuskykyä. <a href=\"https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 4,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 2795,
+  "output_tokens": 666,
+  "sources": [
+    {
+      "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+      "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+      "source_name": "Microsoft Foundry Blog"
+    },
+    {
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "A2A Agent for .NET Reaches Release Candidate",
+      "url": "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate/",
+      "source_name": "Microsoft Agent Framework Blog"
+    },
+    {
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Hosted agents on your own AKS cluster, in public preview",
+      "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+      "source_name": "Microsoft Foundry Blog"
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales",
+      "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+      "source_name": "Microsoft Foundry Blog"
+    }
+  ],
+  "homepage_candidates": [
+    {
+      "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+      "source_name": "Microsoft Foundry Blog",
+      "source_url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+      "published_at": "2026-12-08T14:34:28+00:00",
+      "summary": "Run an open-source coding harness such as OpenCode or Pi as a Microsoft Foundry hosted agent, calling Foundry models directly with the agent's own Entra identity, with no AI gateway and no API key. Every session gets its own sandbox and keeps its home folder. Tested end to end on December 3, 2026.\nT",
+      "why_relevant": "Foundry-hosted agentit ilman AI gatewayta ja API-avainta muuttavat suoraan sitä, miten voit arkkitehtivoida agentit turvallisemmalla identiteettipohjaisella mallilla finanssiasiakkaille.",
+      "homepage_eligible": true,
+      "homepage_score": 88,
+      "keep_days": 5,
+      "personal_relevance": 5,
+      "strategic_importance": 5,
+      "actionability": 5,
+      "novelty": 5,
+      "event_key": "foundry-hosted-agents-opencode-pi",
+      "category": "tärkea"
+    },
+    {
+      "title": "A2A Agent for .NET Reaches Release Candidate",
+      "source_name": "Microsoft Agent Framework Blog",
+      "source_url": "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate/",
+      "published_at": "2026-12-08T11:21:00+00:00",
+      "summary": "You can now connect your .NET applications to remote agents built by other teams, partners, or vendors &#8211; on any framework, in any language &#8211; through an API that is ready to build on. The A2A Agent (Microsoft.Agents.AI.A2A) in Microsoft Agent Framework has reached Release Candidate. The A",
+      "why_relevant": "A2A:n release candidate tarkoittaa, että voit alkaa suunnitella eri frameworkeilla toteutettujen agenttien välistä yhteentoimivuutta tuotantoon siirtyvissä .NET-ratkaisuissa.",
+      "homepage_eligible": true,
+      "homepage_score": 92,
+      "keep_days": 6,
+      "personal_relevance": 5,
+      "strategic_importance": 5,
+      "actionability": 5,
+      "novelty": 5,
+      "event_key": "a2a-agent-for-dotnet-release-candidate",
+      "category": "tärkea"
+    }
+  ]
+}

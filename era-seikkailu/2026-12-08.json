@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-08",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään Förvaltningsrätten on hyväksynyt 72 suden kaatolupia Ruotsissa, mikä on merkittävä päätös maan susikannan hallinnassa. Lisäksi Karakoramin talven kiipeilykausi on vilkastumassa, ja Outdoor Life tarjoaa oivalluksia selviytymistilanteista ja metsästyksestä.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>Förvaltningsrätten hyväksyy 72 suden kaatolupaa</h3>\n<p>Förvaltningsrätten on päättänyt myöntää kaatoluvat 72 sudelle Ruotsissa. Tämä päätös on osa maan susikannan sääntelyä ja hallinnointia, jota on perusteltu susien ja ihmisten välisillä konflikteilla sekä vaikutuksilla karjatalouteen. Päätökseen on liittynyt monia mielipiteitä, ja se on herättänyt paljon keskustelua maan luonnonsuojelupiireissä ja metsästäjien keskuudessa. Kaatolupien määrää pidetään merkittävänä, ja sen odotetaan vaikuttavan susikannan kehitykseen lähitulevaisuudessa. <strong><a href=\"https://www.jaktojagare.se/kategorier/nyheter/forvaltningsratten-sager-ja-till-licensjakt-pa-72-vargar/\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Yhä useampi kiipeilijä suuntaa talviselle Karakoramille, missä Denis Urubko ja Vitaly Shkel valmistautuvat Broad Peakin nousuun samalla kun muut tiimit asettavat tavoitteita Pakistanissa. <a href=\"https://explorersweb.com/more-climbers-heading-to-winter-karakoram/\">Lue lisää</a></li>\n<li>Outdoor Life käsittelee mielenlujuuden merkitystä selviytymistilanteissa esittäen yhdeksän avainasiaa, jotka auttavat säilyttämään rauhallisuuden hätätilanteissa. <a href=\"https://www.outdoorlife.com/survival/the-9-keys-for-keeping-your-cool-in-a-survival-situation/\">Lue lisää</a></li>\n<li>Artikkelissa jaetaan kolme merkittävää oppia, jotka muuttivat kirjoittajan tapaa jousimetsästää valkohäntäpeuroja, auttaen häntä täyttämään metsästyslupansa edellytykset. <a href=\"https://www.outdoorlife.com/hunting/3-lessons-i-learned-from-two-of-the-best-whitetail-hunters/\">Lue lisää</a></li>\n<li>Lumikenraalien jahtaus ikivihreässä suomaastossa on kuvattu talven parhaaksi metsästyskokemukseksi, jossa ei jää aikaa empimiselle tähtäämisen aikana. <a href=\"https://www.outdoorlife.com/hunting/chasing-snowshoe-hares-in-an-evergreen-swamp-is-the-best-winter-hunt/\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 5,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 2794,
+  "output_tokens": 647,
+  "sources": [
+    {
+      "title": "‘A Buffalo Will Kill You If You Give it Reason.’ My Luck Finally Ran Out on a Cape Buffalo Hunt",
+      "url": "https://www.outdoorlife.com/hunting/my-luck-finally-ran-out-on-a-cape-buffalo-hunt/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "More Climbers Heading to Winter Karakoram",
+      "url": "https://explorersweb.com/more-climbers-heading-to-winter-karakoram/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "Montana Pheasant Hunter Mauled By Grizzly Bear, Hospitalized with Serious Injuries",
+      "url": "https://www.outdoorlife.com/hunting/montana-pheasant-hunter-mauled-by-grizzly-bear-hospitalized-with-serious-injuries/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "10 of the Coolest Guns from the Old West",
+      "url": "https://www.outdoorlife.com/guns/coolest-guns-of-the-old-west/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "The 9 Keys for Keeping Your Cool in a Survival Situation",
+      "url": "https://www.outdoorlife.com/survival/the-9-keys-for-keeping-your-cool-in-a-survival-situation/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "3 Lessons I Learned From Two of the Best Whitetail Hunters",
+      "url": "https://www.outdoorlife.com/hunting/3-lessons-i-learned-from-two-of-the-best-whitetail-hunters/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "‘There Were Tears of Joy.’ This Crossbow Hunter Decided to Take His Young Daughter with Him on a Hunt for a 200-Inch Buck",
+      "url": "https://www.outdoorlife.com/hunting/crossbow-and-his-daughter-take-giant-buck/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Chasing Snowshoe Hares in an Evergreen Swamp Is the Best Winter Hunt",
+      "url": "https://www.outdoorlife.com/hunting/chasing-snowshoe-hares-in-an-evergreen-swamp-is-the-best-winter-hunt/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Förvaltningsrätten säger ja till licensjakt på 72 vargar",
+      "url": "https://www.jaktojagare.se/kategorier/nyheter/forvaltningsratten-sager-ja-till-licensjakt-pa-72-vargar/",
+      "source_name": "Jakt & Jägare"
+    }
+  ],
+  "homepage_candidates": [
+    {
+      "title": "Förvaltningsrätten säger ja till licensjakt på 72 vargar",
+      "source_name": "Jakt & Jägare",
+      "source_url": "https://www.jaktojagare.se/kategorier/nyheter/forvaltningsratten-sager-ja-till-licensjakt-pa-72-vargar/",
+      "published_at": "2026-12-07T15:46:39+00:00",
+      "summary": "Förvaltningsrätten i Luleå avslår överklagandena mot 2027 års licensjakt på varg i samtliga fem län. Länsstyrelsernas beslut om jakt på högst 72 vargar står därmed fast i första instans. I sin prövning lägger rätten vikt vid att länsstyrelserna har utgått från 300 vargar när de bedömt hur stort utta",
+      "why_relevant": "Ruotsin 72 suden licenssijaktin vahvistus vaikuttaa suoraan Pohjois-Ruotsin metsästysmahdollisuuksiin, lupatilanteeseen ja siihen, milloin ja miten voit suunnitella alueen metsästysretkiä.",
+      "homepage_eligible": true,
+      "homepage_score": 88,
+      "keep_days": 5,
+      "personal_relevance": 5,
+      "strategic_importance": 4,
+      "actionability": 5,
+      "novelty": 4,
+      "event_key": "sweden-wolf-licence-hunt-72",
+      "category": "tärkea"
+    }
+  ]
+}

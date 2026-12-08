@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-08 — Politiikka — Uutisvirta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #F0F1EB;
+      --surface: #E7E9E2;
+      --border: #C6CAC0;
+      --rule: #1B1D19;
+      --text: #191C18;
+      --muted: #6A6F65;
+      --accent: #3A6558;
+      --accent-pale: #C6D8D3;
+      --accent-border: #7AB0A4;
+      --stamp: #8A4C34;
+      --font-mono: "Courier Prime", "Courier New", Courier, monospace;
+      --font-serif: "Lora", Georgia, serif;
+      --font-display: "Playfair Display", Georgia, serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121519;
+        --surface: #1A1E22;
+        --border: #282D31;
+        --rule: #D8DDD8;
+        --text: #DCE1DC;
+        --muted: #787E78;
+        --accent: #78B8AB;
+        --accent-pale: #182824;
+        --accent-border: #3D7068;
+        --stamp: #C07A5A;
+      }
+    }
+
+    html { font-size: 18px; }
+    body {
+      font-family: var(--font-serif);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── MASTHEAD ───────────────────────────── */
+    .site-header {
+      border-top: 3px solid var(--rule);
+    }
+    .masthead-row {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0.6rem 1.5rem 0.55rem;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .logo {
+      font-family: var(--font-mono);
+      font-size: 1rem;
+      font-weight: bold;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .masthead-date {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+    .nav-strip {
+      border-top: 1px solid var(--border);
+      border-bottom: 2px solid var(--rule);
+      padding: 0.45rem 1.5rem;
+    }
+    .nav-strip nav {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      gap: 1.75rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .nav-strip a {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .nav-strip a:hover { color: var(--accent); }
+    .nav-strip a.active {
+      color: var(--text);
+      border-bottom: 1.5px solid var(--text);
+    }
+
+    /* ── PAGE ───────────────────────────────── */
+    .page {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 1.75rem 1.5rem 5rem;
+    }
+
+    /* ── TYPOGRAPHY ─────────────────────────── */
+    h1 {
+      font-family: var(--font-display);
+      font-size: 2.1rem;
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      margin-bottom: 0.2rem;
+      text-wrap: balance;
+    }
+    h2 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.32;
+      margin: 2rem 0 0.65rem;
+      text-wrap: balance;
+    }
+    h3 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 400;
+      margin: 1.5rem 0 0.4rem;
+    }
+    p { margin-bottom: 0.9rem; max-width: 68ch; }
+    p:last-child { margin-bottom: 0; }
+    ul, ol { padding-left: 1.4rem; margin-bottom: 0.85rem; }
+    li { margin-bottom: 0.25rem; }
+    a { color: var(--accent); }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.83em;
+      background: var(--surface);
+      padding: 0.1em 0.35em;
+      border: 1px solid var(--border);
+    }
+    hr { border: none; border-top: 1px solid var(--border); margin: 1.75rem 0; }
+
+    /* ── META BAR ───────────────────────────── */
+    .meta {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .meta span + span::before { content: " · "; }
+
+    /* ── DIGEST BODY (Markdown-rendered content) ── */
+    .digest-body h2 {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: normal;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-top: 2px solid var(--text);
+      padding-top: 0.55rem;
+      margin: 2.2rem 0 1.2rem;
+    }
+    .digest-body h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.32;
+      margin: 0 0 0.7rem;
+      text-wrap: balance;
+    }
+
+    /* ── DEEP DIVE (JS-injected wrapper around h3 blocks) ── */
+    .deep-dive {
+      background: var(--accent-pale);
+      border-left: 3px solid var(--accent-border);
+      padding: 1.1rem 1.4rem 1.1rem 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+    .deep-dive p { font-size: 0.97rem; }
+    .deep-dive p:last-child { margin-bottom: 0; }
+
+    /* ── BRIEF LIST (JS-injected class on ul) ── */
+    .brief-list { list-style: none; padding: 0; }
+    .brief-list li {
+      padding: 0.72rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+      line-height: 1.56;
+      max-width: 68ch;
+    }
+    .brief-list li:last-child { border-bottom: none; }
+
+    /* ── DAY NAV ────────────────────────────── */
+    .day-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+    .day-nav a { color: var(--accent); text-decoration: none; }
+    .day-nav a:hover { text-decoration: underline; }
+
+    /* ── ARCHIVE LIST ───────────────────────── */
+    .archive-list { list-style: none; padding: 0; border-top: 2px solid var(--text); }
+    .archive-list li {
+      display: flex;
+      gap: 1.5rem;
+      align-items: baseline;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .archive-list li:last-child { border-bottom: none; }
+    .archive-list .date {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      min-width: 6rem;
+      flex-shrink: 0;
+      letter-spacing: 0.04em;
+    }
+    .archive-list a { color: var(--text); font-size: 0.93rem; text-decoration: none; }
+    .archive-list a:hover { color: var(--accent); }
+
+    /* ── STREAM CARDS ───────────────────────── */
+    .stream-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 0;
+      border-top: 2px solid var(--text);
+    }
+    .stream-card {
+      padding: 1.1rem 2rem 1.1rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .stream-card h2 {
+      font-size: 1rem;
+      margin-top: 0;
+      margin-bottom: 0.2rem;
+      font-weight: 400;
+    }
+    .stream-card h2 a { color: var(--text); text-decoration: none; }
+    .stream-card h2 a:hover { color: var(--accent); }
+    .stream-card .last-updated {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+    .stream-card .last-updated a { color: var(--accent); text-decoration: none; }
+
+    /* ── SOURCES ────────────────────────────── */
+    details {
+      margin-top: 2.5rem;
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }
+    details summary {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      cursor: pointer;
+      list-style: none;
+    }
+    details[open] summary { margin-bottom: 0.6rem; }
+    .source-list { list-style: none; padding: 0; margin-top: 0.4rem; }
+    .source-list li {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .source-list a { color: var(--accent); text-decoration: none; }
+    .source-list a:hover { text-decoration: underline; }
+
+    /* ── DAY SECTION (collapsible per-day digest) ── */
+    .day-section {
+      margin-top: 0;
+      border-top: 2px solid var(--rule);
+      padding-top: 0;
+    }
+    .day-section > summary {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--text);
+      text-transform: none;
+      padding: 1.25rem 0 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 0;
+    }
+    .day-section > summary::-webkit-details-marker { display: none; }
+    .day-section > summary::after {
+      content: "▾";
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+    .day-section:not([open]) > summary::after { content: "▸"; }
+    .day-section-body { padding-bottom: 2.5rem; }
+
+    /* ── ARCHIVE SECTION ────────────────────── */
+    .archive-section {
+      margin-top: 0;
+      border-top: 2px solid var(--rule);
+      padding-top: 0;
+    }
+    .archive-section > summary {
+      padding: 0.9rem 0;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+    .archive-section > summary::-webkit-details-marker { display: none; }
+    .archive-list--plain { border-top: none; margin-top: 0.25rem; }
+
+    /* ── DAY SPACER ─────────────────────────── */
+    .day-spacer {
+      height: 0;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="masthead-row">
+      <a href="../index.html" class="logo">Uutisvirta</a>
+      <span class="masthead-date" id="site-date"></span>
+    </div>
+    <div class="nav-strip">
+      <nav>
+        
+        <a href="../datascience-konsultointi/index.html"
+           >
+          Datascience konsultointi
+        </a>
+        
+        <a href="../era-seikkailu/index.html"
+           >
+          Erä & seikkailu
+        </a>
+        
+        <a href="../politiikka/index.html"
+           class="active">
+          Politiikka
+        </a>
+        
+      </nav>
+    </div>
+  </header>
+  <main class="page">
+    
+<div class="day-nav">
+  <span><a href="2026-12-07.html">← 2026-12-07</a></span>
+  <a href="index.html">↑ Arkisto</a>
+  <span>&nbsp;</span>
+</div>
+
+<div class="meta" style="font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.12em;color:var(--stamp);text-transform:uppercase;border-bottom:none;margin-bottom:0.3rem;padding-bottom:0;">Politiikka</div>
+<h1>2026-12-08</h1>
+<p class="meta">
+  <span>28 uutista</span>
+  <span>gpt-4o-2024-08-06</span>
+  <span>7954 tokenia</span>
+</p>
+
+<div class="digest-body">
+<h2>Päivän yhteenveto</h2>
+<p>Tänään Euroopassa nähtiin merkittäviä poliittisia käänteitä. Ranskassa hallitus vei budjettikeskustelua eteenpäin kiistanalaisella 49.3-menettelyllä, nostattaen kiinnostusta Le Penin roolia kohtaan. Samalla EU pyrkii laajentamaan terveydenhuoltotapauksia sydäntaudeista munuaissairauksiin. Saksan politiikassa AfD nousi merkittävään asemaan ensi kertaa toisen maailmansodan jälkeen.</p>
+<h2>Tärkeimmät uutiset</h2>
+<h3>49.3: Lecornu sotaisten budjettipäätösten keskellä</h3>
+<p>Ranskan hallitus on päättänyt käyttää kiistanalaista 49.3-menettelyä budjetin läpiviemiseksi parlamentissa, mikä mahdollistaa lakiehdotusten hyväksynnän ilman parlamentin äänestystä, ellei epäluottamuslausetta esitetä. Tämä päätös symboloi hallituksen otaksumaa tarvetta edetä rivakasti maan monimutkaisessa poliittisessa ympäristössä, heijastaen Macronin hallinnon pyrkimyksiä jatkaa merkittäviä reformeja vastoin opposition voimakasta vastustusta. <a href="https://www.politico.eu/podcast/playbook-paris-podcast/49-3-lecornu-abat-ses-cartes/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Lue alkuperäinen →</a></p>
+<h3>Le Penin kortit Ranskan politiikassa</h3>
+<p>Ranskan hallitus on asettanut budjetin hyväksymiselle parlamentissa uhkavaatimuksen, mikä asettaa Marine Le Penin huomion keskipisteeseen mahdollisena opposition johtajana tilanteessa, jossa hallituksen ja kansallismielisen liikkeen törmäys on väistämätöntä. Tämä budjetin ympärillä kehittyvä kiista voi vahvistaa Le Penin jalansijaa politiikassa, tarjoten mahdollisuuden saada lisää kannatusta hallituksen tiukkojen toimien vastustajilta. <a href="https://www.politico.eu/article/france-eyes-marine-le-pen-government-budget-ultimatum-parliament/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Lue alkuperäinen →</a></p>
+<h3>Euroopan mahdollisuus parantaa munuaistautien ehkäisyä</h3>
+<p>EU:n neuvoston ehdottama suositus sydäntautien terveystarkastuksista antaa mahdollisuuden tuoda munuaisten terveys keskeiseksi osaksi ehkäisystrategioita. Tämä edellyttää paitsi varhaista diagnoosia, myös tehokkaita hoitopolkuja, tasavertaista hoitopääsyä ja merkittävää potilaiden osallistumista, mikä voisi mahdollistaa kokonaisvaltaisemman lähestymistavan kroonisten sairauksien hallinnassa Euroopassa. <a href="https://www.rapporteur.com/news/beyond-heart-health-europes-opportunity-to-transform-kidney-disease-prevention/">Lue alkuperäinen →</a></p>
+<h2>Lyhytmaininnat</h2>
+<ul>
+<li>Cannesin pormestarin suosion nousu muuttaa Ranskan vuoden 2027 presidentinvaalikisaan liittyviä ennusteita. <a href="https://www.rfi.fr/en/france/20261208-cannes-mayor-s-surge-in-polls-reshapes-france-s-2027-presidential-race">Lue lisää</a></li>
+<li>Turkin ja Afrikan välinen huippukokous Libyassa on viivästynyt, paljastaen Ankaran diplomatian haasteet alueella. <a href="https://www.rfi.fr/en/podcasts/international-report/20261208-turkey-africa-summit-delay-exposes-ankara-s-diplomatic-tightrope-in-libya">Lue lisää</a></li>
+<li>Pohjois-Korean ja Venäjän välisten suhteiden muuttuminen voi heijastua Ukrainan taistelukentälle. <a href="https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149?maca=en-rss-en-all-1573-rdf">Lue lisää</a></li>
+<li>Saksa tasapainoilee jatkaessaan kauppa- ja teknologiakumppanuuttaan Kiinan kanssa yrittäen samalla suojella markkinoitaan. <a href="https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-all-1573-rdf">Lue lisää</a></li>
+<li>Audi on ajautunut konfliktiin ammattiliittojen kanssa suunnitellessaan 12 500 työpaikan vähentämistä kilpailukyvyn parantamiseksi. <a href="https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals">Lue lisää</a></li>
+<li>Ranskan valtio valmistautuu ennennäkemättömiin toimiin vuoden 2027 vaalien järjestämiseksi poliittisen kentän hajaannuksen vuoksi. <a href="https://www.politico.eu/article/en-2027-letat-mobilisera-des-moyens-hors-norme-pour-la-presidentielle-et-les-legislatives/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Lue lisää</a></li>
+<li>Ebolan harvinaisen kannan leviäminen Kongon demokraattisesta tasavallasta muihin Afrikan maihin on aiheuttanut huolia. <a href="https://www.rfi.fr/en/podcasts/spotlight-on-africa/20261208-ebola-in-the-drc-how-a-rare-strain-spread-beyond-its-borders">Lue lisää</a></li>
+<li>Gambian presidentti Adama Barrow on siirtynyt hallitsevaan asemaan kolmannella presidenttikaudellaan. <a href="https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-all-1573-rdf">Lue lisää</a></li>
+<li>Ranskan opiskelijajärjestöt ovat jakautuneita Lecornun myönnytysten suhteen, ja protestit jatkuvat. <a href="https://www.rfi.fr/en/france/20261208-french-students-divided-as-lecornu-s-concessions-fail-to-end-protests">Lue lisää</a></li>
+<li>Serbiassa maan presidentinvaalit näyttävät vaisuilta dramaattisten parlamentaaristen muutosten jälkeen. <a href="https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf">Lue lisää</a></li>
+<li>Syyriassa juhlistetaan presidentti Assadin kukistumisen toista vuosipäivää, kun uusi hallinto lupaa jälleenrakennusta. <a href="https://www.rfi.fr/en/international/20261208-syria-marks-two-years-since-assad-s-fall-as-sharaa-vows-to-rebuild">Lue lisää</a></li>
+<li>EU:n fuusioenergiastrategian menestys riippuu jäsenvaltioiden tuen saamisesta. <a href="https://www.rapporteur.com/news/strong-on-research-short-on-money-eus-fusion-energy-gap-with-us-and-china/">Lue lisää</a></li>
+<li>Nigerian Plateau State on jälleen kaaoksessa väkivaltaisten hyökkäysten aiheuttamana. <a href="https://www.rfi.fr/en/africa/20261208-plateau-attacks-leave-scores-dead-as-nigerian-governor-blames-invasion">Lue lisää</a></li>
+<li>EU:n tekoälystrategia pyrkii hyödyntämään kuluttajien potentiaalia. <a href="https://www.rapporteur.com/opinion/eus-ai-opportunity-building-economic-power-from-the-bottom-up/">Lue lisää</a></li>
+<li>Saksassa AfD:n nousu vallankahvaan edustaa merkittävää käännekohtaa maan politiikassa. <a href="https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power">Lue lisää</a></li>
+<li>AfD:n muodostama Saksan osavaltiollinen hallitus on ensimmäinen laatuaan sitten toisen maailmansodan. <a href="https://www.rfi.fr/en/international/20261208-afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii">Lue lisää</a></li>
+<li>Ulrich Siegmund on Saksan AfD-puolueen noussut, uusi osavaltion pääministeri. <a href="https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf">Lue lisää</a></li>
+<li>AfD:n historiallinen vaalimenestys Saksin-Anhaltissa on herättänyt laajaa keskustelua. <a href="https://www.france24.com/en/video/20261208-afd-three-votes-shy-of-taking-power-in-saxony-anhalt-we-haven-t-seen-anything-like-it-since-1945">Lue lisää</a></li>
+<li>Korkea inflaatio on pakottanut keskuspankit tasapainoilemaan talouskasvun ja hintavakauden välillä. <a href="https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf">Lue lisää</a></li>
+<li>Mark Carneyn Liberaalit menettivät paikan ilmastokriisin aiheuttaman myötävaikutuksen seurauksena Kanadan täytevaaleissa. <a href="https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections">Lue lisää</a></li>
+<li>Yhdistynyt kuningaskunta aikoo kieltää alle 16-vuotiaiden sosiaalisen median käytön toukokuusta lähtien. <a href="https://www.rfi.fr/en/international/20261208-uk-to-ban-social-media-for-under-16s-from-may">Lue lisää</a></li>
+<li>Ukrainan presidentti Zelenskyy katsoo, että Yhdysvaltojen painostus voi lopettaa sodan Venäjän kanssa. <a href="https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf">Lue lisää</a></li>
+<li>Ruotsin Keskustapuolueen kannatus on vaarassa jäädä parlamentin kynnyksen alle. <a href="https://www.thelocal.se/20261208/new-poll-leaves-swedens-centre-party-dangerously-close-to-parliamentary-threshold">Lue lisää</a></li>
+<li>YK:n kaudelle 2027 tekemä 37 miljardin dollarin avustuspyyntö pyrkii turvaamaan alueellisen avun kriisialueilla. <a href="https://www.rfi.fr/en/international/20261208-un-appeals-for-37bn-for-humanitarian-aid-in-2027-climate-health-conflict">Lue lisää</a></li>
+<li>Saksassa AfD:n ehdokas Ulrich Siegmund valittiin post-war historian ensimmäiseksi osavaltiopääministeriksi Saksin-Anhaltissa. <a href="https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state">Lue lisää</a></li>
+</ul>
+
+</div>
+
+<details>
+  <summary>Lähteet (40)</summary>
+  <ul class="source-list">
+    
+    <li><a href="https://www.rfi.fr/en/france/20261208-cannes-mayor-s-surge-in-polls-reshapes-france-s-2027-presidential-race" target="_blank" rel="noopener">Cannes mayor's surge in polls reshapes France's 2027 presidential race</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.politico.eu/podcast/playbook-paris-podcast/49-3-lecornu-abat-ses-cartes/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication" target="_blank" rel="noopener">49.3 : Lecornu abat ses cartes</a> <span style="color:var(--muted)">— Politico Europe</span></li>
+    
+    <li><a href="https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Senegal: Is Russia intentionally forging a political crisis in Dakar?</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/international/20261208-french-tiktok-star-under-house-arrest-in-kazakhstan-after-racist-airport-clash" target="_blank" rel="noopener">French TikTok star under house arrest in Kazakhstan after 'racist' airport clash</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.politico.eu/article/france-eyes-marine-le-pen-government-budget-ultimatum-parliament/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication" target="_blank" rel="noopener">All eyes on Le Pen as French government triggers budget ultimatum in parliament</a> <span style="color:var(--muted)">— Politico Europe</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/podcasts/international-report/20261208-turkey-africa-summit-delay-exposes-ankara-s-diplomatic-tightrope-in-libya" target="_blank" rel="noopener">Turkey-Africa summit delay exposes Ankara's diplomatic tightrope in Libya</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Is the North Korea-Russia alliance on the rocks?</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Germany treads carefully in 'de-risking' China partnership</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals" target="_blank" rel="noopener">Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals</a> <span style="color:var(--muted)">— The Guardian — World</span></li>
+    
+    <li><a href="https://www.rapporteur.com/news/beyond-heart-health-europes-opportunity-to-transform-kidney-disease-prevention/" target="_blank" rel="noopener">Beyond heart health: Europe’s opportunity to transform kidney disease prevention [Partner Content]</a> <span style="color:var(--muted)">— EURACTIV</span></li>
+    
+    <li><a href="https://www.politico.eu/article/en-2027-letat-mobilisera-des-moyens-hors-norme-pour-la-presidentielle-et-les-legislatives/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication" target="_blank" rel="noopener">En 2027, l’Etat mobilisera des moyens hors norme pour la présidentielle et les législatives</a> <span style="color:var(--muted)">— Politico Europe</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/podcasts/spotlight-on-africa/20261208-ebola-in-the-drc-how-a-rare-strain-spread-beyond-its-borders" target="_blank" rel="noopener">Ebola in the DRC: how a rare strain spread beyond its borders</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">What Barrow's third term means for Gambia</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/france/20261208-french-students-divided-as-lecornu-s-concessions-fail-to-end-protests" target="_blank" rel="noopener">French students divided as Lecornu's concessions fail to end protests</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.thelocal.se/20261208/look-past-the-swedish-stereotypes-a-career-guides-advice" target="_blank" rel="noopener">'Look past the Swedish stereotypes': a career guide's advice</a> <span style="color:var(--muted)">— The Local Sweden</span></li>
+    
+    <li><a href="https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Serbia: Muted presidential race after a political earthquake</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/international/20261208-syria-marks-two-years-since-assad-s-fall-as-sharaa-vows-to-rebuild" target="_blank" rel="noopener">Syria marks two years since Assad's fall as Sharaa vows to rebuild</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.rapporteur.com/news/strong-on-research-short-on-money-eus-fusion-energy-gap-with-us-and-china/" target="_blank" rel="noopener">Strong on research, short on money: EU’s fusion energy gap with US and China [Partner Content]</a> <span style="color:var(--muted)">— EURACTIV</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/africa/20261208-plateau-attacks-leave-scores-dead-as-nigerian-governor-blames-invasion" target="_blank" rel="noopener">Plateau attacks leave scores dead as Nigerian governor blames 'invasion'</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.rapporteur.com/opinion/eus-ai-opportunity-building-economic-power-from-the-bottom-up/" target="_blank" rel="noopener">EU’s AI Opportunity: Building Economic Power From the Bottom Up [Promoted Content]</a> <span style="color:var(--muted)">— EURACTIV</span></li>
+    
+    <li><a href="https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Pakistan attacks Afghan site after terror attack on mine project</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese" target="_blank" rel="noopener">Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese</a> <span style="color:var(--muted)">— The Guardian — World</span></li>
+    
+    <li><a href="https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power" target="_blank" rel="noopener">Live: Chancellor Merz calls far-right AfD takeover a 'profound turning point' for Germany</a> <span style="color:var(--muted)">— France 24 — Europe</span></li>
+    
+    <li><a href="https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Ethiopian athlete, 20, dies with husband named as suspect</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/international/20261208-afd-forms-germany-s-first-far-right-state-govt-since-world-war-ii" target="_blank" rel="noopener">AfD forms Germany's first far-right state govt since World War II</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Who is Ulrich Siegmund, Germany's first AfD premier?</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.france24.com/en/video/20261208-afd-three-votes-shy-of-taking-power-in-saxony-anhalt-we-haven-t-seen-anything-like-it-since-1945" target="_blank" rel="noopener">Unprecedented AfD electoral success in Saxony-Anhalt: ‘We haven't seen anything like it since 1945’</a> <span style="color:var(--muted)">— France 24 — Europe</span></li>
+    
+    <li><a href="https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Soaring prices: Can central banks bring inflation under control?</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Australian police charge accountant with spying for China</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections" target="_blank" rel="noopener">Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains</a> <span style="color:var(--muted)">— The Guardian — World</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/international/20261208-uk-to-ban-social-media-for-under-16s-from-may" target="_blank" rel="noopener">UK to ban social media for under-16s from May</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.thelocal.se/20261208/it-feels-so-anti-democratic-the-locals-readers-on-swedens-new-government" target="_blank" rel="noopener">'It feels so anti-democratic': The Local's readers on Sweden's new government</a> <span style="color:var(--muted)">— The Local Sweden</span></li>
+    
+    <li><a href="https://www.thelocal.se/20261208/new-poll-leaves-swedens-centre-party-dangerously-close-to-parliamentary-threshold" target="_blank" rel="noopener">New poll leaves Sweden's Centre Party dangerously close to parliamentary threshold</a> <span style="color:var(--muted)">— The Local Sweden</span></li>
+    
+    <li><a href="https://www.thelocal.se/20261208/today-in-sweden-why-emergency-alert-test-was-delayed-and-voter-backlash-for-centre-party" target="_blank" rel="noopener">Today in Sweden: Why emergency alert test was delayed – and voter backlash for Centre Party?</a> <span style="color:var(--muted)">— The Local Sweden</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/international/20261208-un-appeals-for-37bn-for-humanitarian-aid-in-2027-climate-health-conflict" target="_blank" rel="noopener">UN appeals for $37bn to cover vital humanitarian aid in 2027</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state" target="_blank" rel="noopener">Germany’s Siegmund elected first far-right premier in eastern state since WWII</a> <span style="color:var(--muted)">— France 24 — Europe</span></li>
+    
+    <li><a href="https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen" target="_blank" rel="noopener">‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen</a> <span style="color:var(--muted)">— The Guardian — World</span></li>
+    
+    <li><a href="https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars" target="_blank" rel="noopener">‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars</a> <span style="color:var(--muted)">— The Guardian — World</span></li>
+    
+  </ul>
+</details>
+
+
+  </main>
+  <script>
+    (function() {
+      var d = new Date();
+      var days = ['Su','Ma','Ti','Ke','To','Pe','La'];
+      var months = ['tammik.','helmik.','maalisk.','huhtik.','toukok.','kesäk.','heinäk.','elok.','syysk.','lokak.','marrask.','jouluk.'];
+      var el = document.getElementById('site-date');
+      if (el) el.textContent = days[d.getDay()] + ' ' + d.getDate() + '. ' + months[d.getMonth()] + ' ' + d.getFullYear();
+
+      document.querySelectorAll('a[href]').forEach(function(a) {
+        var href = a.getAttribute('href');
+        if (href && href.startsWith('http')) {
+          a.setAttribute('target', '_blank');
+          a.setAttribute('rel', 'noopener');
+        }
+      });
+
+      document.querySelectorAll('.digest-body').forEach(function(body) {
+        body.querySelectorAll('h3').forEach(function(h3) {
+          var div = document.createElement('div');
+          div.className = 'deep-dive';
+          h3.parentNode.insertBefore(div, h3);
+          div.appendChild(h3);
+          var next = div.nextSibling;
+          while (next && next.nodeName !== 'H2' && next.nodeName !== 'H3') {
+            var n = next.nextSibling;
+            div.appendChild(next);
+            next = n;
+          }
+        });
+        body.querySelectorAll('ul').forEach(function(ul) {
+          ul.classList.add('brief-list');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
