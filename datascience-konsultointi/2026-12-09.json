@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-09",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Microsoft julkaisi päivityksiä agenttien viitekehyksiin, korostaen julistavien työnkulkujen parannuksia turvallisempia ja luotettavampia ulospäin suuntautuvia pyyntöjä varten. Lisäksi MIT Technology Review raportoi, miten petosten ehkäiseminen voi toimia kasvun katalysaattorina.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>Update julistaviin työnkulkuihin – Microsoft Agent Framework</h3>\n<p>Microsoftin Agent Framework -blogissa käsiteltiin julistavien työnkulkujen päivittämistä siten, että ne parantavat ulospäin suuntautuvien pyyntöjen turvallisuutta ja luotettavuutta. Tämä tarkoittaa parempia työkaluja ja käytäntöjä agenttikehityksessä, erityisesti liittyen vaarallisten verkkopyyntöjen hallintaan ja autentikointiin. Päivitys sisältää yksityiskohtaisia suosituksia, kuten autentikoinnin kirkastamista sekä virheiden käsittelyn parantamista. Microsoftin tavoitteena on yksinkertaistaa kehittäjien työtä ja lisätä toimintojen luotettavuutta agenttijärjestelmien kehittämisessä, korostaen yhteensopivuutta .NET-, Python- ja MCP-ympäristöissä. Päivitykset eivät vain lisää turvallisuutta, vaan mahdollistavat myös paremman suorituskyvyn ja integroinnin muihin järjestelmiin. <strong><a href=\"https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests/\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>MIT Technology Review kirjoittaa, kuinka finansiointialustalla Fundwell petosten ehkäiseminen voi edistää yrityksen kasvua. He kehittävät laajempaa digitaalisten ja taloudellisten työkalujen valikoimaa, mikä auttaa yrityksiä hallinnoimaan rahojaan tehokkaammin. <a href=\"https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 2,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1843,
+  "output_tokens": 482,
+  "sources": [
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
+      "url": "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests/",
+      "source_name": "Microsoft Agent Framework Blog"
+    }
+  ],
+  "homepage_candidates": [
+    {
+      "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
+      "source_name": "Microsoft Agent Framework Blog",
+      "source_url": "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests/",
+      "published_at": "2026-12-08T18:33:05+00:00",
+      "summary": "Microsoft Agent Framework .NET 1.28.0 and Python 1.25.0 change how declarative workflows call HTTP APIs and MCP tools. The .NET 1.29.0 release adds an allowed-host requirement and changes HTTP factory configuration for the .NET MCP handler. If you use these features, update your handler setup when y",
+      "why_relevant": "Tämä muuttaa suoraan sitä, miten MAF:lla rakennettujen declarative workflow -agenttien ulkoiset HTTP- ja MCP-kutsut kannattaa toteuttaa turvallisesti, joten sinun kannattaa päivittää arkkitehtuuriohjeet heti.",
+      "homepage_eligible": true,
+      "homepage_score": 92,
+      "keep_days": 5,
+      "personal_relevance": 5,
+      "strategic_importance": 5,
+      "actionability": 5,
+      "novelty": 5,
+      "event_key": "microsoft-agent-framework-declarative-workflows-outbound-requests",
+      "category": "tärkea"
+    }
+  ]
+}

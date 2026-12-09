@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-09",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään uutisissa korostuu lasten liikunnan lisääminen koulujen kautta Suomessa, karhun salametsästäjien toiminnan paljastuminen Pohjois-Carolinassa sekä dramaattinen metsästystarina Michiganista, jossa metsästäjä selvisi täpärästi hengenvaarallisesta tilanteesta jättikarhun kanssa.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Suomen Latu painottaa LIITU-trendiraporttiin viitaten, että lasten liikunta on vähentynyt merkittävästi. Järjestö yhdessä Pyöräliiton ja Pyöräilykuntien verkoston kanssa esittää tulevalle hallitukselle aloitteita, joilla jokaiselle koululaiselle taataan pyörä ja turvallinen koulumatka ympäri vuoden. <a href=\"https://www.suomenlatu.fi/ulkoilu-on-edullisin-tapa-edistaa-lasten-liikunnallista-elamantapaa-jokaisella-koululaisella-pitaa-olla-pyora-ja-turvallinen-ympari-vuoden-ajettava-koulumatka/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Pohjois-Carolinassa 30 henkilöä, mukaan lukien poliisipäällikkö, on syytetty karhujen salametsästyksestä. Syytteet sisältävät useita tapauksia, mukaan lukien vakavan rikossyytteen, jossa isä ja hänen poikansa kiduttivat ja tappoivat 35 mustakarhua. <a href=\"https://www.outdoorlife.com/conservation/police-chief-charged-north-carolina-bear-poaching-ring/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Michiganissa metsästäjä oli hengenvaarassa metsästäessään osavaltion ennätyssuuruista mustakarhua. Vaarallisen tilanteen yksityiskohdat ja metsästäjän selviytymistarina ovat jääneet yhtä ikoniseen asemaan kuin itse karhun poikkeuksellinen koko. <a href=\"https://www.outdoorlife.com/hunting/michigan-record-black-bear/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 3,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1697,
+  "output_tokens": 451,
+  "sources": [
+    {
+      "title": "This Writer Tracked Bear Attacks in 2026. What He Found Was Unprecedented",
+      "url": "https://www.outdoorlife.com/survival/new-bear-attack-database/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Nepali Guide Completes 208th Climb of Elbrus",
+      "url": "https://explorersweb.com/nepali-guide-completes-208th-climb-of-elbrus/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "Bristol Bay Was Once Haunted By a Mad Trapper Who Spent Decades on the Run",
+      "url": "https://www.outdoorlife.com/adventure/bristol-bay-was-once-haunted-by-a-mad-trapper-who-spent-decades-on-the-run/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "The Himalayan Database Strips Marco Confortola of Another 8,000m Summit",
+      "url": "https://explorersweb.com/the-himalayan-database-strips-marco-confortola-of-another-8000m-summit/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "Old-School Tactics for Catching Crappies All Year Long (No FFS Required)",
+      "url": "https://www.outdoorlife.com/fishing/old-school-tactics-for-catching-crappies/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Suomen Latu: Jokaisella koululaisella pitää olla pyörä ja turvallinen, ympäri vuoden ajettava koulumatka",
+      "url": "https://www.suomenlatu.fi/ulkoilu-on-edullisin-tapa-edistaa-lasten-liikunnallista-elamantapaa-jokaisella-koululaisella-pitaa-olla-pyora-ja-turvallinen-ympari-vuoden-ajettava-koulumatka/",
+      "source_name": "Suomen Latu"
+    },
+    {
+      "title": "Police Chief Among 30 Charged in North Carolina Bear-Poaching Ring",
+      "url": "https://www.outdoorlife.com/conservation/police-chief-charged-north-carolina-bear-poaching-ring/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "‘I Almost Had a Heart Attack.’ Illinois Public Land Hunter Takes a 180-Class Buck",
+      "url": "https://www.outdoorlife.com/hunting/i-almost-had-a-heart-attack-illinois-public-land-hunter-takes-a-180-class-buck/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "“He Could Feel His Skull Being Crushed.” A Hunter Nearly Died Chasing a Record Black Bear",
+      "url": "https://www.outdoorlife.com/hunting/michigan-record-black-bear/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Two-Summit Linkup in Patagonia",
+      "url": "https://explorersweb.com/two-summit-linkup-in-patagonia/",
+      "source_name": "ExploresWeb"
+    }
+  ],
+  "homepage_candidates": []
+}
