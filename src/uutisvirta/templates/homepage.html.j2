@@ -104,6 +104,17 @@
   <p class="subtitle">Viimeisen 7 vuorokauden tärkeimmät — {{ today }}</p>
 </div>
 
+{% if briefing.topics %}
+<section aria-label="Päivän aamukatsaus">
+  <h2>Viimeisin aamukatsaus · {{ briefing.date|e }}</h2>
+  {% if briefing.audio %}
+  <p>Kuuntele aamukatsaus · synteettinen lukijaääni</p>
+  <audio controls preload="none" style="max-width:100%" aria-label="Kuuntele aamukatsaus" src="aamu/{{ briefing.audio|e }}"></audio>
+  {% endif %}
+  <p><a href="aamu/{{ briefing.date|e }}.html">Käsikirjoitus ja lähteet</a></p>
+</section>
+{% endif %}
+
 {% if featured %}
 <div class="featured">
   <div class="featured-stream-label">{{ featured.stream_name }}</div>

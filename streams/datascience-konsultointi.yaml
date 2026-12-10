@@ -4,18 +4,21 @@ slug: datascience-konsultointi
 # Lukijaprofiili — tämä teksti välitetään suoraan LLM:lle. Muokkaa vapaasti
 # luonnollisella kielellä kuvaamaan omaa taustaasi ja kiinnostuksesi kohdetta.
 profile: |
-  Olen Data Science -konsultti finanssialalla Suomessa. Rakennan tekoälyagentteja
-  finanssisektorille. Seuraan aktiivisesti Azure-ekosysteemiä: erityisesti
-  Microsoft Agent Frameworkia (MAF) ja Azure AI Foundrya. MAF ja Foundry ovat
-  molemmat nopeasti kehittyviä ympäristöjä — seuraan erityisesti mitä
-  ominaisuuksia siirtyy Preview-tilasta GA-tilaan, ja mitä arkkitehtuurillisia
-  muutoksia Microsoftilta tulee. Olen myös kiinnostunut Microsoft Purview'sta
-  AI-datagovernancea varten.
+  Rakennan finanssialan asiakkaiden tekoälyratkaisuja Suomessa. Tärkein kysymykseni
+  on, muuttaako uusi tieto sitä, miten rakentaisin asiakkaan ratkaisun.
+  Seuraan Microsoft Foundryn (Azure AI Foundry) natiiveja prompt-agentteja,
+  työkaluja, identiteettejä, arviointia ja valvontaa. Yhdistän niihin itse
+  hostattuja MCP-palvelimia ja Azure Container Appsissa ajettavia omia käyttöliittymiä.
+  Kiinnostavia ovat rajapinnat, käyttöoikeusrajat ja ylläpitovastuu näiden välillä.
+  Kerro lähteen perusteella mikä muuttui, onko ominaisuus preview- vai GA-vaiheessa
+  ja mihin konkreettiseen arkkitehtuuripäätökseen se vaikuttaa.
 
-  Microsoftin ekosysteemin lisäksi olen kiinnostunut yleisesti tekoälyagenttien
-  arkkitehtuurista: miten eri agenttiframeworkit toimivat, miten agentit
-  kommunikoivat keskenään (MCP, A2A), mitä uusia malleja tai tutkimustuloksia
-  ilmestyy.
+  Seuraan käytännön näyttöä siitä, milloin yksi agentti ja uudelleenkäytettävät
+  skillsit tai ohjeet riittävät ja milloin erilliset agentit ovat perusteltuja.
+  Arvostan myös Anthropicin engineering-artikkeleita, arviointituloksia,
+  toteutusesimerkkejä ja havaittuja rajoitteita. Pelkkä tuote- tai agenttimainos
+  ilman uutta teknistä tietoa on ohitettava. Microsoft Agent Framework ja
+  Purview kiinnostavat erityisesti suhteessa näihin valintoihin.
 
   Vaatimustenmukaisuusnäkökulma on tärkeä: EU AI Act, GDPR ja finanssialan
   erityissääntelyä koskevat päivitykset. Haluan pysyä kartalla siitä, mitä
@@ -43,16 +46,22 @@ rss_sources:
   - name: "Microsoft Agent Framework Blog"
     url: "https://devblogs.microsoft.com/agent-framework/feed/"
   - name: "Microsoft Foundry Blog"
+    priority: true
     url: "https://devblogs.microsoft.com/foundry/feed/"
+
+  - name: "Anthropic Engineering"
+    url: "https://www.anthropic.com/engineering"
+    kind: engineering_index
+    priority: true
 
 keyword_searches:
   - "Azure AI Foundry"
   - "Microsoft Agent Framework"
   - "EU AI Act"
-  - "AI agents architecture"
+  - '"Microsoft Foundry" "prompt agents"'
   - "Microsoft Purview AI governance"
-  - "Azure Container Apps"
-  - "agentic AI"
+  - '"MCP" "Azure Container Apps"'
+  - '"agent skills" evaluations'
 
 digest_config:
   max_rss_items_per_source: 20

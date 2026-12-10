@@ -490,6 +490,16 @@ def generate_digest(
             ", ".join(str(c["homepage_score"]) for c in homepage_candidates),
         )
 
+    briefing_items = []
+    for entry in raw_classifications:
+        item = items[entry["index"]]
+        if categories.get(item.url) == "tärkea":
+            briefing_items.append({
+                "title": item.title, "source_url": item.url, "source_name": item.source_name,
+                "summary": item.summary, "event_key": entry.get("event_key", ""),
+                "score": entry.get("homepage_score", 0), "relevance": entry.get("relevance", 0),
+                "why_relevant": entry.get("why_relevant", ""),
+            })
     json_path = stream_dir / f"{date_str}.json"
     json_path.write_text(json.dumps({
         "date": date_str,
@@ -502,6 +512,7 @@ def generate_digest(
         "output_tokens": response.output_tokens,
         "sources": [{"title": i.title, "url": i.url, "source_name": i.source_name} for i in items],
         "homepage_candidates": homepage_candidates,
+        "briefing_items": briefing_items,
     }, ensure_ascii=False, indent=2), encoding="utf-8")
 
     _rebuild_stream_index(stream_config, stream_dir, output_dir, all_streams)

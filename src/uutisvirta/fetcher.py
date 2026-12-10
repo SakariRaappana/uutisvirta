@@ -1,12 +1,17 @@
 from __future__ import annotations
 
+from calendar import timegm
+from itertools import islice
 import logging
 import urllib.parse
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from datetime import datetime, timezone, timedelta
 from typing import Any
 
 import feedparser
+import httpx
+
+from . import publisher
 
 log = logging.getLogger(__name__)
 
@@ -48,18 +53,52 @@ def fetch(stream_config: dict) -> list[NewsItem]:
         except Exception as exc:
             log.warning("Google News fetch failed for '%s': %s", keyword, exc)
 
-    items = _deduplicate(items)
+    priority = [s["name"] for s in stream_config.get("rss_sources", []) if s.get("priority")]
+    items.sort(key=lambda i: i.source_name not in priority)
+    for item in items:
+        if item.source_name in priority and _is_likely_paywalled(item):
+            try:
+                item.summary = publisher.read_page(item.url).introduction() or item.summary
+            except httpx.HTTPError as exc:
+                log.warning("Johdannon haku epäonnistui: %s", exc)
     before_paywall = len(items)
     items = [i for i in items if not _is_likely_paywalled(i)]
     dropped = before_paywall - len(items)
     if dropped:
         log.info("Filtered %d likely-paywalled items", dropped)
+    items = _deduplicate(items)
     items.sort(key=lambda x: x.published_dt, reverse=True)
-    return items[:max_final]
+    reserved = []
+    for name in priority:
+        reserved.extend(islice((i for i in items if i.source_name == name), 2))
+    reserved_urls = {item.url for item in reserved}
+    selected = (reserved + [i for i in items if i.url not in reserved_urls])[:max_final]
+    return sorted(selected, key=lambda i: i.published_dt, reverse=True)
 
 
 def _fetch_rss(source: dict, cutoff: datetime, max_items: int) -> list[NewsItem]:
-    parsed = feedparser.parse(source["url"])
+    url = source["url"]
+    if source.get("kind") == "engineering_index":
+        index = publisher.read_page(url)
+        if index.feed_url:
+            feed_url = urllib.parse.urljoin(url, index.feed_url)
+            if urllib.parse.urlsplit(feed_url).netloc == urllib.parse.urlsplit(url).netloc:
+                return _fetch_rss({**source, "kind": "rss", "url": feed_url}, cutoff, max_items)
+        items = []
+        for article_url in islice(publisher.article_urls(index, url), max_items):
+            try:
+                page = publisher.read_page(article_url)
+            except httpx.HTTPError as exc:
+                log.warning("Artikkelin haku epäonnistui: %s", exc)
+                continue
+            published = page.publication_date()
+            title = page.meta.get("og:title") or next(
+                (entry["headline"] for entry in page.structured if entry.get("headline")), ""
+            )
+            if title and published and cutoff <= published <= datetime.now(timezone.utc):
+                items.append(NewsItem(title, article_url, page.introduction(), published, source["name"], "web"))
+        return items
+    parsed = feedparser.parse(url)
     source_type = source.get("source_type", "rss")
     items = []
     for entry in parsed.entries[:max_items]:
@@ -116,8 +155,7 @@ def _parse_feed_date(entry: Any) -> datetime | None:
         val = getattr(entry, attr, None)
         if val:
             try:
-                import time
-                ts = time.mktime(val)
+                ts = timegm(val)
                 return datetime.fromtimestamp(ts, tz=timezone.utc)
             except Exception:
                 pass

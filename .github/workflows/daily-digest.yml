@@ -12,6 +12,10 @@ permissions:
   pages: write     # Pages-deployment
   id-token: write  # OIDC-autentikointi deploy-pages-actionia varten
 
+concurrency:
+  group: daily-digest-publication
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -36,6 +40,20 @@ jobs:
           pip install uv
           uv pip install --system -e .
 
+      - name: Asenna FFmpeg, jos se puuttuu
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+
+      - name: Palauta viimeisin äänite uusinta-ajoa tai hiljaista päivää varten
+        if: ${{ hashFiles('output/aamu/latest.json') != '' }}
+        uses: actions/cache/restore@v4
+        with:
+          path: output/aamu/*.mp3
+          key: morning-audio-${{ hashFiles('output/aamu/latest.json') }}
+
       - name: Aja Uutisvirta
         env:
           LLM_PROVIDER: openai
@@ -43,13 +61,20 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: uutisvirta --force
 
+      - name: Säilytä tuotettu äänite seuraavaa ajoa varten
+        if: ${{ hashFiles('output/aamu/*.mp3') != '' }}
+        uses: actions/cache/save@v4
+        with:
+          path: output/aamu/*.mp3
+          key: morning-audio-${{ hashFiles('output/aamu/latest.json') }}
+
       # Commitoi uudet tiedostot gh-pages-haaraan historian säilyttämiseksi.
       - name: Commitoi ja pushi gh-pages
         working-directory: output
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
+          git add -A -- . ':(exclude)aamu/*.mp3'
           git diff --staged --quiet || git commit -m "Digest $(date -u +%Y-%m-%d)"
           git push
 

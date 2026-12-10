@@ -1,0 +1,35 @@
+{% extends "base.html.j2" %}
+{% block title %}Aamukatsaus {{ episode.date }} · Uutisvirta{% endblock %}
+{% block content %}
+<h1>Aamukatsaus <time>{{ episode.date }}</time></h1>
+{% if audio %}
+<p>Synteettinen lukijaääni</p>
+<audio controls preload="none" style="max-width:100%" aria-label="Kuuntele aamukatsaus" src="{{ audio }}"></audio>
+{% endif %}
+{% if episode.topics %}
+{% for topic in episode.topics %}
+<section id="nosto-{{ loop.index }}">
+  <h2>{{ loop.index }}. {{ topic.title }}</h2>
+  {% for paragraph in topic.speech.split('\n\n') %}<p>{{ paragraph }}</p>{% endfor %}
+  <p><a href="../{{ topic.digest }}">Lue päivän digesti</a> · <a href="{{ topic.source_url }}">{{ topic.source_name }}</a></p>
+</section>
+{% endfor %}
+<button type="button" id="copy">Kopioi katsaus</button>
+<output id="copied" aria-live="polite"></output>
+<script>
+document.getElementById('copy').onclick = async function () {
+  const topics = {{ episode.topics | tojson }};
+  const text = topics.map((topic, index) => [
+    (index + 1) + '. ' + topic.title, topic.speech, topic.source_url,
+    new URL('../' + topic.digest, location.href).href
+  ].join('\n')).join('\n\n');
+  try {
+    await navigator.clipboard.writeText('Aamukatsaus {{ episode.date }}\n\n' + text);
+    document.getElementById('copied').textContent = 'Katsaus kopioitu.';
+  } catch {
+    document.getElementById('copied').textContent = 'Kopiointi estyi. Voit valita ja kopioida tekstin sivulta.';
+  }
+};
+</script>
+{% else %}<p>Tälle päivälle ei noussut uutta lähetysaihetta.</p>{% endif %}
+{% endblock %}

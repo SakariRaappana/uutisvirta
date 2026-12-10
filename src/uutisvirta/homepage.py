@@ -285,7 +285,17 @@ def build_homepage(
         loader=FileSystemLoader(str(TEMPLATES_DIR)),
         autoescape=select_autoescape(["html"]),
     )
+    briefing = {}
+    latest = output_dir / "aamu" / "latest.json"
+    if latest.is_file():
+        try:
+            briefing = json.loads(latest.read_text(encoding="utf-8"))
+            if briefing.get("audio") and not (latest.parent / briefing["audio"]).is_file():
+                briefing["audio"] = None
+        except (OSError, ValueError):
+            log.warning("Aamukatsauksen tietoja ei voitu lukea")
     html = env.get_template("homepage.html.j2").render(
+        briefing=briefing,
         today=today.isoformat(),
         featured=featured,
         sections=sections,

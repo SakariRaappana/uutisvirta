@@ -10,7 +10,7 @@ import click
 import yaml
 from dotenv import load_dotenv
 
-from . import fetcher, generator
+from . import briefing, fetcher, generator
 
 log = logging.getLogger("uutisvirta")
 
@@ -85,6 +85,7 @@ def main(dry_run: bool, force: bool, stream: str | None, open_browser: bool, fet
         _print_fetch_summary(configs)
         return
 
+    generated = []
     errored_streams: list[str] = []
     for cfg in configs:
         slug = cfg.get("slug", "unknown")
@@ -92,15 +93,22 @@ def main(dry_run: bool, force: bool, stream: str | None, open_browser: bool, fet
         try:
             items = fetcher.fetch(cfg)
             log.info("Haettiin %d uutista streamille %s", len(items), slug)
-            generator.generate_digest(
+            digest = generator.generate_digest(
                 cfg, items, run_date, output_dir,
                 dry_run=dry_run, force=force,
             )
+            if digest is not None:
+                generated.append(cfg)
         except Exception as exc:
             log.error("Stream %s epäonnistui: %s", slug, exc, exc_info=True)
             errored_streams.append(slug)
 
     if not dry_run:
+        if stream is None and not errored_streams:
+            try:
+                briefing.build(all_configs, output_dir, run_date, generated=generated)
+            except Exception:
+                log.exception("Aamukatsauksen luonti epäonnistui.")
         try:
             generator.build_homepage(all_configs, output_dir, run_date)
         except Exception as exc:

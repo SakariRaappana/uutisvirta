@@ -18,6 +18,13 @@ class LLMClient:
         self._client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
         self._model = os.environ.get("OPENAI_MODEL", "gpt-4o")
 
+    def synthesize(self, text: str, *, audio_format: str = "mp3") -> bytes:
+        audio = self._client.audio.speech.create(
+            model="gpt-4o-mini-tts", voice="marin", input=text, response_format=audio_format,
+            instructions="Lue suomeksi rauhallisena radiojuontajana. Pidä aiheiden välissä lyhyt tauko.",
+        )
+        return audio.content
+
     def complete(
         self,
         system_prompt: str,
