@@ -18,6 +18,8 @@ concurrency:
 
 jobs:
   build:
+    outputs:
+      briefing_sha: ${{ steps.briefing.outputs.sha }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout koodi (main)
@@ -78,6 +80,11 @@ jobs:
           git diff --staged --quiet || git commit -m "Digest $(date -u +%Y-%m-%d)"
           git push
 
+      - name: Tallenna julkaistavan katsauksen tarkiste
+        id: briefing
+        run: |
+          echo "sha=$(sha256sum output/aamu/latest.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+
       # Pakkaa output/-kansio artifaktiksi deploy-jobbia varten.
       - name: Pakkaa sivusto Pages-artifaktiksi
         uses: actions/upload-pages-artifact@v3
@@ -96,3 +103,43 @@ jobs:
       - name: Julkaise GitHub Pagesiin
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Tarkista julkaistu aamukatsaus
+        env:
+          SITE: ${{ steps.deployment.outputs.page_url }}
+          EXPECTED_SHA: ${{ needs.build.outputs.briefing_sha }}
+        run: |
+          python - <<'PYTHON'
+          import hashlib
+          import json
+          import os
+          import time
+          from urllib.request import urlopen
+          from urllib.parse import urljoin
+
+          base = os.environ["SITE"].rstrip("/") + "/"
+          def read(path):
+              with urlopen(urljoin(base, path) + "?release=" + os.environ["GITHUB_RUN_ID"], timeout=20) as response:
+                  return response.read()
+
+          for attempt in range(10):
+              try:
+                  manifest = read("aamu/latest.json")
+                  assert hashlib.sha256(manifest).hexdigest() == os.environ["EXPECTED_SHA"], "Vanha katsaus"
+                  episode = json.loads(manifest)
+                  home = read("index.html")
+                  if episode["topics"]:
+                      read("aamu/" + episode["date"] + ".html")
+                  if episode["audio"]:
+                      path = "aamu/" + episode["audio"]
+                      assert path.encode() in home, "Etusivulta puuttuu äänisoitin"
+                      audio = read(path)
+                      assert len(audio) > 1024 and (audio.startswith(b"ID3") or audio[0] == 255), "Virheellinen MP3"
+                      print(f"Live MP3: {len(audio)} bytes, {base}{path}")
+                  print(f"Live briefing: {episode['date']}, {len(episode['topics'])} topics")
+                  break
+              except Exception:
+                  if attempt == 9:
+                      raise
+                  time.sleep(8)
+          PYTHON

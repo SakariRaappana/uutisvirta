@@ -106,12 +106,13 @@ def test_engineering_index_dates_and_links(monkeypatch):
     base = "https://www.anthropic.com/engineering"
     now = datetime.now(timezone.utc)
     pages = {base: page(''.join(f'<a href="{href}">Article</a>' for href in [
-        "/engineering/skills", "/engineering/skills#section", "/engineering/outdated",
+        "/research/skills", "/research/skills#section", "/engineering/outdated",
         "/engineering/undated", "https://example.org/engineering/unrelated",
     ]))}
     for slug, published in [("skills", now), ("outdated", now - timedelta(days=4)), ("undated", None)]:
         meta = f'<meta property="article:published_time" content="{published.isoformat()}">' if published else ""
-        pages[f"{base}/{slug}"] = page(f'<meta property="og:title" content="{slug}">{meta}<p>'
+        section = "research" if slug == "skills" else "engineering"
+        pages[f"https://www.anthropic.com/{section}/{slug}"] = page(f'<meta property="og:title" content="{slug}">{meta}<p>'
                                        + "Substantial engineering detail. " * 8 + "</p>")
     monkeypatch.setattr(publisher, "read_page", pages.__getitem__)
     result = fetcher._fetch_rss({"kind": "engineering_index", "name": "Anthropic", "url": base},

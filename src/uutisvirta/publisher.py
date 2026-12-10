@@ -114,7 +114,8 @@ def article_urls(page, index):
         path = url.path.rstrip("/")
         if (url.scheme, url.netloc) != (root.scheme, root.netloc):
             continue
-        if path.rpartition("/")[0] != root.path.rstrip("/") or path in seen:
+        # Engineering's index also links articles published under /research/.
+        if path.rpartition("/")[0] not in (root.path.rstrip("/"), "/research") or path in seen:
             continue
         seen.add(path)
         yield url._replace(path=path, query="", fragment="").geturl()
