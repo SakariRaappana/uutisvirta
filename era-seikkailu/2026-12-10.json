@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-10",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Metsästäjäliitto esittää, että hirvikoirien käyttöä pitäisi vapauttaa ASF-alueilla kaakkoisessa Suomessa. Lisäksi BLM myy kiistanalaisia maa-alueita Yhdysvalloissa, ja uusi kiikarikotelomalli sekä karhuhyökkäystilastot ovat saaneet huomiota.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>Metsästäjäliitto vapauttaisi hirvikoirien käyttöä ASF-alueella</h3>\n<p>Metsästäjäliitto ehdottaa, että Afrikkalaiseen sikaruttoon liittyviä rajoituksia lievennettäisiin, jotta hirvenmetsästystä voitaisiin tehostaa Kaakkois-Suomessa. ASF-alueilla oleva hirvikanta on tihentynyt, mikä aiheuttaa huolta liiallisesta hirvieläinpopulaatiosta ja mahdollisista liikenneonnettomuuksista. Liitto esittää, että koirien käyttö hirvenmetsästyksessä sallittaisiin rajoituksista huolimatta tehokkaamman metsästyksen varmistamiseksi. Vapautuksen uskotaan parantavan alueen turvallisuutta ja estävän hirvikannan kasvua. <strong><a href=\"https://metsastajaliitto.fi/uutiset/metsastajaliitto-vapauttaisi-hirvikoirien-kayttoa-asf-alueella\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Amerikan Bureau of Land Management myi kiistanalaisia maa-alueita, jotka sijaitsevat kriittisten hirvieläinten poikimisalueiden ja tärkeiden taimenjokien läheisyydessä Coloradossa, huolimatta vuosikymmeniä kestäneestä vastustuksesta. <a href=\"https://www.outdoorlife.com/conservation/blm-sells-contested-leases-colorado/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Marsupial Gearin uusi kiikarikotelo on saanut kehuja kattavuudestaan ja toiminnallisuudestaan, ja eräs arvioija on nimennyt sen &quot;kaikkien kiikarikotelomallien lopuksi&quot;. <a href=\"https://www.outdoorlife.com/gear/marsupial-gear-enclosed-bino-pack-review/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Kirjoittaja, joka kehitti oman tietokannan karhuhyökkäyksistä, raportoi ennätyksellisiä hyökkäyslukuja vuodelta 2026. Hän paljasti tietoja harmaakarhu- ja mustakarhuhyökkäysten taustalla olevista syistä. <a href=\"https://www.outdoorlife.com/survival/new-bear-attack-database/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 4,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 2458,
+  "output_tokens": 600,
+  "sources": [
+    {
+      "title": "The Ice Gave Way Without Warning. Three Men Died Trying to Save Us",
+      "url": "https://www.outdoorlife.com/survival/ice-fishermen-rescued-storm/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Yosemite: New Rescue Report Highlights Aging Gear Failures",
+      "url": "https://explorersweb.com/yosemite-new-rescue-report-highlights-aging-gear-failures/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "New Footage Shows Climber Surviving Avalanche on Annapurna",
+      "url": "https://explorersweb.com/new-footage-shows-climber-surviving-avalanche-on-annapurna/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "Metsästäjäliitto vapauttaisi hirvikoirien käyttöä ASF-alueella",
+      "url": "https://metsastajaliitto.fi/uutiset/metsastajaliitto-vapauttaisi-hirvikoirien-kayttoa-asf-alueella",
+      "source_name": "Metsästäjäliitto"
+    },
+    {
+      "title": "Suomen Latu liittyi kansainväliseen Swimmable Cities -verkostoon – edistämme yhdessä lähivesien uintimahdollisuuksia ympäri vuoden",
+      "url": "https://www.suomenlatu.fi/suomen-latu-liittyi-swimmable-cities-verkostoon/",
+      "source_name": "Suomen Latu"
+    },
+    {
+      "title": "In Defiance of Public Opposition, BLM Sells Leases Amid Core Elk Calving Grounds, Critical Trout Streams",
+      "url": "https://www.outdoorlife.com/conservation/blm-sells-contested-leases-colorado/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Lessons from the Griz, One of the Last Great Fishing Legends of the North",
+      "url": "https://www.outdoorlife.com/fishing/lessons-from-the-griz-one-of-the-last-great-fishing-legend-of-the-north/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Marsupial Gear Enclosed Binocular Pack Reveiew: The Bino Harness to End All Bino Harnesses",
+      "url": "https://www.outdoorlife.com/gear/marsupial-gear-enclosed-bino-pack-review/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "This Writer Tracked Bear Attacks in 2026. What He Found Was Unprecedented",
+      "url": "https://www.outdoorlife.com/survival/new-bear-attack-database/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Nepali Guide Completes 208th Climb of Elbrus",
+      "url": "https://explorersweb.com/nepali-guide-completes-208th-climb-of-elbrus/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "Bristol Bay Was Once Haunted By a Mad Trapper Who Spent Decades on the Run",
+      "url": "https://www.outdoorlife.com/adventure/bristol-bay-was-once-haunted-by-a-mad-trapper-who-spent-decades-on-the-run/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "The Himalayan Database Strips Marco Confortola of Another 8,000m Summit",
+      "url": "https://explorersweb.com/the-himalayan-database-strips-marco-confortola-of-another-8000m-summit/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "Old-School Tactics for Catching Crappies All Year Long (No FFS Required)",
+      "url": "https://www.outdoorlife.com/fishing/old-school-tactics-for-catching-crappies/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [
+    {
+      "title": "Metsästäjäliitto vapauttaisi hirvikoirien käyttöä ASF-alueella",
+      "source_name": "Metsästäjäliitto",
+      "source_url": "https://metsastajaliitto.fi/uutiset/metsastajaliitto-vapauttaisi-hirvikoirien-kayttoa-asf-alueella",
+      "published_at": "2026-12-10T11:09:22+00:00",
+      "summary": "Metsästäjäliitto vapauttaisi hirvikoirien käyttöä ASF-alueella\n\n            Kyllä\n      tero.ylioja@me…\nTo, 10.12.2026 - 13:09\n\n\n              \n\n\n\n      \n            Metsästäjäliitto on kantanut huolta Kaakkois-Suomen hirvikannan tihentymisestä ja ajanut vapaamman hirvenmetsästyksen sallimista Afrik",
+      "why_relevant": "Hirvikoirien käyttöä koskeva ASF-alueen linjaus voi suoraan muuttaa metsästystapoja ja lupien käytännön toteutusta Suomessa juuri niillä alueilla, joilla kanalintu- ja hirvijahteihin liittyvä arki oikeasti elää.",
+      "homepage_eligible": true,
+      "homepage_score": 88,
+      "keep_days": 5,
+      "personal_relevance": 5,
+      "strategic_importance": 4,
+      "actionability": 5,
+      "novelty": 4,
+      "event_key": "hirvikoirat-asf-alue-saadokset",
+      "category": "tärkea"
+    }
+  ],
+  "briefing_items": [
+    {
+      "title": "Metsästäjäliitto vapauttaisi hirvikoirien käyttöä ASF-alueella",
+      "source_url": "https://metsastajaliitto.fi/uutiset/metsastajaliitto-vapauttaisi-hirvikoirien-kayttoa-asf-alueella",
+      "source_name": "Metsästäjäliitto",
+      "summary": "Metsästäjäliitto vapauttaisi hirvikoirien käyttöä ASF-alueella\n\n            Kyllä\n      tero.ylioja@me…\nTo, 10.12.2026 - 13:09\n\n\n              \n\n\n\n      \n            Metsästäjäliitto on kantanut huolta Kaakkois-Suomen hirvikannan tihentymisestä ja ajanut vapaamman hirvenmetsästyksen sallimista Afrikkalaisen sikaruton (ASF) aiheuttamilla rajoitusalueilla.\n      \n      \n                \n          \n            Hirven kaatomäärät ovat metsästysrajoitusten vuoksi olleet normaalista jäljessä ja Metsäs",
+      "event_key": "hirvikoirat-asf-alue-saadokset",
+      "score": 88,
+      "relevance": 5,
+      "why_relevant": "Hirvikoirien käyttöä koskeva ASF-alueen linjaus voi suoraan muuttaa metsästystapoja ja lupien käytännön toteutusta Suomessa juuri niillä alueilla, joilla kanalintu- ja hirvijahteihin liittyvä arki oikeasti elää."
+    }
+  ]
+}

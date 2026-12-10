@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026-12-10 — Politiikka — Uutisvirta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #F0F1EB;
+      --surface: #E7E9E2;
+      --border: #C6CAC0;
+      --rule: #1B1D19;
+      --text: #191C18;
+      --muted: #6A6F65;
+      --accent: #3A6558;
+      --accent-pale: #C6D8D3;
+      --accent-border: #7AB0A4;
+      --stamp: #8A4C34;
+      --font-mono: "Courier Prime", "Courier New", Courier, monospace;
+      --font-serif: "Lora", Georgia, serif;
+      --font-display: "Playfair Display", Georgia, serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121519;
+        --surface: #1A1E22;
+        --border: #282D31;
+        --rule: #D8DDD8;
+        --text: #DCE1DC;
+        --muted: #787E78;
+        --accent: #78B8AB;
+        --accent-pale: #182824;
+        --accent-border: #3D7068;
+        --stamp: #C07A5A;
+      }
+    }
+
+    html { font-size: 18px; }
+    body {
+      font-family: var(--font-serif);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── MASTHEAD ───────────────────────────── */
+    .site-header {
+      border-top: 3px solid var(--rule);
+    }
+    .masthead-row {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0.6rem 1.5rem 0.55rem;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .logo {
+      font-family: var(--font-mono);
+      font-size: 1rem;
+      font-weight: bold;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .masthead-date {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+    .nav-strip {
+      border-top: 1px solid var(--border);
+      border-bottom: 2px solid var(--rule);
+      padding: 0.45rem 1.5rem;
+    }
+    .nav-strip nav {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      gap: 1.75rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .nav-strip a {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .nav-strip a:hover { color: var(--accent); }
+    .nav-strip a.active {
+      color: var(--text);
+      border-bottom: 1.5px solid var(--text);
+    }
+
+    /* ── PAGE ───────────────────────────────── */
+    .page {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 1.75rem 1.5rem 5rem;
+    }
+
+    /* ── TYPOGRAPHY ─────────────────────────── */
+    h1 {
+      font-family: var(--font-display);
+      font-size: 2.1rem;
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      margin-bottom: 0.2rem;
+      text-wrap: balance;
+    }
+    h2 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.32;
+      margin: 2rem 0 0.65rem;
+      text-wrap: balance;
+    }
+    h3 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 400;
+      margin: 1.5rem 0 0.4rem;
+    }
+    p { margin-bottom: 0.9rem; max-width: 68ch; }
+    p:last-child { margin-bottom: 0; }
+    ul, ol { padding-left: 1.4rem; margin-bottom: 0.85rem; }
+    li { margin-bottom: 0.25rem; }
+    a { color: var(--accent); }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.83em;
+      background: var(--surface);
+      padding: 0.1em 0.35em;
+      border: 1px solid var(--border);
+    }
+    hr { border: none; border-top: 1px solid var(--border); margin: 1.75rem 0; }
+
+    /* ── META BAR ───────────────────────────── */
+    .meta {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .meta span + span::before { content: " · "; }
+
+    /* ── DIGEST BODY (Markdown-rendered content) ── */
+    .digest-body h2 {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: normal;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-top: 2px solid var(--text);
+      padding-top: 0.55rem;
+      margin: 2.2rem 0 1.2rem;
+    }
+    .digest-body h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.32;
+      margin: 0 0 0.7rem;
+      text-wrap: balance;
+    }
+
+    /* ── DEEP DIVE (JS-injected wrapper around h3 blocks) ── */
+    .deep-dive {
+      background: var(--accent-pale);
+      border-left: 3px solid var(--accent-border);
+      padding: 1.1rem 1.4rem 1.1rem 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+    .deep-dive p { font-size: 0.97rem; }
+    .deep-dive p:last-child { margin-bottom: 0; }
+
+    /* ── BRIEF LIST (JS-injected class on ul) ── */
+    .brief-list { list-style: none; padding: 0; }
+    .brief-list li {
+      padding: 0.72rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+      line-height: 1.56;
+      max-width: 68ch;
+    }
+    .brief-list li:last-child { border-bottom: none; }
+
+    /* ── DAY NAV ────────────────────────────── */
+    .day-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+    .day-nav a { color: var(--accent); text-decoration: none; }
+    .day-nav a:hover { text-decoration: underline; }
+
+    /* ── ARCHIVE LIST ───────────────────────── */
+    .archive-list { list-style: none; padding: 0; border-top: 2px solid var(--text); }
+    .archive-list li {
+      display: flex;
+      gap: 1.5rem;
+      align-items: baseline;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .archive-list li:last-child { border-bottom: none; }
+    .archive-list .date {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      min-width: 6rem;
+      flex-shrink: 0;
+      letter-spacing: 0.04em;
+    }
+    .archive-list a { color: var(--text); font-size: 0.93rem; text-decoration: none; }
+    .archive-list a:hover { color: var(--accent); }
+
+    /* ── STREAM CARDS ───────────────────────── */
+    .stream-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 0;
+      border-top: 2px solid var(--text);
+    }
+    .stream-card {
+      padding: 1.1rem 2rem 1.1rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .stream-card h2 {
+      font-size: 1rem;
+      margin-top: 0;
+      margin-bottom: 0.2rem;
+      font-weight: 400;
+    }
+    .stream-card h2 a { color: var(--text); text-decoration: none; }
+    .stream-card h2 a:hover { color: var(--accent); }
+    .stream-card .last-updated {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+    .stream-card .last-updated a { color: var(--accent); text-decoration: none; }
+
+    /* ── SOURCES ────────────────────────────── */
+    details {
+      margin-top: 2.5rem;
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }
+    details summary {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      cursor: pointer;
+      list-style: none;
+    }
+    details[open] summary { margin-bottom: 0.6rem; }
+    .source-list { list-style: none; padding: 0; margin-top: 0.4rem; }
+    .source-list li {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .source-list a { color: var(--accent); text-decoration: none; }
+    .source-list a:hover { text-decoration: underline; }
+
+    /* ── DAY SECTION (collapsible per-day digest) ── */
+    .day-section {
+      margin-top: 0;
+      border-top: 2px solid var(--rule);
+      padding-top: 0;
+    }
+    .day-section > summary {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--text);
+      text-transform: none;
+      padding: 1.25rem 0 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 0;
+    }
+    .day-section > summary::-webkit-details-marker { display: none; }
+    .day-section > summary::after {
+      content: "▾";
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+    .day-section:not([open]) > summary::after { content: "▸"; }
+    .day-section-body { padding-bottom: 2.5rem; }
+
+    /* ── ARCHIVE SECTION ────────────────────── */
+    .archive-section {
+      margin-top: 0;
+      border-top: 2px solid var(--rule);
+      padding-top: 0;
+    }
+    .archive-section > summary {
+      padding: 0.9rem 0;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+    .archive-section > summary::-webkit-details-marker { display: none; }
+    .archive-list--plain { border-top: none; margin-top: 0.25rem; }
+
+    /* ── DAY SPACER ─────────────────────────── */
+    .day-spacer {
+      height: 0;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="masthead-row">
+      <a href="../index.html" class="logo">Uutisvirta</a>
+      <span class="masthead-date" id="site-date"></span>
+    </div>
+    <div class="nav-strip">
+      <nav>
+        
+        <a href="../datascience-konsultointi/index.html"
+           >
+          Datascience konsultointi
+        </a>
+        
+        <a href="../era-seikkailu/index.html"
+           >
+          Erä & seikkailu
+        </a>
+        
+        <a href="../politiikka/index.html"
+           class="active">
+          Politiikka
+        </a>
+        
+      </nav>
+    </div>
+  </header>
+  <main class="page">
+    
+<div class="day-nav">
+  <span><a href="2026-12-09.html">← 2026-12-09</a></span>
+  <a href="index.html">↑ Arkisto</a>
+  <span>&nbsp;</span>
+</div>
+
+<div class="meta" style="font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.12em;color:var(--stamp);text-transform:uppercase;border-bottom:none;margin-bottom:0.3rem;padding-bottom:0;">Politiikka</div>
+<h1>2026-12-10</h1>
+<p class="meta">
+  <span>32 uutista</span>
+  <span>gpt-4o-2024-08-06</span>
+  <span>6661 tokenia</span>
+</p>
+
+<div class="digest-body">
+<h2>Päivän yhteenveto</h2>
+<p>Tänään Euroopan unioni vahvisti hiilimarkkinoitaan vastaamaan seuraavan teollistumisajan haasteisiin. Ranskan presidentti Emmanuel Macron korosti puolustusmuutosten tarvetta tekoälyn muuttaessa sotilaallista toimintaa. Lisäksi Euroopan komissio myönsi epoksikomposiiteille strategisen aseman, mikä edellyttää jäsenmailta yhteisiä toimia teollisen kapasiteetin edistämiseksi.</p>
+<h2>Tärkeimmät uutiset</h2>
+<h3>Vahvemmat hiilimarkkinat seuraavaa teollista aikakautta varten</h3>
+<p>Euroopan unionin hiilimarkkinoita vahvistetaan, mikä heijastaa pyrkimystä vähentää teollisuuden hiilipäästöjä ja edistää vihreää siirtymää. Tämä sisältää tiukemmat päästökatot ja lisääntyneet investoinnit puhtaampaan teknologiaan. Tarkoituksena on paitsi vähentää päästöjä myös helpottaa siirtymää kestävämpään talouteen. Markkinoiden muutoksilla pyritään luomaan uusi teollinen aikakausi, jossa Eurooppa voi kilpailla tehokkaasti globaaleilla markkinoilla, erityisesti suhteessa Kiinaan ja Yhdysvaltoihin. <strong><a href="https://www.politico.eu/sponsored-content/a-stronger-carbon-market-for-the-next-industrial-era/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Lue alkuperäinen →</a></strong></p>
+<h3>Macron perää sotilaallista muutosta tekoälyn myötä</h3>
+<p>Ranskan presidentti Emmanuel Macron korosti merkittäviä sotilaallisia reformeja, kun tekoäly muokkaa taistelukenttiä. Macron vaatii Mistral-nimisen ranskalaisen tekoälyyrityksen ympärille rakennettua laajempaa eurooppalaista yhteistyötä ja lisärahoitusta puolustusmenoihin. Macronin mielestä tekoälyn aikakausi edellyttää puolustusvoimien modernisointia ja koulutettujen resurssien kasvattamista, jotta Ranska sekä Eurooppa pysyvät kilpailukykyisinä ja puolustusvalmiuksiltaan vahvoina. <strong><a href="https://www.rfi.fr/en/france/20261210-france-s-macron-calls-for-military-transformation-as-ai-transforms-warfare">Lue alkuperäinen →</a></strong></p>
+<h3>Euroopan komission ehdotus epoksikomposiittien tärkeydestä</h3>
+<p>Euroopan komissio on tunnistanut epoksikomposiitit strategisesti tärkeiksi materiaaleiksi, mikä vaatii jäsenvaltioilta toimenpiteitä teollisen kapasiteetin kehittämiseksi vuoteen 2030 mennessä. Komission ehdotuksessa korostetaan standardointia, sertifiointia sekä suurimittaisen tuotannon ja testauksen rahoittamista. Jäsenmaiden on myös tarkasteltava projektivalintojaan kiertotalouden, kestävyyden ja ylläpitokustannusten näkökulmista, mikä voi vaikuttaa suurten infrastruktuurihankkeiden suunnitteluun tulevaisuudessa. <strong><a href="https://www.rapporteur.com/opinion/invisible-materials-visible-stakes/">Lue alkuperäinen →</a></strong></p>
+<h2>Lyhytmaininnat</h2>
+<ul>
+<li>Saksassa juutalaiset ilmaisevat huolta oikeistopopulistisen AfD-puolueen noustua valtaan Saksin-Anhaltissa. <a href="https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-germany/a-80191629?maca=en-rss-en-all-1573-rdf">Lue lisää</a></li>
+<li>WHO vaatii kuuden kuukauden aselepoa Kongon demokraattisessa tasavallassa, jotta ebola-työntekijät voivat toimia turvallisesti. <a href="https://www.rfi.fr/en/africa/20261210-who-urges-six-month-truce-in-drc-to-protect-ebola-health-workers">Lue lisää</a></li>
+<li>Ruotsin maahanmuuttovirasto on julkaissut suunnitelmansa siitä, minne 1 600 uutta saapuvaa pakolaista sijoitetaan vuonna 2027. <a href="https://www.thelocal.se/20261210/swedens-2027-refugee-placements-where-1600-new-arrivals-will-live">Lue lisää</a></li>
+<li>Intian harvinaisten maametallien teollisuus pyrkii haastamaan Kiinan hallitsevaa asemaa, vaikka maan jalostuskapasiteetti on yhä niukka. <a href="https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf">Lue lisää</a></li>
+<li>Espanjan poliisi epäilee Marokon hallituksen osuutta Ceutan rajakriisin kärjistämisessä. <a href="https://www.france24.com/en/europe/20261210-spanish-police-suspect-morocco-government-role-in-ceuta-border-surge">Lue lisää</a></li>
+<li>Ruotsin hallitus ehdottaa maahanmuuttoviraston budjetin leikkaamista lähes 200 miljoonalla kruunulla vuosina 2028-2029. <a href="https://www.thelocal.se/20261210/swedens-government-to-slash-migration-agency-budget-by-200-million-kronor">Lue lisää</a></li>
+<li>FIFA:n tutkimus paljastaa, että yksi viidestä naisjalkapalloilijasta ei saa palkkaa edustaessaan maataan. <a href="https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf">Lue lisää</a></li>
+<li>Ranskan presidentti Macron sanoi Ranskan laajentavan atomistrategiaansa ensimmäistä kertaa liittolaismaihin. <a href="https://www.rapporteur.com/news/nato-chief-ambassadors-visit-french-nuclear-base/">Lue lisää</a></li>
+<li>Russialainen tutkiva toimittaja Oleg Roldugin on tuomittu lähes kuuden vuoden vankeuteen Kreml-painostuksen lisääntyessä. <a href="https://www.dw.com/en/russia-sentences-investigative-journalist-to-nearly-six-years-prison/a-80188880?maca=en-rss-en-all-1573-rdf">Lue lisää</a></li>
+<li>Britannian sisäministeriö kielsi kaikkien eritrealaisille pääsyn maahan eritrealaisten kieltäydyttyä ottamasta takaisin rikollisia ja turvapaikanhakijoita. <a href="https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits">Lue lisää</a></li>
+<li>EU on sopinut luovansa digitaalisen euron vähentääkseen riippuvuutta Yhdysvaltain maksujärjestelmistä. <a href="https://www.rfi.fr/en/international/20261210-eu-agrees-to-create-digital-euro-to-cut-reliance-on-us-payment-systems">Lue lisää</a></li>
+</ul>
+
+</div>
+
+<details>
+  <summary>Lähteet (40)</summary>
+  <ul class="source-list">
+    
+    <li><a href="https://www.politico.eu/sponsored-content/a-stronger-carbon-market-for-the-next-industrial-era/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication" target="_blank" rel="noopener">A stronger carbon market for the next industrial era</a> <span style="color:var(--muted)">— Politico Europe</span></li>
+    
+    <li><a href="https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-germany/a-80191629?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Jewish voices sound alarm as far-right AfD takes power in Germany</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/africa/20261210-who-urges-six-month-truce-in-drc-to-protect-ebola-health-workers" target="_blank" rel="noopener">WHO urges six-month truce in DRC to protect Ebola health workers</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Far-right AfD moves to cancel regional broadcaster contract</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/france/20261210-france-s-macron-calls-for-military-transformation-as-ai-transforms-warfare" target="_blank" rel="noopener">France's Macron calls for military transformation as AI transforms warfare</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.thelocal.se/20261210/swedens-2027-refugee-placements-where-1600-new-arrivals-will-live" target="_blank" rel="noopener">Sweden's 2027 refugee placements: Where 1,600 new arrivals will live</a> <span style="color:var(--muted)">— The Local Sweden</span></li>
+    
+    <li><a href="https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Can India's rare earth industry challenge China's dominance?</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.dw.com/en/why-india-and-bangladesh-walked-away-from-ganges-water-sharing-pact/a-80191115?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Why India and Bangladesh walked away from Ganges water sharing pact</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.france24.com/en/europe/20261210-spanish-police-suspect-morocco-government-role-in-ceuta-border-surge" target="_blank" rel="noopener">Spanish police suspect Morocco government role in Ceuta border surge</a> <span style="color:var(--muted)">— France 24 — Europe</span></li>
+    
+    <li><a href="https://www.thelocal.se/20261210/swedens-government-to-slash-migration-agency-budget-by-200-million-kronor" target="_blank" rel="noopener">Sweden's government to slash Migration Agency budget by 200 million kronor</a> <span style="color:var(--muted)">— The Local Sweden</span></li>
+    
+    <li><a href="https://www.dw.com/en/guggenheim-abu-dhabi-set-to-open-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Guggenheim Abu Dhabi set to open after two decades in the making</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.rapporteur.com/opinion/invisible-materials-visible-stakes/" target="_blank" rel="noopener">Invisible materials, visible stakes [Promoted Content]</a> <span style="color:var(--muted)">— EURACTIV</span></li>
+    
+    <li><a href="https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Women's football: Study finds 1 in 5 players unpaid for country</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/france/20261210-hard-left-lfi-party-leader-m%C3%A9lenchon-accused-of-sharing-anti-semitic-content" target="_blank" rel="noopener">Hard-left LFI party leader Mélenchon accused of sharing anti-Semitic content</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.rapporteur.com/news/nato-chief-ambassadors-visit-french-nuclear-base/" target="_blank" rel="noopener">NATO chief, ambassadors visit French nuclear base</a> <span style="color:var(--muted)">— EURACTIV</span></li>
+    
+    <li><a href="https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators" target="_blank" rel="noopener">Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister</a> <span style="color:var(--muted)">— The Guardian — World</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/podcasts/mid-east-junction/20261210-beyond-the-darkness-the-story-behind-iran-s-cherished-tradition-of-yalda" target="_blank" rel="noopener">Beyond the darkness: The story behind Iran's cherished tradition of Yalda</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.dw.com/en/russia-sentences-investigative-journalist-to-nearly-six-years-prison/a-80188880?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Russia sentences investigative journalist to nearly six years prison</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits" target="_blank" rel="noopener">Home Office bans all Eritreans from visiting UK in unprecedented move</a> <span style="color:var(--muted)">— The Guardian — World</span></li>
+    
+    <li><a href="https://www.politico.eu/article/russia-vladimir-putin-to-bolster-kaliningrad-defense-on-the-back-of-fake-emmanuel-macron-andy-burnham-call/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication" target="_blank" rel="noopener">Putin to bolster Kaliningrad defense on the back of fake Macron-Burnham call</a> <span style="color:var(--muted)">— Politico Europe</span></li>
+    
+    <li><a href="https://www.france24.com/en/amid-economic-stagnation-moscow-focuses-on-a-war-of-attrition-and-europe-s-shift-to-the-right" target="_blank" rel="noopener">Amid economic stagnation, Moscow focuses on a war of attrition and Europe’s shift to the right</a> <span style="color:var(--muted)">— France 24 — Europe</span></li>
+    
+    <li><a href="https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast" target="_blank" rel="noopener">Chileans turn on far-right president who took power after election landslide</a> <span style="color:var(--muted)">— The Guardian — World</span></li>
+    
+    <li><a href="https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">How China's WTO membership changed global trade forever</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.thelocal.se/20261210/swedish-union-launches-first-strike-in-40-years-at-swedish-tech-company" target="_blank" rel="noopener">Swedish union launches first strike in 40 years at Swedish tech company</a> <span style="color:var(--muted)">— The Local Sweden</span></li>
+    
+    <li><a href="https://www.dw.com/en/eu-agrees-deal-to-speed-up-military-movements-across-the-bloc/a-80188258?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">EU agrees deal to speed up military movements across the bloc</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Russia's Putin responds to questions in annual press conference</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013" target="_blank" rel="noopener">Kash Patel made unannounced trip to Moscow, the first by an FBI director since 2013</a> <span style="color:var(--muted)">— France 24 — Europe</span></li>
+    
+    <li><a href="https://www.dw.com/en/germany-news-far-right-state-premier-makes-berlin-debut/live-80186628?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Germany news: Far-right state premier makes Berlin debut</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.france24.com/en/tv-shows/spotlight/20261210-ukraine-a-core-security-interest-for-europe-growing-asymmetry-between-us-european-support" target="_blank" rel="noopener">Ukraine 'a core security interest' for Europe: 'Growing asymmetry’ between US & European support</a> <span style="color:var(--muted)">— France 24 — Europe</span></li>
+    
+    <li><a href="https://www.thelocal.se/20261210/today-in-sweden-green-light-for-budget-and-new-deadly-violence-stats" target="_blank" rel="noopener">Today in Sweden: Green light for budget – and new deadly violence stats</a> <span style="color:var(--muted)">— The Local Sweden</span></li>
+    
+    <li><a href="https://www.dw.com/en/india-news-modi-kicks-off-4-nation-tour-with-trip-to-czech-republic/live-80186470?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">India news: Modi kicks off 4-nation tour with trip to Czech Republic</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/france/20261210-ginette-kolinka-a-leading-voice-of-holocaust-remembrance-in-france-dies-at-101" target="_blank" rel="noopener">Ginette Kolinka, leading voice of Holocaust remembrance in France, dies aged 101</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">Nvidia chief Jensen Huang's salary slashed to $1</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/international/20261210-eu-agrees-to-create-digital-euro-to-cut-reliance-on-us-payment-systems" target="_blank" rel="noopener">EU agrees to create digital euro to cut reliance on US payment systems</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+    <li><a href="https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on" target="_blank" rel="noopener">Live: Russia ready to work with next French president to 'restore' partnership, Putin says</a> <span style="color:var(--muted)">— France 24 — Europe</span></li>
+    
+    <li><a href="https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan" target="_blank" rel="noopener">UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan</a> <span style="color:var(--muted)">— The Guardian — World</span></li>
+    
+    <li><a href="https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds" target="_blank" rel="noopener">Top retailers sold real ostrich feathers labelled as fake, investigation finds</a> <span style="color:var(--muted)">— The Guardian — World</span></li>
+    
+    <li><a href="https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water" target="_blank" rel="noopener">Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water</a> <span style="color:var(--muted)">— The Guardian — World</span></li>
+    
+    <li><a href="https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf" target="_blank" rel="noopener">How Russia's war against Ukraine is changing life in Kaliningrad</a> <span style="color:var(--muted)">— Deutsche Welle</span></li>
+    
+    <li><a href="https://www.rfi.fr/en/international/20261210-france-sees-highest-number-of-attacks-on-journalists-at-protests-globally" target="_blank" rel="noopener">France sees highest number of attacks on journalists at protests globally</a> <span style="color:var(--muted)">— RFI English</span></li>
+    
+  </ul>
+</details>
+
+
+  </main>
+  <script>
+    (function() {
+      var d = new Date();
+      var days = ['Su','Ma','Ti','Ke','To','Pe','La'];
+      var months = ['tammik.','helmik.','maalisk.','huhtik.','toukok.','kesäk.','heinäk.','elok.','syysk.','lokak.','marrask.','jouluk.'];
+      var el = document.getElementById('site-date');
+      if (el) el.textContent = days[d.getDay()] + ' ' + d.getDate() + '. ' + months[d.getMonth()] + ' ' + d.getFullYear();
+
+      document.querySelectorAll('a[href]').forEach(function(a) {
+        var href = a.getAttribute('href');
+        if (href && href.startsWith('http')) {
+          a.setAttribute('target', '_blank');
+          a.setAttribute('rel', 'noopener');
+        }
+      });
+
+      document.querySelectorAll('.digest-body').forEach(function(body) {
+        body.querySelectorAll('h3').forEach(function(h3) {
+          var div = document.createElement('div');
+          div.className = 'deep-dive';
+          h3.parentNode.insertBefore(div, h3);
+          div.appendChild(h3);
+          var next = div.nextSibling;
+          while (next && next.nodeName !== 'H2' && next.nodeName !== 'H3') {
+            var n = next.nextSibling;
+            div.appendChild(next);
+            next = n;
+          }
+        });
+        body.querySelectorAll('ul').forEach(function(ul) {
+          ul.classList.add('brief-list');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

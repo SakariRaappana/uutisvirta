@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aamukatsaus 2026-12-10 · Uutisvirta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #F0F1EB;
+      --surface: #E7E9E2;
+      --border: #C6CAC0;
+      --rule: #1B1D19;
+      --text: #191C18;
+      --muted: #6A6F65;
+      --accent: #3A6558;
+      --accent-pale: #C6D8D3;
+      --accent-border: #7AB0A4;
+      --stamp: #8A4C34;
+      --font-mono: "Courier Prime", "Courier New", Courier, monospace;
+      --font-serif: "Lora", Georgia, serif;
+      --font-display: "Playfair Display", Georgia, serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121519;
+        --surface: #1A1E22;
+        --border: #282D31;
+        --rule: #D8DDD8;
+        --text: #DCE1DC;
+        --muted: #787E78;
+        --accent: #78B8AB;
+        --accent-pale: #182824;
+        --accent-border: #3D7068;
+        --stamp: #C07A5A;
+      }
+    }
+
+    html { font-size: 18px; }
+    body {
+      font-family: var(--font-serif);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── MASTHEAD ───────────────────────────── */
+    .site-header {
+      border-top: 3px solid var(--rule);
+    }
+    .masthead-row {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0.6rem 1.5rem 0.55rem;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .logo {
+      font-family: var(--font-mono);
+      font-size: 1rem;
+      font-weight: bold;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .masthead-date {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+    .nav-strip {
+      border-top: 1px solid var(--border);
+      border-bottom: 2px solid var(--rule);
+      padding: 0.45rem 1.5rem;
+    }
+    .nav-strip nav {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      gap: 1.75rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .nav-strip a {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .nav-strip a:hover { color: var(--accent); }
+    .nav-strip a.active {
+      color: var(--text);
+      border-bottom: 1.5px solid var(--text);
+    }
+
+    /* ── PAGE ───────────────────────────────── */
+    .page {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 1.75rem 1.5rem 5rem;
+    }
+
+    /* ── TYPOGRAPHY ─────────────────────────── */
+    h1 {
+      font-family: var(--font-display);
+      font-size: 2.1rem;
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      margin-bottom: 0.2rem;
+      text-wrap: balance;
+    }
+    h2 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.32;
+      margin: 2rem 0 0.65rem;
+      text-wrap: balance;
+    }
+    h3 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 400;
+      margin: 1.5rem 0 0.4rem;
+    }
+    p { margin-bottom: 0.9rem; max-width: 68ch; }
+    p:last-child { margin-bottom: 0; }
+    ul, ol { padding-left: 1.4rem; margin-bottom: 0.85rem; }
+    li { margin-bottom: 0.25rem; }
+    a { color: var(--accent); }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.83em;
+      background: var(--surface);
+      padding: 0.1em 0.35em;
+      border: 1px solid var(--border);
+    }
+    hr { border: none; border-top: 1px solid var(--border); margin: 1.75rem 0; }
+
+    /* ── META BAR ───────────────────────────── */
+    .meta {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .meta span + span::before { content: " · "; }
+
+    /* ── DIGEST BODY (Markdown-rendered content) ── */
+    .digest-body h2 {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: normal;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-top: 2px solid var(--text);
+      padding-top: 0.55rem;
+      margin: 2.2rem 0 1.2rem;
+    }
+    .digest-body h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.32;
+      margin: 0 0 0.7rem;
+      text-wrap: balance;
+    }
+
+    /* ── DEEP DIVE (JS-injected wrapper around h3 blocks) ── */
+    .deep-dive {
+      background: var(--accent-pale);
+      border-left: 3px solid var(--accent-border);
+      padding: 1.1rem 1.4rem 1.1rem 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+    .deep-dive p { font-size: 0.97rem; }
+    .deep-dive p:last-child { margin-bottom: 0; }
+
+    /* ── BRIEF LIST (JS-injected class on ul) ── */
+    .brief-list { list-style: none; padding: 0; }
+    .brief-list li {
+      padding: 0.72rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+      line-height: 1.56;
+      max-width: 68ch;
+    }
+    .brief-list li:last-child { border-bottom: none; }
+
+    /* ── DAY NAV ────────────────────────────── */
+    .day-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+    .day-nav a { color: var(--accent); text-decoration: none; }
+    .day-nav a:hover { text-decoration: underline; }
+
+    /* ── ARCHIVE LIST ───────────────────────── */
+    .archive-list { list-style: none; padding: 0; border-top: 2px solid var(--text); }
+    .archive-list li {
+      display: flex;
+      gap: 1.5rem;
+      align-items: baseline;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .archive-list li:last-child { border-bottom: none; }
+    .archive-list .date {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      min-width: 6rem;
+      flex-shrink: 0;
+      letter-spacing: 0.04em;
+    }
+    .archive-list a { color: var(--text); font-size: 0.93rem; text-decoration: none; }
+    .archive-list a:hover { color: var(--accent); }
+
+    /* ── STREAM CARDS ───────────────────────── */
+    .stream-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 0;
+      border-top: 2px solid var(--text);
+    }
+    .stream-card {
+      padding: 1.1rem 2rem 1.1rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .stream-card h2 {
+      font-size: 1rem;
+      margin-top: 0;
+      margin-bottom: 0.2rem;
+      font-weight: 400;
+    }
+    .stream-card h2 a { color: var(--text); text-decoration: none; }
+    .stream-card h2 a:hover { color: var(--accent); }
+    .stream-card .last-updated {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+    .stream-card .last-updated a { color: var(--accent); text-decoration: none; }
+
+    /* ── SOURCES ────────────────────────────── */
+    details {
+      margin-top: 2.5rem;
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }
+    details summary {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      cursor: pointer;
+      list-style: none;
+    }
+    details[open] summary { margin-bottom: 0.6rem; }
+    .source-list { list-style: none; padding: 0; margin-top: 0.4rem; }
+    .source-list li {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .source-list a { color: var(--accent); text-decoration: none; }
+    .source-list a:hover { text-decoration: underline; }
+
+    /* ── DAY SECTION (collapsible per-day digest) ── */
+    .day-section {
+      margin-top: 0;
+      border-top: 2px solid var(--rule);
+      padding-top: 0;
+    }
+    .day-section > summary {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--text);
+      text-transform: none;
+      padding: 1.25rem 0 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 0;
+    }
+    .day-section > summary::-webkit-details-marker { display: none; }
+    .day-section > summary::after {
+      content: "▾";
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+    .day-section:not([open]) > summary::after { content: "▸"; }
+    .day-section-body { padding-bottom: 2.5rem; }
+
+    /* ── ARCHIVE SECTION ────────────────────── */
+    .archive-section {
+      margin-top: 0;
+      border-top: 2px solid var(--rule);
+      padding-top: 0;
+    }
+    .archive-section > summary {
+      padding: 0.9rem 0;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+    .archive-section > summary::-webkit-details-marker { display: none; }
+    .archive-list--plain { border-top: none; margin-top: 0.25rem; }
+
+    /* ── DAY SPACER ─────────────────────────── */
+    .day-spacer {
+      height: 0;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="masthead-row">
+      <a href="../index.html" class="logo">Uutisvirta</a>
+      <span class="masthead-date" id="site-date"></span>
+    </div>
+    <div class="nav-strip">
+      <nav>
+        
+        <a href="../datascience-konsultointi/index.html"
+           >
+          Datascience konsultointi
+        </a>
+        
+        <a href="../era-seikkailu/index.html"
+           >
+          Erä &amp; seikkailu
+        </a>
+        
+        <a href="../politiikka/index.html"
+           >
+          Politiikka
+        </a>
+        
+      </nav>
+    </div>
+  </header>
+  <main class="page">
+    
+<h1>Aamukatsaus <time>2026-12-10</time></h1>
+
+
+
+<section id="nosto-1">
+  <h2>1. Metsästäjäliitto vapauttaisi hirvikoirien käyttöä ASF-alueella</h2>
+  <p>Hyvää huomenta! Aloitetaan päivän uutislähetys Metsästäjäliiton näkemyksellä hirvikoirien käytöstä Afrikkalaisen sikaruton rajoitusalueilla. Metsästäjäliitto ehdottaa, että hirvikoirien käyttöä pitäisi vapauttaa ASF-alueilla Kaakkois-Suomessa. Hirvikanta näillä alueilla on tihentynyt, mikä voi lisätä liikenneonnettomuuksia ja muita konflikteja ihmisten ja eläinten välillä. Liitto toivoo, että vapauttamalla koirien käyttöä hirvenmetsästyksessä, ongelmaksi kasvaneen kannan hallitsemista voitaisiin tehostaa ja näin parantaa alueen turvallisuutta. Ajankohtainen teema herättää varmasti kiinnostusta metsästysyhteisössä ja vaikuttaa suoraan paikalliseen ympäristöön ja liikenneturvallisuuteen. Lähteenä Metsästäjäliitto.</p><p>Seuraavaksi siirrytään kansainvälisiin uutisiin.</p>
+  <p><a href="../era-seikkailu/2026-12-10.html">Lue päivän digesti</a> · <a href="https://metsastajaliitto.fi/uutiset/metsastajaliitto-vapauttaisi-hirvikoirien-kayttoa-asf-alueella">Metsästäjäliitto</a></p>
+</section>
+
+<section id="nosto-2">
+  <h2>2. A stronger carbon market for the next industrial era</h2>
+  <p>Euroopan unionin hiilimarkkinat ovat päivityksen alla, kun ETS-järjestelmän uudistusta jatketaan. Uudistus tuo mukanaan mahdollisuuksia parantaa Euroopan teollisuuden kilpailukykyä ja kestävyyttä energiakriisin varjossa. Nämä muutokset sisältävät investointeja vihreään teknologiaan ja teollisuuden sähköistämiseen, ja tavoitteena on uusi teollinen aikakausi, jossa Eurooppa pystyy kilpailemaan tehokkaasti globaaleilla markkinoilla. Tällaiset muutokset ovat erityisen merkityksellisiä myös Suomen teollisuudelle, joka voi hyötyä parantuneesta kilpailukyvystä ja energian saatavuudesta. Uutinen on peräisin Politico Europe -julkaisusta.</p><p>Ja sitten Ranskaan.</p>
+  <p><a href="../politiikka/2026-12-10.html">Lue päivän digesti</a> · <a href="https://www.politico.eu/sponsored-content/a-stronger-carbon-market-for-the-next-industrial-era/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico Europe</a></p>
+</section>
+
+<section id="nosto-3">
+  <h2>3. France&#39;s Macron calls for military transformation as AI transforms warfare</h2>
+  <p>Ranskan presidentti Emmanuel Macron on korostanut tarvetta puolustusvoimien uudistukselle, kun tekoäly muuttaa sodankäynnin. Macron painottaa tekoälyyn pohjautuvan teknologian ja puolustusyhteistyön lisäämistä Euroopan tasolla, erityisesti ranskalaisen AI-yrityksen Mistralin ympärillä. Tämä vaatimus suuremmille puolustusmenoille ja laajemmalle eurooppalaiselle yhteistyölle pyrkii takaamaan Ranskan ja Euroopan kilpailukyvyn ja vahvuuden kansainvälisellä kentällä. Macronin ajatukset ovat herättäneet keskustelua sotilasstrategioista ja turvallisuuspolitiikasta koko Euroopan mittakaavassa. Tiedot löytyvät RFI English -lähteestä.</p><p>Seuraavaksi katsaus Euroopan materiaalimarkkinoihin.</p>
+  <p><a href="../politiikka/2026-12-10.html">Lue päivän digesti</a> · <a href="https://www.rfi.fr/en/france/20261210-france-s-macron-calls-for-military-transformation-as-ai-transforms-warfare">RFI English</a></p>
+</section>
+
+<section id="nosto-4">
+  <h2>4. Invisible materials, visible stakes [Promoted Content]</h2>
+  <p>Euroopan komissio on tunnistanut epoksikomposiitit strategisesti tärkeiksi, mikä tarkoittaa, että materiaalit ovat nyt EU:n erityisen huomion kohteena. Komission ehdotus kehottaa jäsenvaltioita harmonisoimaan sertifiointikäytäntöjä, rahoittamaan tuotantotestejä ja ottamaan huomioon kestävyyden ja ylläpitokustannukset valitessaan tulevia projekteja. Tämä voi johtaa merkittäviin muutoksiin teollisuuden toiminnassa ja tarjoaa mahdollisuuksia innovaatioille eri teollisuudenaloilla. Informaatiota artikkelista tarjoaa EURACTIV.</p><p>Tässä olivat aamun tärkeimmät uutiset. Kiitos seurasta ja pysykää kuulolla seuraavissa lähetyksissä!</p>
+  <p><a href="../politiikka/2026-12-10.html">Lue päivän digesti</a> · <a href="https://www.rapporteur.com/opinion/invisible-materials-visible-stakes/">EURACTIV</a></p>
+</section>
+
+<button type="button" id="copy">Kopioi katsaus</button>
+<output id="copied" aria-live="polite"></output>
+<script>
+document.getElementById('copy').onclick = async function () {
+  const topics = [{"digest": "era-seikkailu/2026-12-10.html", "event_key": "hirvikoirat-asf-alue-saadokset", "relevance": 5, "score": 88, "source_name": "Mets\u00e4st\u00e4j\u00e4liitto", "source_url": "https://metsastajaliitto.fi/uutiset/metsastajaliitto-vapauttaisi-hirvikoirien-kayttoa-asf-alueella", "speech": "Hyv\u00e4\u00e4 huomenta! Aloitetaan p\u00e4iv\u00e4n uutisl\u00e4hetys Mets\u00e4st\u00e4j\u00e4liiton n\u00e4kemyksell\u00e4 hirvikoirien k\u00e4yt\u00f6st\u00e4 Afrikkalaisen sikaruton rajoitusalueilla. Mets\u00e4st\u00e4j\u00e4liitto ehdottaa, ett\u00e4 hirvikoirien k\u00e4ytt\u00f6\u00e4 pit\u00e4isi vapauttaa ASF-alueilla Kaakkois-Suomessa. Hirvikanta n\u00e4ill\u00e4 alueilla on tihentynyt, mik\u00e4 voi lis\u00e4t\u00e4 liikenneonnettomuuksia ja muita konflikteja ihmisten ja el\u00e4inten v\u00e4lill\u00e4. Liitto toivoo, ett\u00e4 vapauttamalla koirien k\u00e4ytt\u00f6\u00e4 hirvenmets\u00e4styksess\u00e4, ongelmaksi kasvaneen kannan hallitsemista voitaisiin tehostaa ja n\u00e4in parantaa alueen turvallisuutta. Ajankohtainen teema her\u00e4tt\u00e4\u00e4 varmasti kiinnostusta mets\u00e4stysyhteis\u00f6ss\u00e4 ja vaikuttaa suoraan paikalliseen ymp\u00e4rist\u00f6\u00f6n ja liikenneturvallisuuteen. L\u00e4hteen\u00e4 Mets\u00e4st\u00e4j\u00e4liitto.\n\nSeuraavaksi siirryt\u00e4\u00e4n kansainv\u00e4lisiin uutisiin.", "stream": "era-seikkailu", "summary": "Mets\u00e4st\u00e4j\u00e4liitto vapauttaisi hirvikoirien k\u00e4ytt\u00f6\u00e4 ASF-alueella\n\n            Kyll\u00e4\n      tero.ylioja@me\u2026\nTo, 10.12.2026 - 13:09\n\n\n              \n\n\n\n      \n            Mets\u00e4st\u00e4j\u00e4liitto on kantanut huolta Kaakkois-Suomen hirvikannan tihentymisest\u00e4 ja ajanut vapaamman hirvenmets\u00e4styksen sallimista Afrikkalaisen sikaruton (ASF) aiheuttamilla rajoitusalueilla.\n      \n      \n                \n          \n            Hirven kaatom\u00e4\u00e4r\u00e4t ovat mets\u00e4stysrajoitusten vuoksi olleet normaalista j\u00e4ljess\u00e4 ja Mets\u00e4s", "title": "Mets\u00e4st\u00e4j\u00e4liitto vapauttaisi hirvikoirien k\u00e4ytt\u00f6\u00e4 ASF-alueella", "why_relevant": "Hirvikoirien k\u00e4ytt\u00f6\u00e4 koskeva ASF-alueen linjaus voi suoraan muuttaa mets\u00e4stystapoja ja lupien k\u00e4yt\u00e4nn\u00f6n toteutusta Suomessa juuri niill\u00e4 alueilla, joilla kanalintu- ja hirvijahteihin liittyv\u00e4 arki oikeasti el\u00e4\u00e4."}, {"digest": "politiikka/2026-12-10.html", "event_key": "eu-ets-review-competitiveness-resilience", "relevance": 5, "score": 82, "source_name": "Politico Europe", "source_url": "https://www.politico.eu/sponsored-content/a-stronger-carbon-market-for-the-next-industrial-era/?utm_source=RSS_Feed\u0026utm_medium=RSS\u0026utm_campaign=RSS_Syndication", "speech": "Euroopan unionin hiilimarkkinat ovat p\u00e4ivityksen alla, kun ETS-j\u00e4rjestelm\u00e4n uudistusta jatketaan. Uudistus tuo mukanaan mahdollisuuksia parantaa Euroopan teollisuuden kilpailukyky\u00e4 ja kest\u00e4vyytt\u00e4 energiakriisin varjossa. N\u00e4m\u00e4 muutokset sis\u00e4lt\u00e4v\u00e4t investointeja vihre\u00e4\u00e4n teknologiaan ja teollisuuden s\u00e4hk\u00f6ist\u00e4miseen, ja tavoitteena on uusi teollinen aikakausi, jossa Eurooppa pystyy kilpailemaan tehokkaasti globaaleilla markkinoilla. T\u00e4llaiset muutokset ovat erityisen merkityksellisi\u00e4 my\u00f6s Suomen teollisuudelle, joka voi hy\u00f6ty\u00e4 parantuneesta kilpailukyvyst\u00e4 ja energian saatavuudesta. Uutinen on per\u00e4isin Politico Europe -julkaisusta.\n\nJa sitten Ranskaan.", "stream": "politiikka", "summary": "Europe\u0027s ongoing ETS review is a chance to strengthen competitiveness and resilience. A predictable carbon market drives investment, modernizes industry, accelerates electrification, and reinforces economic resilience and energy security.", "title": "A stronger carbon market for the next industrial era", "why_relevant": "EU:n p\u00e4\u00e4st\u00f6kaupan (ETS) uudistus vaikuttaa suoraan siihen, miten teollisuuden energiahinnat, investoinnit ja kilpailukyky kehittyv\u00e4t Euroopassa ja sit\u00e4 kautta my\u00f6s Suomessa."}, {"digest": "politiikka/2026-12-10.html", "event_key": "france-military-transformation-ai-warfare", "relevance": 5, "score": 0, "source_name": "RFI English", "source_url": "https://www.rfi.fr/en/france/20261210-france-s-macron-calls-for-military-transformation-as-ai-transforms-warfare", "speech": "Ranskan presidentti Emmanuel Macron on korostanut tarvetta puolustusvoimien uudistukselle, kun teko\u00e4ly muuttaa sodank\u00e4ynnin. Macron painottaa teko\u00e4lyyn pohjautuvan teknologian ja puolustusyhteisty\u00f6n lis\u00e4\u00e4mist\u00e4 Euroopan tasolla, erityisesti ranskalaisen AI-yrityksen Mistralin ymp\u00e4rill\u00e4. T\u00e4m\u00e4 vaatimus suuremmille puolustusmenoille ja laajemmalle eurooppalaiselle yhteisty\u00f6lle pyrkii takaamaan Ranskan ja Euroopan kilpailukyvyn ja vahvuuden kansainv\u00e4lisell\u00e4 kent\u00e4ll\u00e4. Macronin ajatukset ovat her\u00e4tt\u00e4neet keskustelua sotilasstrategioista ja turvallisuuspolitiikasta koko Euroopan mittakaavassa. Tiedot l\u00f6ytyv\u00e4t RFI English -l\u00e4hteest\u00e4.\n\nSeuraavaksi katsaus Euroopan materiaalimarkkinoihin.", "stream": "politiikka", "summary": "French President Emmanuel Macron has called for an \u201cexistential\u201d effort to transform the armed forces in response to advances in artificial intelligence, urging higher defence spending and greater European cooperation around French AI company Mistral.", "title": "France\u0027s Macron calls for military transformation as AI transforms warfare", "why_relevant": "Ranskan puolustusvoimien AI-vetoinen muodonmuutos ja lis\u00e4panostukset kertovat, miten Euroopan suuret maat alkavat sovittaa teko\u00e4ly\u00e4 sodank\u00e4ynnin, hankintojen ja puolustusbudjettien ytimeen."}, {"digest": "politiikka/2026-12-10.html", "event_key": "eu-epoxy-composites-strategic-recognition", "relevance": 5, "score": 82, "source_name": "EURACTIV", "source_url": "https://www.rapporteur.com/opinion/invisible-materials-visible-stakes/", "speech": "Euroopan komissio on tunnistanut epoksikomposiitit strategisesti t\u00e4rkeiksi, mik\u00e4 tarkoittaa, ett\u00e4 materiaalit ovat nyt EU:n erityisen huomion kohteena. Komission ehdotus kehottaa j\u00e4senvaltioita harmonisoimaan sertifiointik\u00e4yt\u00e4nt\u00f6j\u00e4, rahoittamaan tuotantotestej\u00e4 ja ottamaan huomioon kest\u00e4vyyden ja yll\u00e4pitokustannukset valitessaan tulevia projekteja. T\u00e4m\u00e4 voi johtaa merkitt\u00e4viin muutoksiin teollisuuden toiminnassa ja tarjoaa mahdollisuuksia innovaatioille eri teollisuudenaloilla. Informaatiota artikkelista tarjoaa EURACTIV.\n\nT\u00e4ss\u00e4 olivat aamun t\u00e4rkeimm\u00e4t uutiset. Kiitos seurasta ja pysyk\u00e4\u00e4 kuulolla seuraavissa l\u00e4hetyksiss\u00e4!", "stream": "politiikka", "summary": "The European Commission\u2019s proposal recognises epoxy composites as strategically important. To turn recognition into industrial capacity by 2030, Member States should harmonise certification, fund testing and production at scale, and weigh durability and maintenance costs alongside circularity when selecting projects.", "title": "Invisible materials, visible stakes [Promoted Content]", "why_relevant": "Komission tunnustus tekee epoksikomposiiteista EU:n strategisesti t\u00e4rke\u00e4n materiaalikysymyksen, mik\u00e4 voi vaikuttaa suoraan siihen, miten teollinen sertifiointi, kapasiteetti ja toimitusketjut j\u00e4rjestyv\u00e4t my\u00f6s Suomessa."}];
+  const text = topics.map((topic, index) => [
+    (index + 1) + '. ' + topic.title, topic.speech, topic.source_url,
+    new URL('../' + topic.digest, location.href).href
+  ].join('\n')).join('\n\n');
+  try {
+    await navigator.clipboard.writeText('Aamukatsaus 2026-12-10\n\n' + text);
+    document.getElementById('copied').textContent = 'Katsaus kopioitu.';
+  } catch {
+    document.getElementById('copied').textContent = 'Kopiointi estyi. Voit valita ja kopioida tekstin sivulta.';
+  }
+};
+</script>
+
+
+  </main>
+  <script>
+    (function() {
+      var d = new Date();
+      var days = ['Su','Ma','Ti','Ke','To','Pe','La'];
+      var months = ['tammik.','helmik.','maalisk.','huhtik.','toukok.','kesäk.','heinäk.','elok.','syysk.','lokak.','marrask.','jouluk.'];
+      var el = document.getElementById('site-date');
+      if (el) el.textContent = days[d.getDay()] + ' ' + d.getDate() + '. ' + months[d.getMonth()] + ' ' + d.getFullYear();
+
+      document.querySelectorAll('a[href]').forEach(function(a) {
+        var href = a.getAttribute('href');
+        if (href && href.startsWith('http')) {
+          a.setAttribute('target', '_blank');
+          a.setAttribute('rel', 'noopener');
+        }
+      });
+
+      document.querySelectorAll('.digest-body').forEach(function(body) {
+        body.querySelectorAll('h3').forEach(function(h3) {
+          var div = document.createElement('div');
+          div.className = 'deep-dive';
+          h3.parentNode.insertBefore(div, h3);
+          div.appendChild(h3);
+          var next = div.nextSibling;
+          while (next && next.nodeName !== 'H2' && next.nodeName !== 'H3') {
+            var n = next.nextSibling;
+            div.appendChild(next);
+            next = n;
+          }
+        });
+        body.querySelectorAll('ul').forEach(function(ul) {
+          ul.classList.add('brief-list');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
