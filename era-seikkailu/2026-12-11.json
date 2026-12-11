@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-11",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään erä- ja metsästysmaailmassa korostuvat muun muassa nykyaikaisen Scout-kiväärin menestys kilpailuissa, Euroopan uudelleenmetsityksen vaikutus Skotlannin perinteiseen peuraharrastukseen, sekä sään vaikutukset syyskylvöihin Suomessa. Lisäksi Norjan vuoristoalueiden lisääntyvät vaarat sekä ajankohtaiset metsästysuutiset herättävät kiinnostusta.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Outdoor Life -lehden toimittaja loi modernisoidun Scout-kiväärin Jeff Cooperin periaatteiden pohjalta, ja se voitti ensimmäisen Scout Rifle -maailmanmestaruuskilpailun. <a href=\"https://www.outdoorlife.com/guns/best-scout-rifle/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Euroopan uudelleenmetsitysliike voi uhata Skotlannin vuosisataista peurapolkujen perinnettä, kun pakkoharvennukset uhkaavat vuosikymmenten huolellisesti hallittua peurakantaa. <a href=\"https://www.outdoorlife.com/hunting/scotland-highlands-red-stag/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Norjassa tehty tutkimus osoittaa, että jopa maan korkeimpien huippujen alueilla esiintyy lisääntyvää kivivyöryjen ja jäätiköiden romahtamisen riskiä. <a href=\"https://explorersweb.com/even-norways-mountains-are-becoming-more-dangerous/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Parhaat metsästysalueet kanipupuja ja jäniksiä varten ovat pientareilla, joten metsästäjä voi välttää hankalimmin saavutettavat paikat. <a href=\"https://www.outdoorlife.com/hunting/where-to-find-rabbits/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Michiganissa koiranmetsästäjä jahtasi mustakarhua, joka koki tulevansa uhatuksi ensimmäistä kertaa elämässään. <a href=\"https://www.outdoorlife.com/hunting/hound-hunting-black-bear-michigan/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Sateet rajoittivat syyskylvöjä Suomessa toista vuotta peräkkäin, mutta rukiin ja öljykasvien kylvöalat kasvoivat tästä huolimatta. <a href=\"https://www.luke.fi/fi/uutiset/sateet-rajoittivat-syyskylvoja-rukiin-ja-oljykasvien-kylvoalat-kasvoivat-silti\">Lue lisää</a></p>\n</li>\n<li>\n<p>Ruotsalainen metsästyslehti julkaisi keskikesän kirjeen Keski-Ruotsin kauriilta, joka saapui toimitukseen epätavallisia polkuja pitkin. <a href=\"https://www.jaktojagare.se/kategorier/nyheter/i-skallen-pa-en-riktig-bock/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Nebraskalainen jousentekijä Correy Hawk valmistaa kauniita perinteisiä jousia kotonaan herättäen eloon jousiammunnan henkeä. <a href=\"https://www.outdoorlife.com/gear/correy-hawk-bow-making/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Kaksi miestä on syytettynä siitä, että he ampuivat huonomaineisen naapuri-sonnihirven yöllä arizonalaisessa pikkukaupungissa. <a href=\"https://www.outdoorlife.com/conservation/arizona-neighborhood-bull-elk-poached/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 9,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 2228,
+  "output_tokens": 768,
+  "sources": [
+    {
+      "title": "I Built the World’s Best Scout Rifle",
+      "url": "https://www.outdoorlife.com/guns/best-scout-rifle/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Europe’s Rewilding Movement Could End Scotland’s Centuries-Old Tradition of Stag Stalking",
+      "url": "https://www.outdoorlife.com/hunting/scotland-highlands-red-stag/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Even Norway's Mountains Are Becoming More Dangerous",
+      "url": "https://explorersweb.com/even-norways-mountains-are-becoming-more-dangerous/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "The 4 Best Places to Find Cottontails and Jackrabbits Right Now",
+      "url": "https://www.outdoorlife.com/hunting/where-to-find-rabbits/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "I Tracked a Would-Be Man-Eater in Michigan’s Upper Peninsula",
+      "url": "https://www.outdoorlife.com/hunting/hound-hunting-black-bear-michigan/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Sateet rajoittivat syyskylvöjä – rukiin ja öljykasvien kylvöalat kasvoivat silti",
+      "url": "https://www.luke.fi/fi/uutiset/sateet-rajoittivat-syyskylvoja-rukiin-ja-oljykasvien-kylvoalat-kasvoivat-silti",
+      "source_name": "Luonnonvarakeskus (Luke)"
+    },
+    {
+      "title": "I skallen på en riktig bock",
+      "url": "https://www.jaktojagare.se/kategorier/nyheter/i-skallen-pa-en-riktig-bock/",
+      "source_name": "Jakt & Jägare"
+    },
+    {
+      "title": "Inside the Shop of an Old-School Bowyer Who’s Bringing the Spirit of Archery Back to Life",
+      "url": "https://www.outdoorlife.com/gear/correy-hawk-bow-making/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "2 Men Charged After Neighborhood Bull Elk Was Poached from Someone’s Front Yard",
+      "url": "https://www.outdoorlife.com/conservation/arizona-neighborhood-bull-elk-poached/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}

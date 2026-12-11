@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-10",
-  "transcript": "Hyvää huomenta! Tänään aloitamme energiasektorilta, sillä Ranskan sähköntuotannon yhtiö EDF on tehnyt merkittävän päätöksen. EDF:n hallitus on nimittäin hyväksynyt kuuden uuden ydinreaktorin rakentamisen. Tämä on osa Ranskan strategista suunnitelmaa vähentää fossiilisten polttoaineiden käyttöä ja parantaa energian omavaraisuutta. Näiden reaktoreiden odotetaan olevan toimintakunnossa vuosikymmenen loppuun mennessä, mikä tukee Ranskan ilmastotavoitteita. Tämä päätös on tärkeä myös EU:n energia- ja ympäristöpolitiikan kannalta, ja se saattaa vaikuttaa energian hintaan laajemminkin Euroopassa.\n\nLähteenä Politico Europe.\n\nSeuraavaksi suuntaamme katsauksemme Euroopan poliittisiin kuvioihin. Euroopan komission puheenjohtaja Ursula von der Leyen antoi hiljattain laajan haastattelun POLITICOlle, jossa hän avasi näkemyksiään muun muassa EU:n budjetista ja Ukrainan sodasta. Von der Leyen korosti EU:n strategista riippumattomuutta, erityisesti teknologian alalla, ja painotti investointien tärkeyttä vihreään ja digitaaliseen siirtymään. Hänen viestinsä on merkityksellinen EU:n talouden ja ulkopolitiikan kannalta, ja on kiinnostavaa seurata, miten nämä linjaukset konkretisoituvat tulevissa päätöksissä.\n\nJatkamme EU:n politiikan parissa, sillä Espanjan hallituksenvaihdos on aiheuttanut viivästyksiä EU:n budjettineuvotteluissa. Uuden hallituksen muodostuminen Espanjassa on synnyttänyt epävarmuutta maan poliittisesta linjasta, mikä on heijastunut keskusteluihin EU:n monivuotisesta rahoituskehyksestä. Tämä viivästys korostaa, kuinka yksittäisen jäsenvaltion sisäpolitiikan muutokset voivat vaikuttaa koko unionin päätöksentekoon ja talousarviosuunnitelmiin, tuoden mukanaan haasteita myös koheesiorahoituksen ja puolustusbudjetin parissa.",
+  "date": "2026-12-11",
+  "transcript": "Hyvää huomenta! Tänään aloitamme talousuutisilla Euroopan unionista. EU on nimittäin päättänyt nostaa vähimmäistupakkaveron minimitasoa ja laajentaa verotuksen koskemaan myös sähköisiä savukkeita. Tämä muutos on osa laajempaa pyrkimystä vaikuttaa tupakointiin ja siihen liittyviin terveysriskeihin unionin alueella. Käytännössä tämä tarkoittaa sitä, että tupakkatuotteiden hinnat nousevat ja kuluttajien ostokäyttäytyminen voi muuttua. Suomessa tämä päätös saattaa johtaa hintatason muutoksiin ja voi herättää keskustelua kansallisesta veropolitiikasta tulevaisuudessa. Lähteenä Deutsche Welle.\n\nJatkamme EU-painotteisilla uutisillamme. Euroopan unionin budjettineuvottelut ovat kohdanneet lisäviivästyksiä, mikä asettaa Ukrainan tukipaketit epävarmaan tilanteeseen. Budjetin hyväksymisen viivästyminen herättää kysymyksiä EU:n tulevista menokehyksistä ja painotuksista, mikä on erityisen huolestuttava yhdistelmä nykyisessä kansainvälisessä tilanteessa. Suomelle tämä voi olla merkittävä signaali siitä, mihin suuntaan yhteisön painopisteet esimerkiksi turvallisuuden ja ulkopolitiikan alueilla mahdollisesti kallistuvat. Lähteenä Deutsche Welle.\n\nEU:n budjettikeskusteluista puheen ollen, neuvottelut ovat kärjistymässä unionin jäsenmaiden välillä. Kyse on jakautumisesta niin sanottujen \"säästäväisten\" maiden ja \"koheesioon panostavien\" maiden välillä. Säästäväiset maat, kuten Alankomaat ja Itävalta, haluavat karsia budjettia, kun taas koheesioryhmän maat vastustavat esitettyjen leikkausten suuruutta. Tämä eripura vaikeuttaa yhteisymmärryksen saavuttamista ja voi pitkälle venyessään hidastaa monien EU:n globaalien ongelmien, kuten taloudellisen tuen Ukrainalle, ratkaisemista. Lähteenä France 24.",
   "topics": [
     {
-      "title": "La construction de six nouveaux réacteurs nucléaires officialisée par EDF",
-      "source_url": "https://www.politico.eu/article/la-construction-de-six-nouveaux-reacteurs-nucleaires-officialisee-par-edf/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source_name": "Politico Europe",
-      "summary": "PARIS — Le conseil d&#8217;administration d&#8217;EDF a avalisé &#8220;à l&#8217;unanimité&#8221; la construction de six nouveaux réacteurs nucléaires, a annoncé le groupe par communiqué. Cette décision finale d&#8217;investissement est engageante pour l&#8217;énergéticien, mais reste conditionnée à l&#8217;adoption du projet de loi de finances 2027 et à l&#8217;officialisation d&#8217;un accord définitif avec la Commission européenne sur le [&#8230;]",
-      "event_key": "edf-six-new-reactors-approved",
-      "score": 83,
+      "title": "EU to raise minimum tobacco tax, extend levies to vapes",
+      "source_url": "https://www.dw.com/en/eu-to-raise-minimum-tobacco-tax-extend-levies-to-vapes/a-80203535?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle",
+      "summary": "The overhaul will more than double the bloc's minimum tax on cigarettes and expand the excise framework to cover newer nicotine products, including vapes.",
+      "event_key": "eu-tobacco-tax-vapes-overhaul",
+      "score": 84,
       "relevance": 5,
-      "why_relevant": "Ranskan suurhankinta uusista ydinreaktoreista vaikuttaa suoraan EU:n energia-, rahoitus- ja teollisuuspolitiikkaan, ja sillä on merkitystä myös sähkön hinnan, valtiontukien ja ydinvoimapolitiikan suunnan kannalta.",
+      "why_relevant": "EU:n päätös nostaa tupakkaveron minimitasoa ja laajentaa valmisteveroa vapeihin voi muuttaa hintoja, kulutuskysyntää ja veropolitiikkaa myös Suomessa lähivuosina.",
       "stream": "politiikka",
-      "digest": "politiikka/2026-12-10.html",
-      "speech": "Hyvää huomenta! Tänään aloitamme energiasektorilta, sillä Ranskan sähköntuotannon yhtiö EDF on tehnyt merkittävän päätöksen. EDF:n hallitus on nimittäin hyväksynyt kuuden uuden ydinreaktorin rakentamisen. Tämä on osa Ranskan strategista suunnitelmaa vähentää fossiilisten polttoaineiden käyttöä ja parantaa energian omavaraisuutta. Näiden reaktoreiden odotetaan olevan toimintakunnossa vuosikymmenen loppuun mennessä, mikä tukee Ranskan ilmastotavoitteita. Tämä päätös on tärkeä myös EU:n energia- ja ympäristöpolitiikan kannalta, ja se saattaa vaikuttaa energian hintaan laajemminkin Euroopassa.\n\nLähteenä Politico Europe."
+      "digest": "politiikka/2026-12-11.html",
+      "speech": "Hyvää huomenta! Tänään aloitamme talousuutisilla Euroopan unionista. EU on nimittäin päättänyt nostaa vähimmäistupakkaveron minimitasoa ja laajentaa verotuksen koskemaan myös sähköisiä savukkeita. Tämä muutos on osa laajempaa pyrkimystä vaikuttaa tupakointiin ja siihen liittyviin terveysriskeihin unionin alueella. Käytännössä tämä tarkoittaa sitä, että tupakkatuotteiden hinnat nousevat ja kuluttajien ostokäyttäytyminen voi muuttua. Suomessa tämä päätös saattaa johtaa hintatason muutoksiin ja voi herättää keskustelua kansallisesta veropolitiikasta tulevaisuudessa. Lähteenä Deutsche Welle."
     },
     {
-      "title": "5 takeaways from von der Leyen’s POLITICO 28 interview",
-      "source_url": "https://www.politico.eu/article/five-takeaways-from-ursula-von-der-leyen-politico-28-interview/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source_name": "Politico Europe",
-      "summary": "The European Commission president shared her thoughts on the EU budget and the war in Ukraine — and made a big announcement about her political future.",
-      "event_key": "von-der-leyen-politico-28-interview",
-      "score": 0,
+      "title": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
+      "source_url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle",
+      "summary": "EU leaders had hoped to agree on the bloc's next budget before the end of the year. Now negotiations have been pushed back again, raising questions over Europe's spending priorities and future support for Ukraine.",
+      "event_key": "eu-budget-showdown-ukraine-limbo",
+      "score": 87,
       "relevance": 5,
-      "why_relevant": "Komission puheenjohtajan viestit EU-budjetista ja Ukrainasta vaikuttavat suoraan siihen, mihin suuntaan EU:n rahoitus ja politiikkaprioriteetit kehittyvät lähikuukausina.",
+      "why_relevant": "EU-budjetin viivästyminen voi lykätä Ukrainan rahoitusta ja muuta EU:n menokehystä, mikä on Suomelle strategisesti tärkeä signaali unionin tulevista painotuksista.",
       "stream": "politiikka",
-      "digest": "politiikka/2026-12-10.html",
-      "speech": "Seuraavaksi suuntaamme katsauksemme Euroopan poliittisiin kuvioihin. Euroopan komission puheenjohtaja Ursula von der Leyen antoi hiljattain laajan haastattelun POLITICOlle, jossa hän avasi näkemyksiään muun muassa EU:n budjetista ja Ukrainan sodasta. Von der Leyen korosti EU:n strategista riippumattomuutta, erityisesti teknologian alalla, ja painotti investointien tärkeyttä vihreään ja digitaaliseen siirtymään. Hänen viestinsä on merkityksellinen EU:n talouden ja ulkopolitiikan kannalta, ja on kiinnostavaa seurata, miten nämä linjaukset konkretisoituvat tulevissa päätöksissä."
+      "digest": "politiikka/2026-12-11.html",
+      "speech": "Jatkamme EU-painotteisilla uutisillamme. Euroopan unionin budjettineuvottelut ovat kohdanneet lisäviivästyksiä, mikä asettaa Ukrainan tukipaketit epävarmaan tilanteeseen. Budjetin hyväksymisen viivästyminen herättää kysymyksiä EU:n tulevista menokehyksistä ja painotuksista, mikä on erityisen huolestuttava yhdistelmä nykyisessä kansainvälisessä tilanteessa. Suomelle tämä voi olla merkittävä signaali siitä, mihin suuntaan yhteisön painopisteet esimerkiksi turvallisuuden ja ulkopolitiikan alueilla mahdollisesti kallistuvat. Lähteenä Deutsche Welle."
     },
     {
-      "title": "How Spain’s government handover spat blew up EU budget talks - Euronews",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaFJsRG5oalZNdEpqN0d5ZUZBR01sWDVQR3M3aU52dmFSWEtRWWZiQklEM2hvcEt1TzRJTEVsTW5NZDFxdnF4VEh6VThzc2cxZk0zZjVoS0FWTkdFX3dDenJmYVY0THpzeGdjbThIZ3N4SzRJMm1USHRwRzBscy1CTFNuTndGVm9SdzE5SmF2bm9wa2pXU2tPT2xxVQ?oc=5",
-      "source_name": "Google News: EU budget",
-      "summary": "How Spain’s government handover spat blew up EU budget talks&nbsp;&nbsp;EuronewsEU delays budget showdown to January after Spain says it cannot agree deal this month&nbsp;&nbsp;ReutersMacron will do ‘everything possible’ to secure EU budget deal, von der Leyen says&nbsp;&nbsp;POLITICO.euEurope Can’t Protect Itself With Borrowed Money&nbsp;&nbsp;BloombergEurope Tonight: EU budget talks delayed, transatlantic war of words over Ukraine, and a pivotal vote in Israel&nbsp;&nbsp;YahooItaly's Meloni po",
-      "event_key": "eu-budget-talks-spain-handoff-spat",
-      "score": 0,
+      "title": "A moment of truth for the EU budget: Countries scramble to reach a deal",
+      "source_url": "https://www.france24.com/en/tv-shows/talking-europe/20261211-a-moment-of-truth-for-the-eu-budget-countries-scramble-to-reach-a-deal",
+      "source_name": "France 24 — Europe",
+      "summary": "When it comes to the EU budget, there are two seemingly irreconcilable groups. On the one hand are the seven \"frugals\" – net payers into the EU budget who want to cut its overall size. On the other hand are the 17 \"friends of cohesion\", who say that the budget cuts currently on the table already go too far.",
+      "event_key": "eu-budget-negotiations-frugals-spenders",
+      "score": 82,
       "relevance": 5,
-      "why_relevant": "EU:n budjettineuvotteluiden kaatuminen tai lykkääntyminen kertoo suoraan, missä unionin rahoitus- ja prioriteettikiistat nyt kulkevat, ja se voi vaikuttaa koheesio-, puolustus- ja yhteisrahoitushankkeisiin.",
+      "why_relevant": "EU:n budjettineuvottelut ratkaisevat, kuinka paljon rahaa on käytettävissä yhteisiin menoihin ja Ukrainan tukeen, joten ne vaikuttavat suoraan unionin linjaan ja rahoitusprioriteetteihin.",
       "stream": "politiikka",
-      "digest": "politiikka/2026-12-10.html",
-      "speech": "Jatkamme EU:n politiikan parissa, sillä Espanjan hallituksenvaihdos on aiheuttanut viivästyksiä EU:n budjettineuvotteluissa. Uuden hallituksen muodostuminen Espanjassa on synnyttänyt epävarmuutta maan poliittisesta linjasta, mikä on heijastunut keskusteluihin EU:n monivuotisesta rahoituskehyksestä. Tämä viivästys korostaa, kuinka yksittäisen jäsenvaltion sisäpolitiikan muutokset voivat vaikuttaa koko unionin päätöksentekoon ja talousarviosuunnitelmiin, tuoden mukanaan haasteita myös koheesiorahoituksen ja puolustusbudjetin parissa."
+      "digest": "politiikka/2026-12-11.html",
+      "speech": "EU:n budjettikeskusteluista puheen ollen, neuvottelut ovat kärjistymässä unionin jäsenmaiden välillä. Kyse on jakautumisesta niin sanottujen \"säästäväisten\" maiden ja \"koheesioon panostavien\" maiden välillä. Säästäväiset maat, kuten Alankomaat ja Itävalta, haluavat karsia budjettia, kun taas koheesioryhmän maat vastustavat esitettyjen leikkausten suuruutta. Tämä eripura vaikeuttaa yhteisymmärryksen saavuttamista ja voi pitkälle venyessään hidastaa monien EU:n globaalien ongelmien, kuten taloudellisen tuen Ukrainalle, ratkaisemista. Lähteenä France 24."
     }
   ],
-  "audio": "2026-12-10-f9a2089dae55bf50.mp3"
+  "audio": "2026-12-11-c75902f7c7a3337a.mp3"
 }

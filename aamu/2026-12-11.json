@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-11",
+  "transcript": "Hyvää huomenta! Tänään aloitamme talousuutisilla Euroopan unionista. EU on nimittäin päättänyt nostaa vähimmäistupakkaveron minimitasoa ja laajentaa verotuksen koskemaan myös sähköisiä savukkeita. Tämä muutos on osa laajempaa pyrkimystä vaikuttaa tupakointiin ja siihen liittyviin terveysriskeihin unionin alueella. Käytännössä tämä tarkoittaa sitä, että tupakkatuotteiden hinnat nousevat ja kuluttajien ostokäyttäytyminen voi muuttua. Suomessa tämä päätös saattaa johtaa hintatason muutoksiin ja voi herättää keskustelua kansallisesta veropolitiikasta tulevaisuudessa. Lähteenä Deutsche Welle.\n\nJatkamme EU-painotteisilla uutisillamme. Euroopan unionin budjettineuvottelut ovat kohdanneet lisäviivästyksiä, mikä asettaa Ukrainan tukipaketit epävarmaan tilanteeseen. Budjetin hyväksymisen viivästyminen herättää kysymyksiä EU:n tulevista menokehyksistä ja painotuksista, mikä on erityisen huolestuttava yhdistelmä nykyisessä kansainvälisessä tilanteessa. Suomelle tämä voi olla merkittävä signaali siitä, mihin suuntaan yhteisön painopisteet esimerkiksi turvallisuuden ja ulkopolitiikan alueilla mahdollisesti kallistuvat. Lähteenä Deutsche Welle.\n\nEU:n budjettikeskusteluista puheen ollen, neuvottelut ovat kärjistymässä unionin jäsenmaiden välillä. Kyse on jakautumisesta niin sanottujen \"säästäväisten\" maiden ja \"koheesioon panostavien\" maiden välillä. Säästäväiset maat, kuten Alankomaat ja Itävalta, haluavat karsia budjettia, kun taas koheesioryhmän maat vastustavat esitettyjen leikkausten suuruutta. Tämä eripura vaikeuttaa yhteisymmärryksen saavuttamista ja voi pitkälle venyessään hidastaa monien EU:n globaalien ongelmien, kuten taloudellisen tuen Ukrainalle, ratkaisemista. Lähteenä France 24.",
+  "topics": [
+    {
+      "title": "EU to raise minimum tobacco tax, extend levies to vapes",
+      "source_url": "https://www.dw.com/en/eu-to-raise-minimum-tobacco-tax-extend-levies-to-vapes/a-80203535?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle",
+      "summary": "The overhaul will more than double the bloc's minimum tax on cigarettes and expand the excise framework to cover newer nicotine products, including vapes.",
+      "event_key": "eu-tobacco-tax-vapes-overhaul",
+      "score": 84,
+      "relevance": 5,
+      "why_relevant": "EU:n päätös nostaa tupakkaveron minimitasoa ja laajentaa valmisteveroa vapeihin voi muuttaa hintoja, kulutuskysyntää ja veropolitiikkaa myös Suomessa lähivuosina.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-11.html",
+      "speech": "Hyvää huomenta! Tänään aloitamme talousuutisilla Euroopan unionista. EU on nimittäin päättänyt nostaa vähimmäistupakkaveron minimitasoa ja laajentaa verotuksen koskemaan myös sähköisiä savukkeita. Tämä muutos on osa laajempaa pyrkimystä vaikuttaa tupakointiin ja siihen liittyviin terveysriskeihin unionin alueella. Käytännössä tämä tarkoittaa sitä, että tupakkatuotteiden hinnat nousevat ja kuluttajien ostokäyttäytyminen voi muuttua. Suomessa tämä päätös saattaa johtaa hintatason muutoksiin ja voi herättää keskustelua kansallisesta veropolitiikasta tulevaisuudessa. Lähteenä Deutsche Welle."
+    },
+    {
+      "title": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
+      "source_url": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle",
+      "summary": "EU leaders had hoped to agree on the bloc's next budget before the end of the year. Now negotiations have been pushed back again, raising questions over Europe's spending priorities and future support for Ukraine.",
+      "event_key": "eu-budget-showdown-ukraine-limbo",
+      "score": 87,
+      "relevance": 5,
+      "why_relevant": "EU-budjetin viivästyminen voi lykätä Ukrainan rahoitusta ja muuta EU:n menokehystä, mikä on Suomelle strategisesti tärkeä signaali unionin tulevista painotuksista.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-11.html",
+      "speech": "Jatkamme EU-painotteisilla uutisillamme. Euroopan unionin budjettineuvottelut ovat kohdanneet lisäviivästyksiä, mikä asettaa Ukrainan tukipaketit epävarmaan tilanteeseen. Budjetin hyväksymisen viivästyminen herättää kysymyksiä EU:n tulevista menokehyksistä ja painotuksista, mikä on erityisen huolestuttava yhdistelmä nykyisessä kansainvälisessä tilanteessa. Suomelle tämä voi olla merkittävä signaali siitä, mihin suuntaan yhteisön painopisteet esimerkiksi turvallisuuden ja ulkopolitiikan alueilla mahdollisesti kallistuvat. Lähteenä Deutsche Welle."
+    },
+    {
+      "title": "A moment of truth for the EU budget: Countries scramble to reach a deal",
+      "source_url": "https://www.france24.com/en/tv-shows/talking-europe/20261211-a-moment-of-truth-for-the-eu-budget-countries-scramble-to-reach-a-deal",
+      "source_name": "France 24 — Europe",
+      "summary": "When it comes to the EU budget, there are two seemingly irreconcilable groups. On the one hand are the seven \"frugals\" – net payers into the EU budget who want to cut its overall size. On the other hand are the 17 \"friends of cohesion\", who say that the budget cuts currently on the table already go too far.",
+      "event_key": "eu-budget-negotiations-frugals-spenders",
+      "score": 82,
+      "relevance": 5,
+      "why_relevant": "EU:n budjettineuvottelut ratkaisevat, kuinka paljon rahaa on käytettävissä yhteisiin menoihin ja Ukrainan tukeen, joten ne vaikuttavat suoraan unionin linjaan ja rahoitusprioriteetteihin.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-11.html",
+      "speech": "EU:n budjettikeskusteluista puheen ollen, neuvottelut ovat kärjistymässä unionin jäsenmaiden välillä. Kyse on jakautumisesta niin sanottujen \"säästäväisten\" maiden ja \"koheesioon panostavien\" maiden välillä. Säästäväiset maat, kuten Alankomaat ja Itävalta, haluavat karsia budjettia, kun taas koheesioryhmän maat vastustavat esitettyjen leikkausten suuruutta. Tämä eripura vaikeuttaa yhteisymmärryksen saavuttamista ja voi pitkälle venyessään hidastaa monien EU:n globaalien ongelmien, kuten taloudellisen tuen Ukrainalle, ratkaisemista. Lähteenä France 24."
+    }
+  ],
+  "input_hash": "29290b2a097c9fc3099f4592565f282fccb5f527b2e0002afac5e712a51f8101"
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-11",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään ei ole uusia syvällisiä uutisia, mutta Azure Document Intelligence ja Content Understanding tarjoavat mielenkiintoisia päivityksiä tiedonlouhintaan ja dokumenttien skaalautuvaan käsittelyyn, mikä voi vaikuttaa agenttien ja sovellusten suorituskykyyn.</p>\n<h2>Tärkeimmät uutiset</h2>\n<p><em>Ei tärkeitä uutisia tänään.</em></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Azure Document Intelligence ja Content Understanding tarjoavat uusia päivityksiä, jotka mahdollistavat luotettavan tiedonlouhinnan ja dokumenttien skaalautuvan käsittelyn. Tämä parantaa agenttien ja sovellusten kykyä hyödyntää tietoa. <a href=\"https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 1,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1138,
+  "output_tokens": 200,
+  "sources": [
+    {
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
+      "url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+      "source_name": "Microsoft Foundry Blog"
+    },
+    {
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "source_name": "MIT Technology Review — AI"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}
