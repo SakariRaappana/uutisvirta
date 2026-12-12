@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-12",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään keskipisteenä on Alaskassa tapahtunut vaarallinen metsästysreissu, vuorileijonien uhkaama selviytymiskertomus sekä merkittäviä luontoon ja metsästykseen liittyviä kehityksiä Kanadassa ja Skotlannissa.</p>\n<h2>Tärkeimmät uutiset</h2>\n<p>Tänään ei ole merkittäviä uutisia syvemmän analyysin tarpeessa.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Alaskalainen metsästäjä yritti metsästää oinaan jousella haastavissa vuori- ja sääolosuhteissa. <a href=\"https://www.outdoorlife.com/hunting/the-sheep-hunt-that-almost-killed-me/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Selviytymistarina vuorileijonaperheen ahdistamana osoittaa, kuinka joskus metsässä vastassa voi olla odottamattomia vaaroja. <a href=\"https://www.outdoorlife.com/survival/i-was-stalked-by-a-family-of-mountain-lions/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Quebecin karibuiden vaellusmatkat osoittautuvat uusien tutkimusten mukaan jopa 538 mailin pituisiksi, mutta kaivokset ja ohut jää uhkaavat tätä liikettä. <a href=\"https://www.outdoorlife.com/conservation/leaf-river-caribou-herd-migration/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Ampumatoimittaja rakensi modernisoidun Scout-kiväärin Jeff Cooperin ideoiden perusteella, joka voitti ensimmäistä kertaa järjestetyn Scout Rifle World Championship -kisan. <a href=\"https://www.outdoorlife.com/guns/best-scout-rifle/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Euroopan uudelleenvillintäliike voi uhata Skotlannin perinteistä hirvimetsästystä, kun pakolliset kulotukset huolestuttavat riistanhoitajia. <a href=\"https://www.outdoorlife.com/hunting/scotland-highlands-red-stag/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 5,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1795,
+  "output_tokens": 437,
+  "sources": [
+    {
+      "title": "The Sheep Hunt That Almost Killed Me",
+      "url": "https://www.outdoorlife.com/hunting/the-sheep-hunt-that-almost-killed-me/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "‘Something’s Just Not Right.’ I Was Stalked by a Family of Mountain Lions",
+      "url": "https://www.outdoorlife.com/survival/i-was-stalked-by-a-family-of-mountain-lions/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "7 Classic Pistols That Every Shooter Should Own",
+      "url": "https://www.outdoorlife.com/guns/7-classic-pistols-that-every-shooter-should-own/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "New Research Shows Quebec Caribou Travel as Much as 538 Miles Each Way",
+      "url": "https://www.outdoorlife.com/conservation/leaf-river-caribou-herd-migration/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "I Built the World’s Best Scout Rifle",
+      "url": "https://www.outdoorlife.com/guns/best-scout-rifle/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Europe’s Rewilding Movement Could End Scotland’s Centuries-Old Tradition of Stag Stalking",
+      "url": "https://www.outdoorlife.com/hunting/scotland-highlands-red-stag/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}

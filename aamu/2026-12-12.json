@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-12",
+  "transcript": "Hyvää huomenta ja tervetuloa aamu-uutisiin. Tänään aloitamme Ranskasta, missä poliittinen tilanne on kärjistynyt. Ranskan pääministeri Sébastien Lecornu on nimittäin käyttänyt erityistä perustuslaillista valtuuttaan ajaakseen vuoden 2027 valtion budjetin verotukseen liittyvän osan läpi parlamentissa ilman äänestystä. Lecornu on selviytynyt kahdesta epäluottamusäänestyksestä, mutta tilanne kuvastaa poliittista jakautuneisuutta Ranskassa, jossa tulevat presidentinvaalit ovat horjuttaneet kompromissihenkeä. Tämä uutinen on merkittävä, sillä se heijastaa Ranskan taloustilanteen kehitystä ja voi vaikuttaa laajemminkin Euroopan unionin budjettikuriin ja poliittiseen vakauteen. Lähteenä toimi RFI English.\n\nJatkamme Euroopan Unionin politiikkaan. EU on saavuttanut alustavan sopimuksen 22. pakotepaketista, joka on suunnattu Venäjää vastaan. Tärkeimpinä kohteina tässä paketissa ovat venäläiset urheilijat ja kulttuuriedustajat, joilta estetään kansainvälinen edustus sekä myös uusien viisumikieltojen asettaminen venäläisille taistelijoille. Paketti vaatii vielä EU:n ulkoministerien virallisen hyväksynnän, mutta sen uskotaan kiristävän entisestään painostusta Venäjää kohtaan Ukrainan sodan johdosta. Suomessa tämä voi vaikuttaa yritysten toimintaympäristöön sekä logistiikan ja rahoituksen riskien arviointiin. Lähteenä käytimme France 24.",
+  "topics": [
+    {
+      "title": "French PM forces taxation part of budget bill through deeply divided parliament",
+      "source_url": "https://www.rfi.fr/en/france/20261212-french-pm-forces-taxation-part-of-budget-bill-through-deeply-divided-parliament",
+      "source_name": "RFI English",
+      "summary": "French Prime Minister Sébastien Lecornu ⁠on Friday made ​use of a special constitutional power ‌to force the ⁠taxation section of the ‌2027 state budget bill ⁠through the lower house of ​parliament without a ‌vote. Lecornu has survived two no-confidence votes in a deeply divided National Assembly, where next year's presidential election has effectively crushed any spirit of compromise.",
+      "event_key": "france-2027-budget-taxation-bill-lower-house",
+      "score": 82,
+      "relevance": 5,
+      "why_relevant": "Ranskan budjettikiista kertoo, millä keinoilla euroalueen toinen suuri talous yrittää kuroa alijäämää umpeen, mikä vaikuttaa EU:n budjettikuriin, korko-odotuksiin ja poliittiseen vakauteen.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-12.html",
+      "speech": "Hyvää huomenta ja tervetuloa aamu-uutisiin. Tänään aloitamme Ranskasta, missä poliittinen tilanne on kärjistynyt. Ranskan pääministeri Sébastien Lecornu on nimittäin käyttänyt erityistä perustuslaillista valtuuttaan ajaakseen vuoden 2027 valtion budjetin verotukseen liittyvän osan läpi parlamentissa ilman äänestystä. Lecornu on selviytynyt kahdesta epäluottamusäänestyksestä, mutta tilanne kuvastaa poliittista jakautuneisuutta Ranskassa, jossa tulevat presidentinvaalit ovat horjuttaneet kompromissihenkeä. Tämä uutinen on merkittävä, sillä se heijastaa Ranskan taloustilanteen kehitystä ja voi vaikuttaa laajemminkin Euroopan unionin budjettikuriin ja poliittiseen vakauteen. Lähteenä toimi RFI English."
+    },
+    {
+      "title": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+      "source_url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
+      "source_name": "France 24 — Europe",
+      "summary": "The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU foreign ministers still need to formally approve the package on Monday before it can come into force. Peter O’Brien has more.",
+      "event_key": "eu-22nd-russia-sanctions-package",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "EU:n uusi Venäjä-pakotepaketti voi muuttaa yritysten, logistiikan ja rahoituskanavien riskitilannetta Suomessa sekä kiristää valvontaa erityisesti merenkulussa ja kaksikäyttötuotteissa.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-12.html",
+      "speech": "Jatkamme Euroopan Unionin politiikkaan. EU on saavuttanut alustavan sopimuksen 22. pakotepaketista, joka on suunnattu Venäjää vastaan. Tärkeimpinä kohteina tässä paketissa ovat venäläiset urheilijat ja kulttuuriedustajat, joilta estetään kansainvälinen edustus sekä myös uusien viisumikieltojen asettaminen venäläisille taistelijoille. Paketti vaatii vielä EU:n ulkoministerien virallisen hyväksynnän, mutta sen uskotaan kiristävän entisestään painostusta Venäjää kohtaan Ukrainan sodan johdosta. Suomessa tämä voi vaikuttaa yritysten toimintaympäristöön sekä logistiikan ja rahoituksen riskien arviointiin. Lähteenä käytimme France 24."
+    }
+  ],
+  "input_hash": "58fa0e978c1c63668098691621bdd9f7f090087590a75ce1823474384d20bbfd"
+}
