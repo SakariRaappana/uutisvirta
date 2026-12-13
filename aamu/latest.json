@@ -1,33 +1,46 @@
 {
-  "date": "2026-12-12",
-  "transcript": "Hyvää huomenta ja tervetuloa aamu-uutisiin. Tänään aloitamme Ranskasta, missä poliittinen tilanne on kärjistynyt. Ranskan pääministeri Sébastien Lecornu on nimittäin käyttänyt erityistä perustuslaillista valtuuttaan ajaakseen vuoden 2027 valtion budjetin verotukseen liittyvän osan läpi parlamentissa ilman äänestystä. Lecornu on selviytynyt kahdesta epäluottamusäänestyksestä, mutta tilanne kuvastaa poliittista jakautuneisuutta Ranskassa, jossa tulevat presidentinvaalit ovat horjuttaneet kompromissihenkeä. Tämä uutinen on merkittävä, sillä se heijastaa Ranskan taloustilanteen kehitystä ja voi vaikuttaa laajemminkin Euroopan unionin budjettikuriin ja poliittiseen vakauteen. Lähteenä toimi RFI English.\n\nJatkamme Euroopan Unionin politiikkaan. EU on saavuttanut alustavan sopimuksen 22. pakotepaketista, joka on suunnattu Venäjää vastaan. Tärkeimpinä kohteina tässä paketissa ovat venäläiset urheilijat ja kulttuuriedustajat, joilta estetään kansainvälinen edustus sekä myös uusien viisumikieltojen asettaminen venäläisille taistelijoille. Paketti vaatii vielä EU:n ulkoministerien virallisen hyväksynnän, mutta sen uskotaan kiristävän entisestään painostusta Venäjää kohtaan Ukrainan sodan johdosta. Suomessa tämä voi vaikuttaa yritysten toimintaympäristöön sekä logistiikan ja rahoituksen riskien arviointiin. Lähteenä käytimme France 24.",
+  "date": "2026-12-13",
+  "transcript": "Aloitamme uutisemme Ranskasta, jossa oikeistopoliitikko David Lisnard on kohahduttanut poliittisella kampanjallaan. Cannen kaupunginjohtaja Lisnard hyökkäsi erityisesti Emmanuel Macronin tukemia uudistuksia ja Euroopan unionia vastaan merkittävässä kampanjatilaisuudessaan. Tämä EU-kriittinen linjaus voi vaikuttaa Ranskan suhteen tulevaisuuteen EU:n sääntelyn ja budjettikurin osalta. Tilaisuudessa haettiin myös kannatusta tuleville presidentinvaaleille, mikä tekee tästä uutisesta erityisen kiinnostavan, sillä se kuvastaa Ranskan poliittisen maiseman muutosta. Uutisen lähteenä on Politico Europe.\n\nSeuraavaksi siirrymme kansainväliseen politiikkaan, jossa Euroopan komission puheenjohtaja Ursula von der Leyen on ilmaissut valmiutensa uuteen alkuun Israelin vastavalitun hallituksen kanssa. Komission linjaus osoittaa EU:n halukkuuden tasapainottaa suhteitaan Lähi-itään ja vaikuttaa alueelliseen rauhanprosessiin. Tämä avaus on merkittävä, sillä se voi parantaa taloudellista ja poliittista vakautta koko alueella. Asialla on merkitystä myös suomalaisten yritysten kannalta, jotka toimivat Lähi-idän markkinoilla. Lähteenä toimii Politico Europe.\n\nKolmanneksi uutisena kyberturvallisuus, jossa Yhdysvaltojen ja Euroopan viranomaiset vaativat nopeita muutoksia henkilötietojen suojaan tekoälyn aiheuttamien turvallisuusriskien vuoksi. Asiantuntijat korostavat, että vaikka välitöntä uhkaa ei näytä olevan, on tärkeää pysyä kehityksen tahdissa. Tämä voi johtaa siihen, että EU:n tietosuojasäädäntöjä kiristetään, mikä vaikuttaa siihen, miten dataa kerätään ja käytetään. Suomalaisille yrityksille tämä merkitsee mahdollisia muutoksia tietojen käsittelyyn ja säilyttämiseen. Uutisen lähde on RFI English.",
   "topics": [
     {
-      "title": "French PM forces taxation part of budget bill through deeply divided parliament",
-      "source_url": "https://www.rfi.fr/en/france/20261212-french-pm-forces-taxation-part-of-budget-bill-through-deeply-divided-parliament",
-      "source_name": "RFI English",
-      "summary": "French Prime Minister Sébastien Lecornu ⁠on Friday made ​use of a special constitutional power ‌to force the ⁠taxation section of the ‌2027 state budget bill ⁠through the lower house of ​parliament without a ‌vote. Lecornu has survived two no-confidence votes in a deeply divided National Assembly, where next year's presidential election has effectively crushed any spirit of compromise.",
-      "event_key": "france-2027-budget-taxation-bill-lower-house",
-      "score": 82,
-      "relevance": 5,
-      "why_relevant": "Ranskan budjettikiista kertoo, millä keinoilla euroalueen toinen suuri talous yrittää kuroa alijäämää umpeen, mikä vaikuttaa EU:n budjettikuriin, korko-odotuksiin ja poliittiseen vakauteen.",
-      "stream": "politiikka",
-      "digest": "politiikka/2026-12-12.html",
-      "speech": "Hyvää huomenta ja tervetuloa aamu-uutisiin. Tänään aloitamme Ranskasta, missä poliittinen tilanne on kärjistynyt. Ranskan pääministeri Sébastien Lecornu on nimittäin käyttänyt erityistä perustuslaillista valtuuttaan ajaakseen vuoden 2027 valtion budjetin verotukseen liittyvän osan läpi parlamentissa ilman äänestystä. Lecornu on selviytynyt kahdesta epäluottamusäänestyksestä, mutta tilanne kuvastaa poliittista jakautuneisuutta Ranskassa, jossa tulevat presidentinvaalit ovat horjuttaneet kompromissihenkeä. Tämä uutinen on merkittävä, sillä se heijastaa Ranskan taloustilanteen kehitystä ja voi vaikuttaa laajemminkin Euroopan unionin budjettikuriin ja poliittiseen vakauteen. Lähteenä toimi RFI English."
-    },
-    {
-      "title": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
-      "source_url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
-      "source_name": "France 24 — Europe",
-      "summary": "The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU foreign ministers still need to formally approve the package on Monday before it can come into force. Peter O’Brien has more.",
-      "event_key": "eu-22nd-russia-sanctions-package",
+      "title": "France’s Lisnard takes aim at Macron’s heirs — and the EU — in first major campaign rally",
+      "source_url": "https://www.politico.eu/article/france-david-lisnard-takes-aim-at-macron-heirs-and-eu-first-major-campaign-rally/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source_name": "Politico Europe",
+      "summary": "The Cannes mayor spoke about immigration and reducing the size of the state, and drew loud cheers by ripping off an EU-mandated cap attached to a water bottle.",
+      "event_key": "lisnard-macron-eu-campaign-rally",
       "score": 0,
       "relevance": 5,
-      "why_relevant": "EU:n uusi Venäjä-pakotepaketti voi muuttaa yritysten, logistiikan ja rahoituskanavien riskitilannetta Suomessa sekä kiristää valvontaa erityisesti merenkulussa ja kaksikäyttötuotteissa.",
+      "why_relevant": "Ranskassa nouseva EU-kriittinen kampanjalinja voi vaikuttaa siihen, miten Pariisi suhtautuu EU:n sääntelyyn, budjettikuriin ja integraation seuraaviin askeliin.",
       "stream": "politiikka",
-      "digest": "politiikka/2026-12-12.html",
-      "speech": "Jatkamme Euroopan Unionin politiikkaan. EU on saavuttanut alustavan sopimuksen 22. pakotepaketista, joka on suunnattu Venäjää vastaan. Tärkeimpinä kohteina tässä paketissa ovat venäläiset urheilijat ja kulttuuriedustajat, joilta estetään kansainvälinen edustus sekä myös uusien viisumikieltojen asettaminen venäläisille taistelijoille. Paketti vaatii vielä EU:n ulkoministerien virallisen hyväksynnän, mutta sen uskotaan kiristävän entisestään painostusta Venäjää kohtaan Ukrainan sodan johdosta. Suomessa tämä voi vaikuttaa yritysten toimintaympäristöön sekä logistiikan ja rahoituksen riskien arviointiin. Lähteenä käytimme France 24."
+      "digest": "politiikka/2026-12-13.html",
+      "speech": "Aloitamme uutisemme Ranskasta, jossa oikeistopoliitikko David Lisnard on kohahduttanut poliittisella kampanjallaan. Cannen kaupunginjohtaja Lisnard hyökkäsi erityisesti Emmanuel Macronin tukemia uudistuksia ja Euroopan unionia vastaan merkittävässä kampanjatilaisuudessaan. Tämä EU-kriittinen linjaus voi vaikuttaa Ranskan suhteen tulevaisuuteen EU:n sääntelyn ja budjettikurin osalta. Tilaisuudessa haettiin myös kannatusta tuleville presidentinvaaleille, mikä tekee tästä uutisesta erityisen kiinnostavan, sillä se kuvastaa Ranskan poliittisen maiseman muutosta. Uutisen lähteenä on Politico Europe."
+    },
+    {
+      "title": "Von der Leyen: Europe ‘ready to reset’ with Israel’s new government",
+      "source_url": "https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source_name": "Politico Europe",
+      "summary": "The Commission president said the plans announced by Israel's new government \"will contribute both to lasting peace and stability for the entire region.\"",
+      "event_key": "von-der-leyen-israel-reset",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "Komission linjaus Israelin uuden hallituksen kanssa kertoo, miten EU aikoo tasapainottaa Lähi-idän suhteitaan turvallisuus- ja rauhanprosesseissa.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-13.html",
+      "speech": "Seuraavaksi siirrymme kansainväliseen politiikkaan, jossa Euroopan komission puheenjohtaja Ursula von der Leyen on ilmaissut valmiutensa uuteen alkuun Israelin vastavalitun hallituksen kanssa. Komission linjaus osoittaa EU:n halukkuuden tasapainottaa suhteitaan Lähi-itään ja vaikuttaa alueelliseen rauhanprosessiin. Tämä avaus on merkittävä, sillä se voi parantaa taloudellista ja poliittista vakautta koko alueella. Asialla on merkitystä myös suomalaisten yritysten kannalta, jotka toimivat Lähi-idän markkinoilla. Lähteenä toimii Politico Europe."
+    },
+    {
+      "title": "AI security fears drive push to overhaul how personal data is protected",
+      "source_url": "https://www.rfi.fr/en/international/20261213-ai-security-fears-drive-a-push-to-overhaul-how-personal-data-is-protected-cryptography",
+      "source_name": "RFI English",
+      "summary": "Cybersecurity authorities in the United States and Europe are calling for a rapid overhaul of the technology that protects everything from bank details to private messages – as artificial intelligence becomes increasingly adept at finding security flaws. While leading AI companies insist there is no immediate threat to the public, RFI spoke to experts who put the risks into perspective and explained why Europe has particular reason to worry.",
+      "event_key": "ai-data-protection-overhaul",
+      "score": 0,
+      "relevance": 4,
+      "why_relevant": "Jos eurooppalaiset viranomaiset uudistavat henkilötietojen suojan AI-riskien takia, se voi muuttaa suoraan sitä, miten dataa kerätään, säilytetään ja käytetään EU:ssa.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-13.html",
+      "speech": "Kolmanneksi uutisena kyberturvallisuus, jossa Yhdysvaltojen ja Euroopan viranomaiset vaativat nopeita muutoksia henkilötietojen suojaan tekoälyn aiheuttamien turvallisuusriskien vuoksi. Asiantuntijat korostavat, että vaikka välitöntä uhkaa ei näytä olevan, on tärkeää pysyä kehityksen tahdissa. Tämä voi johtaa siihen, että EU:n tietosuojasäädäntöjä kiristetään, mikä vaikuttaa siihen, miten dataa kerätään ja käytetään. Suomalaisille yrityksille tämä merkitsee mahdollisia muutoksia tietojen käsittelyyn ja säilyttämiseen. Uutisen lähde on RFI English."
     }
   ],
-  "audio": "2026-12-12-befa26d47b1fe6de.mp3"
+  "audio": "2026-12-13-9d0e97a68b1ce614.mp3"
 }

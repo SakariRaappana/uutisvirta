@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-13",
+  "transcript": "Aloitamme uutisemme Ranskasta, jossa oikeistopoliitikko David Lisnard on kohahduttanut poliittisella kampanjallaan. Cannen kaupunginjohtaja Lisnard hyökkäsi erityisesti Emmanuel Macronin tukemia uudistuksia ja Euroopan unionia vastaan merkittävässä kampanjatilaisuudessaan. Tämä EU-kriittinen linjaus voi vaikuttaa Ranskan suhteen tulevaisuuteen EU:n sääntelyn ja budjettikurin osalta. Tilaisuudessa haettiin myös kannatusta tuleville presidentinvaaleille, mikä tekee tästä uutisesta erityisen kiinnostavan, sillä se kuvastaa Ranskan poliittisen maiseman muutosta. Uutisen lähteenä on Politico Europe.\n\nSeuraavaksi siirrymme kansainväliseen politiikkaan, jossa Euroopan komission puheenjohtaja Ursula von der Leyen on ilmaissut valmiutensa uuteen alkuun Israelin vastavalitun hallituksen kanssa. Komission linjaus osoittaa EU:n halukkuuden tasapainottaa suhteitaan Lähi-itään ja vaikuttaa alueelliseen rauhanprosessiin. Tämä avaus on merkittävä, sillä se voi parantaa taloudellista ja poliittista vakautta koko alueella. Asialla on merkitystä myös suomalaisten yritysten kannalta, jotka toimivat Lähi-idän markkinoilla. Lähteenä toimii Politico Europe.\n\nKolmanneksi uutisena kyberturvallisuus, jossa Yhdysvaltojen ja Euroopan viranomaiset vaativat nopeita muutoksia henkilötietojen suojaan tekoälyn aiheuttamien turvallisuusriskien vuoksi. Asiantuntijat korostavat, että vaikka välitöntä uhkaa ei näytä olevan, on tärkeää pysyä kehityksen tahdissa. Tämä voi johtaa siihen, että EU:n tietosuojasäädäntöjä kiristetään, mikä vaikuttaa siihen, miten dataa kerätään ja käytetään. Suomalaisille yrityksille tämä merkitsee mahdollisia muutoksia tietojen käsittelyyn ja säilyttämiseen. Uutisen lähde on RFI English.",
+  "topics": [
+    {
+      "title": "France’s Lisnard takes aim at Macron’s heirs — and the EU — in first major campaign rally",
+      "source_url": "https://www.politico.eu/article/france-david-lisnard-takes-aim-at-macron-heirs-and-eu-first-major-campaign-rally/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source_name": "Politico Europe",
+      "summary": "The Cannes mayor spoke about immigration and reducing the size of the state, and drew loud cheers by ripping off an EU-mandated cap attached to a water bottle.",
+      "event_key": "lisnard-macron-eu-campaign-rally",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "Ranskassa nouseva EU-kriittinen kampanjalinja voi vaikuttaa siihen, miten Pariisi suhtautuu EU:n sääntelyyn, budjettikuriin ja integraation seuraaviin askeliin.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-13.html",
+      "speech": "Aloitamme uutisemme Ranskasta, jossa oikeistopoliitikko David Lisnard on kohahduttanut poliittisella kampanjallaan. Cannen kaupunginjohtaja Lisnard hyökkäsi erityisesti Emmanuel Macronin tukemia uudistuksia ja Euroopan unionia vastaan merkittävässä kampanjatilaisuudessaan. Tämä EU-kriittinen linjaus voi vaikuttaa Ranskan suhteen tulevaisuuteen EU:n sääntelyn ja budjettikurin osalta. Tilaisuudessa haettiin myös kannatusta tuleville presidentinvaaleille, mikä tekee tästä uutisesta erityisen kiinnostavan, sillä se kuvastaa Ranskan poliittisen maiseman muutosta. Uutisen lähteenä on Politico Europe."
+    },
+    {
+      "title": "Von der Leyen: Europe ‘ready to reset’ with Israel’s new government",
+      "source_url": "https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source_name": "Politico Europe",
+      "summary": "The Commission president said the plans announced by Israel's new government \"will contribute both to lasting peace and stability for the entire region.\"",
+      "event_key": "von-der-leyen-israel-reset",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "Komission linjaus Israelin uuden hallituksen kanssa kertoo, miten EU aikoo tasapainottaa Lähi-idän suhteitaan turvallisuus- ja rauhanprosesseissa.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-13.html",
+      "speech": "Seuraavaksi siirrymme kansainväliseen politiikkaan, jossa Euroopan komission puheenjohtaja Ursula von der Leyen on ilmaissut valmiutensa uuteen alkuun Israelin vastavalitun hallituksen kanssa. Komission linjaus osoittaa EU:n halukkuuden tasapainottaa suhteitaan Lähi-itään ja vaikuttaa alueelliseen rauhanprosessiin. Tämä avaus on merkittävä, sillä se voi parantaa taloudellista ja poliittista vakautta koko alueella. Asialla on merkitystä myös suomalaisten yritysten kannalta, jotka toimivat Lähi-idän markkinoilla. Lähteenä toimii Politico Europe."
+    },
+    {
+      "title": "AI security fears drive push to overhaul how personal data is protected",
+      "source_url": "https://www.rfi.fr/en/international/20261213-ai-security-fears-drive-a-push-to-overhaul-how-personal-data-is-protected-cryptography",
+      "source_name": "RFI English",
+      "summary": "Cybersecurity authorities in the United States and Europe are calling for a rapid overhaul of the technology that protects everything from bank details to private messages – as artificial intelligence becomes increasingly adept at finding security flaws. While leading AI companies insist there is no immediate threat to the public, RFI spoke to experts who put the risks into perspective and explained why Europe has particular reason to worry.",
+      "event_key": "ai-data-protection-overhaul",
+      "score": 0,
+      "relevance": 4,
+      "why_relevant": "Jos eurooppalaiset viranomaiset uudistavat henkilötietojen suojan AI-riskien takia, se voi muuttaa suoraan sitä, miten dataa kerätään, säilytetään ja käytetään EU:ssa.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-13.html",
+      "speech": "Kolmanneksi uutisena kyberturvallisuus, jossa Yhdysvaltojen ja Euroopan viranomaiset vaativat nopeita muutoksia henkilötietojen suojaan tekoälyn aiheuttamien turvallisuusriskien vuoksi. Asiantuntijat korostavat, että vaikka välitöntä uhkaa ei näytä olevan, on tärkeää pysyä kehityksen tahdissa. Tämä voi johtaa siihen, että EU:n tietosuojasäädäntöjä kiristetään, mikä vaikuttaa siihen, miten dataa kerätään ja käytetään. Suomalaisille yrityksille tämä merkitsee mahdollisia muutoksia tietojen käsittelyyn ja säilyttämiseen. Uutisen lähde on RFI English."
+    }
+  ],
+  "input_hash": "2bce8798a2b0f784e4a1d5fc24b81495a423556257ee8e8e4b73125b85955a66"
+}

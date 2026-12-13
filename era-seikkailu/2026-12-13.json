@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-13",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään esittelemme kolme ainutlaatuista ulkoilu- ja metsästyskokemusta: talvinen jättimerisiika-onginta, äänen suojaamisen tekniikkaa metsästyksessä sekä Alaskassa koettu hengenvaarallinen lammasmetsästys. Nämä tapahtumat ja varusteuutuudet valottavat ulkoilumaailman kiehtovia mahdollisuuksia ja haasteita.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Jättimerisiiasta kalastaminen kahdeksan jalan jään alta tarjoaa unohtumattoman seikkailun, jossa 40-paunaisten kalojen lisäksi nautitaan paikallisesta seurasta. <a href=\"https://www.outdoorlife.com/fishing/ice-fishing-for-giant-sheefish-is-the-ultimate-winter-adventure/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Roksliden arvostelussa käsitellään ESP American APEX Earbuds -korvatulppia, jotka tarjoavat laadukkaan kuulonsuojauksen metsästykseen ja ampumaradalle ilman suuren koon aiheuttamaa haittaa. <a href=\"https://www.rokslide.com/esp-america-apex-earbuds-review/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Alaskalainen metsästäjä kohtasi hengenvaarallisia haasteita yrittäessään pyydystää jäärää refleksijousella äärimmäisessä vuoristo- ja sääolosuhteessa. <a href=\"https://www.outdoorlife.com/hunting/the-sheep-hunt-that-almost-killed-me/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 3,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1604,
+  "output_tokens": 349,
+  "sources": [
+    {
+      "title": "Ice Fishing for Giant Sheefish Is the Ultimate Winter Adventure",
+      "url": "https://www.outdoorlife.com/fishing/ice-fishing-for-giant-sheefish-is-the-ultimate-winter-adventure/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "How to Catch Striped Bass for Christmas",
+      "url": "https://www.outdoorlife.com/fishing/how-to-catch-striped-bass-for-christmas/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "ESP America APEX Earbuds Review",
+      "url": "https://www.rokslide.com/esp-america-apex-earbuds-review/",
+      "source_name": "Rokslide"
+    },
+    {
+      "title": "The Sheep Hunt That Almost Killed Me",
+      "url": "https://www.outdoorlife.com/hunting/the-sheep-hunt-that-almost-killed-me/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}
