@@ -187,3 +187,16 @@ def test_fourth_professional_main_story_can_reach_homepage():
     assert normal[items[-1].url] == "lyhyt"
     assert professional[items[-1].url] == "tärkea"
     assert len(generator._extract_homepage_candidates(raw, items, professional)) == 4
+
+
+def test_digest_writer_includes_short_mention_with_summary():
+    summary = "x" * 200 + "DO_NOT_INCLUDE"
+    item = fetcher.NewsItem("Lyhyt uutinen", "https://example.org/short", summary,
+                            datetime.now(timezone.utc), "Lähde", "rss")
+
+    prompt = generator.build_user_prompt([], [item], DAY)
+
+    assert "Lyhyt uutinen" in prompt
+    assert "x" * 200 in prompt
+    assert "DO_NOT_INCLUDE" not in prompt
+    assert "DO_NOT_INCLUDE" in generator.build_classify_user_prompt([item], 500)

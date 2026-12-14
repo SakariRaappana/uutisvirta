@@ -281,7 +281,7 @@ def build_user_prompt(
             lines.append(f"### {item.title}")
             lines.append(f"Lähde: {item.source_name} | URL: {item.url}")
             if item.summary:
-                lines.append(item.summary[:summary_limit])
+                lines.append(item.summary[:200])
             lines.append("---")
 
     return "\n".join(lines)
