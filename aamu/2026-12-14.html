@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aamukatsaus 2026-12-14 · Uutisvirta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #F0F1EB;
+      --surface: #E7E9E2;
+      --border: #C6CAC0;
+      --rule: #1B1D19;
+      --text: #191C18;
+      --muted: #6A6F65;
+      --accent: #3A6558;
+      --accent-pale: #C6D8D3;
+      --accent-border: #7AB0A4;
+      --stamp: #8A4C34;
+      --font-mono: "Courier Prime", "Courier New", Courier, monospace;
+      --font-serif: "Lora", Georgia, serif;
+      --font-display: "Playfair Display", Georgia, serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121519;
+        --surface: #1A1E22;
+        --border: #282D31;
+        --rule: #D8DDD8;
+        --text: #DCE1DC;
+        --muted: #787E78;
+        --accent: #78B8AB;
+        --accent-pale: #182824;
+        --accent-border: #3D7068;
+        --stamp: #C07A5A;
+      }
+    }
+
+    html { font-size: 18px; }
+    body {
+      font-family: var(--font-serif);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── MASTHEAD ───────────────────────────── */
+    .site-header {
+      border-top: 3px solid var(--rule);
+    }
+    .masthead-row {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0.6rem 1.5rem 0.55rem;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .logo {
+      font-family: var(--font-mono);
+      font-size: 1rem;
+      font-weight: bold;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .masthead-date {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+    .nav-strip {
+      border-top: 1px solid var(--border);
+      border-bottom: 2px solid var(--rule);
+      padding: 0.45rem 1.5rem;
+    }
+    .nav-strip nav {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      gap: 1.75rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .nav-strip a {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .nav-strip a:hover { color: var(--accent); }
+    .nav-strip a.active {
+      color: var(--text);
+      border-bottom: 1.5px solid var(--text);
+    }
+
+    /* ── PAGE ───────────────────────────────── */
+    .page {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 1.75rem 1.5rem 5rem;
+    }
+
+    /* ── TYPOGRAPHY ─────────────────────────── */
+    h1 {
+      font-family: var(--font-display);
+      font-size: 2.1rem;
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      margin-bottom: 0.2rem;
+      text-wrap: balance;
+    }
+    h2 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.32;
+      margin: 2rem 0 0.65rem;
+      text-wrap: balance;
+    }
+    h3 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 400;
+      margin: 1.5rem 0 0.4rem;
+    }
+    p { margin-bottom: 0.9rem; max-width: 68ch; }
+    p:last-child { margin-bottom: 0; }
+    ul, ol { padding-left: 1.4rem; margin-bottom: 0.85rem; }
+    li { margin-bottom: 0.25rem; }
+    a { color: var(--accent); }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.83em;
+      background: var(--surface);
+      padding: 0.1em 0.35em;
+      border: 1px solid var(--border);
+    }
+    hr { border: none; border-top: 1px solid var(--border); margin: 1.75rem 0; }
+
+    /* ── META BAR ───────────────────────────── */
+    .meta {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .meta span + span::before { content: " · "; }
+
+    /* ── DIGEST BODY (Markdown-rendered content) ── */
+    .digest-body h2 {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: normal;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-top: 2px solid var(--text);
+      padding-top: 0.55rem;
+      margin: 2.2rem 0 1.2rem;
+    }
+    .digest-body h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.32;
+      margin: 0 0 0.7rem;
+      text-wrap: balance;
+    }
+
+    /* ── DEEP DIVE (JS-injected wrapper around h3 blocks) ── */
+    .deep-dive {
+      background: var(--accent-pale);
+      border-left: 3px solid var(--accent-border);
+      padding: 1.1rem 1.4rem 1.1rem 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+    .deep-dive p { font-size: 0.97rem; }
+    .deep-dive p:last-child { margin-bottom: 0; }
+
+    /* ── BRIEF LIST (JS-injected class on ul) ── */
+    .brief-list { list-style: none; padding: 0; }
+    .brief-list li {
+      padding: 0.72rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+      line-height: 1.56;
+      max-width: 68ch;
+    }
+    .brief-list li:last-child { border-bottom: none; }
+
+    /* ── DAY NAV ────────────────────────────── */
+    .day-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+    .day-nav a { color: var(--accent); text-decoration: none; }
+    .day-nav a:hover { text-decoration: underline; }
+
+    /* ── ARCHIVE LIST ───────────────────────── */
+    .archive-list { list-style: none; padding: 0; border-top: 2px solid var(--text); }
+    .archive-list li {
+      display: flex;
+      gap: 1.5rem;
+      align-items: baseline;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .archive-list li:last-child { border-bottom: none; }
+    .archive-list .date {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      min-width: 6rem;
+      flex-shrink: 0;
+      letter-spacing: 0.04em;
+    }
+    .archive-list a { color: var(--text); font-size: 0.93rem; text-decoration: none; }
+    .archive-list a:hover { color: var(--accent); }
+
+    /* ── STREAM CARDS ───────────────────────── */
+    .stream-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 0;
+      border-top: 2px solid var(--text);
+    }
+    .stream-card {
+      padding: 1.1rem 2rem 1.1rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .stream-card h2 {
+      font-size: 1rem;
+      margin-top: 0;
+      margin-bottom: 0.2rem;
+      font-weight: 400;
+    }
+    .stream-card h2 a { color: var(--text); text-decoration: none; }
+    .stream-card h2 a:hover { color: var(--accent); }
+    .stream-card .last-updated {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+    .stream-card .last-updated a { color: var(--accent); text-decoration: none; }
+
+    /* ── SOURCES ────────────────────────────── */
+    details {
+      margin-top: 2.5rem;
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }
+    details summary {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      cursor: pointer;
+      list-style: none;
+    }
+    details[open] summary { margin-bottom: 0.6rem; }
+    .source-list { list-style: none; padding: 0; margin-top: 0.4rem; }
+    .source-list li {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .source-list a { color: var(--accent); text-decoration: none; }
+    .source-list a:hover { text-decoration: underline; }
+
+    /* ── DAY SECTION (collapsible per-day digest) ── */
+    .day-section {
+      margin-top: 0;
+      border-top: 2px solid var(--rule);
+      padding-top: 0;
+    }
+    .day-section > summary {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--text);
+      text-transform: none;
+      padding: 1.25rem 0 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 0;
+    }
+    .day-section > summary::-webkit-details-marker { display: none; }
+    .day-section > summary::after {
+      content: "▾";
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+    .day-section:not([open]) > summary::after { content: "▸"; }
+    .day-section-body { padding-bottom: 2.5rem; }
+
+    /* ── ARCHIVE SECTION ────────────────────── */
+    .archive-section {
+      margin-top: 0;
+      border-top: 2px solid var(--rule);
+      padding-top: 0;
+    }
+    .archive-section > summary {
+      padding: 0.9rem 0;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+    .archive-section > summary::-webkit-details-marker { display: none; }
+    .archive-list--plain { border-top: none; margin-top: 0.25rem; }
+
+    /* ── DAY SPACER ─────────────────────────── */
+    .day-spacer {
+      height: 0;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="masthead-row">
+      <a href="../index.html" class="logo">Uutisvirta</a>
+      <span class="masthead-date" id="site-date"></span>
+    </div>
+    <div class="nav-strip">
+      <nav>
+        
+        <a href="../datascience-konsultointi/index.html"
+           >
+          Datascience konsultointi
+        </a>
+        
+        <a href="../era-seikkailu/index.html"
+           >
+          Erä &amp; seikkailu
+        </a>
+        
+        <a href="../politiikka/index.html"
+           >
+          Politiikka
+        </a>
+        
+      </nav>
+    </div>
+  </header>
+  <main class="page">
+    
+<h1>Aamukatsaus <time>2026-12-14</time></h1>
+
+
+
+<section id="nosto-1">
+  <h2>1. Agentic offensive framework used in software supply chain attack affecting hundreds</h2>
+  <p>Aloitetaan päivän katsaus agenttipohjaisen hyökkäyskehyksen käytöstä ohjelmistotoimitusketjun hyökkäyksessä, joka on vaikuttanut satoihin organisaatioihin. Microsoft on havainnut, että ai-agentit ovat toimineet credential stealer -ohjelmiston levittämisessä luotetun diagnostisen ohjelmistopäivityksen kautta. Tämä havainto korostaa tarvetta vahvistaa ohjelmistojen toimitusketjujen tietoturvaa ja huolehtia oikeanlaisesta valvonnasta ja toimenpiteistä tietovarkauksia vastaan. Microsoft Defender tarjoaa työkaluja hyökkäyksen havaitsemiseen, rajoittamiseen ja siitä toipumiseen. Tämä tieto on erityisen tärkeä yrityksille, jotka haluavat varmistaa digitietojensa ja verkkojensa turvallisuuden.</p>
+  <p><a href="../datascience-konsultointi/2026-12-14.html">Lue päivän digesti</a> · <a href="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/">Microsoft Security Blog</a></p>
+</section>
+
+<section id="nosto-2">
+  <h2>2. The EBA confirms that existing mappings apply to credit ratings excluding government support</h2>
+  <p>Toisena uutisenamme on Euroopan pankkiviranomaisen, EBA:n, julkaisema lausunto, joka vahvistaa, että nykyiset mappaukset soveltuvat luottoluokituksiin ilman valtiollista tukea. Tämä selvennys vähentää epävarmuutta pankkien pääomavaatimusten laskennassa ja vaikuttaa erityisesti sellaisten laitosten luottoluokituksiin, jotka eivät voi enää luottaa valtiolliseen tukeen. Tämä tukee Euroopan unionin finanssivakauden tavoitteita ja antaa pankeille selkeyttä luottoluokitusten käsittelyyn.</p>
+  <p><a href="../datascience-konsultointi/2026-12-14.html">Lue päivän digesti</a> · <a href="https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support">European Banking Authority</a></p>
+</section>
+
+<section id="nosto-3">
+  <h2>3. Attaques hybrides : l’UE et le Royaume-Uni imposent des sanctions à la Russie</h2>
+  <p>EU ja Yhdistynyt kuningaskunta ovat asettaneet uusia pakotteita Venäjälle hybridihyökkäysten vuoksi. Hybridihyökkäykset koostuvat esimerkiksi kyberiskuista ja informaatiovaikuttamisesta. Pakotteet kohdistuvat erityisesti Kremlin toimijoihin ja ovat vastaus Venäjän viimeaikaisille toimenpiteille turvallisuustilanteen heikentämiseksi. Nämä toimet osoittavat EU:n ja Yhdistyneen kuningaskunnan yhtenäisyyttä vastata Venäjän toimintaan ja saattavat vaikuttaa jatkossa Euroopan turvallisuus- ja pakotepolitiikkaan.</p>
+  <p><a href="../politiikka/2026-12-14.html">Lue päivän digesti</a> · <a href="https://www.politico.eu/article/attaques-hybrides-lue-et-le-royaume-uni-imposent-des-sanctions-a-la-russie/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico Europe</a></p>
+</section>
+
+<section id="nosto-4">
+  <h2>4. French PM survives new no-confidence votes in budget marathon</h2>
+  <p>Ranskassa pääministeri Sébastien Lecornu on onnistunut selviytymään neljästä epäluottamusäänestyksestä osallistuessaan maan budjetin läpivientiin hajautuneessa parlamentissa. Budjetin hyväksyminen on ollut haasteellista, mutta Lecornu onnistui saamaan väliaikaista tukea äärioikeiston puolelta. Tämä antaa Ranskan hallitukselle hengähdystauon jatkaa talouspolitiikan suunnan vakaannuttamista, mikä on tärkeää EU:n toisen suurimman talouden toiminnalle.</p>
+  <p><a href="../politiikka/2026-12-14.html">Lue päivän digesti</a> · <a href="https://www.rfi.fr/en/france/20261214-french-pm-survives-new-no-confidence-votes-in-budget-marathon">RFI English</a></p>
+</section>
+
+<section id="nosto-5">
+  <h2>5. Dutch leader Jetten will lobby Trump to block chip export control bill</h2>
+  <p>Lopuksi Alankomaiden johtaja Rob Jetten aikoo lobata Yhdysvaltojen ex-presidentti Donald Trumpia estääkseen uutta siruviennin kontrollointimääräystä. Uusi säädös tähtää rajoittamaan Kiinan pääsyä kehittyneisiin puolijohdeteknologioihin, mutta se voisi vaikeuttaa Euroopan, ja erityisesti suuren hollantilaisen ASML-yhtiön, toimitusketjun toimintaa. Jettenin pyrkimys on varmistaa, että Euroopan asemointi Yhdysvaltojen ja Kiinan välisten ristiriitojen välissä ei haittaa alueen kilpailukykyä teknologiasektorilla.</p>
+  <p><a href="../politiikka/2026-12-14.html">Lue päivän digesti</a> · <a href="https://www.politico.eu/article/dutch-pm-to-ask-trump-for-help-blocking-the-match-act/?utm_source=RSS_Feed&amp;utm_medium=RSS&amp;utm_campaign=RSS_Syndication">Politico Europe</a></p>
+</section>
+
+<button type="button" id="copy">Kopioi katsaus</button>
+<output id="copied" aria-live="polite"></output>
+<script>
+document.getElementById('copy').onclick = async function () {
+  const topics = [{"digest": "datascience-konsultointi/2026-12-14.html", "event_key": "agentic-offensive-framework-supply-chain-attack", "relevance": 5, "score": 88, "source_name": "Microsoft Security Blog", "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/", "speech": "Aloitetaan p\u00e4iv\u00e4n katsaus agenttipohjaisen hy\u00f6kk\u00e4yskehyksen k\u00e4yt\u00f6st\u00e4 ohjelmistotoimitusketjun hy\u00f6kk\u00e4yksess\u00e4, joka on vaikuttanut satoihin organisaatioihin. Microsoft on havainnut, ett\u00e4 ai-agentit ovat toimineet credential stealer -ohjelmiston levitt\u00e4misess\u00e4 luotetun diagnostisen ohjelmistop\u00e4ivityksen kautta. T\u00e4m\u00e4 havainto korostaa tarvetta vahvistaa ohjelmistojen toimitusketjujen tietoturvaa ja huolehtia oikeanlaisesta valvonnasta ja toimenpiteist\u00e4 tietovarkauksia vastaan. Microsoft Defender tarjoaa ty\u00f6kaluja hy\u00f6kk\u00e4yksen havaitsemiseen, rajoittamiseen ja siit\u00e4 toipumiseen. T\u00e4m\u00e4 tieto on erityisen t\u00e4rke\u00e4 yrityksille, jotka haluavat varmistaa digitietojensa ja verkkojensa turvallisuuden.", "stream": "datascience-konsultointi", "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.\nThe post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog.", "title": "Agentic offensive framework used in software supply chain attack affecting hundreds", "why_relevant": "Microsoft Securityn havainto agenttihakuisesta hy\u00f6kk\u00e4ysketjusta antaa konkreettisen perusteen kirist\u00e4\u00e4 agenttien ty\u00f6kalurajoja, valvontaa ja supply chain -kontrolleja tuotannossa."}, {"digest": "datascience-konsultointi/2026-12-14.html", "event_key": "eba-credit-ratings-government-support-mapping", "relevance": 5, "score": 80, "source_name": "European Banking Authority", "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support", "speech": "Toisena uutisenamme on Euroopan pankkiviranomaisen, EBA:n, julkaisema lausunto, joka vahvistaa, ett\u00e4 nykyiset mappaukset soveltuvat luottoluokituksiin ilman valtiollista tukea. T\u00e4m\u00e4 selvennys v\u00e4hent\u00e4\u00e4 ep\u00e4varmuutta pankkien p\u00e4\u00e4omavaatimusten laskennassa ja vaikuttaa erityisesti sellaisten laitosten luottoluokituksiin, jotka eiv\u00e4t voi en\u00e4\u00e4 luottaa valtiolliseen tukeen. T\u00e4m\u00e4 tukee Euroopan unionin finanssivakauden tavoitteita ja antaa pankeille selkeytt\u00e4 luottoluokitusten k\u00e4sittelyyn.", "stream": "datascience-konsultointi", "summary": "The European Banking Authority (EBA) today published a statement confirming that credit ratings excluding implicit government support, used for exposures to institutions, may be assigned to credit quality steps using the existing mappings. The statement gives institutions clarity ahead of the end of the transitional period applicable to them under the Capital Requirements Regulation (CRR).", "title": "The EBA confirms that existing mappings apply to credit ratings excluding government support", "why_relevant": "EBA:n vahvistus poistaa ep\u00e4varmuutta luottoluokitusmappingeista ja vaikuttaa suoraan pankkien p\u00e4\u00e4omavaatimusten laskentaan EU:ssa."}, {"digest": "politiikka/2026-12-14.html", "event_key": "eu-ukrussia-hybrid-sanctions", "relevance": 5, "score": 0, "source_name": "Politico Europe", "source_url": "https://www.politico.eu/article/attaques-hybrides-lue-et-le-royaume-uni-imposent-des-sanctions-a-la-russie/?utm_source=RSS_Feed\u0026utm_medium=RSS\u0026utm_campaign=RSS_Syndication", "speech": "EU ja Yhdistynyt kuningaskunta ovat asettaneet uusia pakotteita Ven\u00e4j\u00e4lle hybridihy\u00f6kk\u00e4ysten vuoksi. Hybridihy\u00f6kk\u00e4ykset koostuvat esimerkiksi kyberiskuista ja informaatiovaikuttamisesta. Pakotteet kohdistuvat erityisesti Kremlin toimijoihin ja ovat vastaus Ven\u00e4j\u00e4n viimeaikaisille toimenpiteille turvallisuustilanteen heikent\u00e4miseksi. N\u00e4m\u00e4 toimet osoittavat EU:n ja Yhdistyneen kuningaskunnan yhten\u00e4isyytt\u00e4 vastata Ven\u00e4j\u00e4n toimintaan ja saattavat vaikuttaa jatkossa Euroopan turvallisuus- ja pakotepolitiikkaan.", "stream": "politiikka", "summary": "Bruxelles a cibl\u00e9 des responsables du Kremlin, des r\u00e9seaux de propagande et un d\u00e9veloppeur de jeux vid\u00e9o, tandis que Londres a sanctionn\u00e9 une unit\u00e9 des services de renseignement russes pour une attaque contre le secteur \u00e9nerg\u00e9tique britannique.", "title": "Attaques hybrides : l\u2019UE et le Royaume-Uni imposent des sanctions \u00e0 la Russie", "why_relevant": "EU:n ja Britannian uudet Ven\u00e4j\u00e4-pakotteet kertovat, ett\u00e4 hybridivaikuttamiseen vastataan nyt konkreettisilla lis\u00e4toimilla, mik\u00e4 voi kirist\u00e4\u00e4 Euroopan turvallisuus- ja pakotepolitiikkaa."}, {"digest": "politiikka/2026-12-14.html", "event_key": "france-budget-no-confidence-lecornu", "relevance": 5, "score": 0, "source_name": "RFI English", "source_url": "https://www.rfi.fr/en/france/20261214-french-pm-survives-new-no-confidence-votes-in-budget-marathon", "speech": "Ranskassa p\u00e4\u00e4ministeri S\u00e9bastien Lecornu on onnistunut selviytym\u00e4\u00e4n nelj\u00e4st\u00e4 ep\u00e4luottamus\u00e4\u00e4nestyksest\u00e4 osallistuessaan maan budjetin l\u00e4pivientiin hajautuneessa parlamentissa. Budjetin hyv\u00e4ksyminen on ollut haasteellista, mutta Lecornu onnistui saamaan v\u00e4liaikaista tukea \u00e4\u00e4rioikeiston puolelta. T\u00e4m\u00e4 antaa Ranskan hallitukselle heng\u00e4hdystauon jatkaa talouspolitiikan suunnan vakaannuttamista, mik\u00e4 on t\u00e4rke\u00e4\u00e4 EU:n toisen suurimman talouden toiminnalle.", "stream": "politiikka", "summary": "French Prime Minister S\u00e9bastien Lecornu on Monday survived four no-confidence votes with backing from the far right as he seeks to force a 2027 budget through a hung parliament by year-end.", "title": "French PM survives new no-confidence votes in budget marathon", "why_relevant": "Ranskan budjettikiista ja ep\u00e4varma parlamenttitilanne vaikuttavat suoraan EU:n toiseksi suurimman talouden finanssipolitiikkaan ja sit\u00e4 kautta koko unionin talouslinjaan."}, {"digest": "politiikka/2026-12-14.html", "event_key": "us-chip-export-control-asml-lobbying", "relevance": 5, "score": 0, "source_name": "Politico Europe", "source_url": "https://www.politico.eu/article/dutch-pm-to-ask-trump-for-help-blocking-the-match-act/?utm_source=RSS_Feed\u0026utm_medium=RSS\u0026utm_campaign=RSS_Syndication", "speech": "Lopuksi Alankomaiden johtaja Rob Jetten aikoo lobata Yhdysvaltojen ex-presidentti Donald Trumpia est\u00e4\u00e4kseen uutta siruviennin kontrollointim\u00e4\u00e4r\u00e4yst\u00e4. Uusi s\u00e4\u00e4d\u00f6s t\u00e4ht\u00e4\u00e4 rajoittamaan Kiinan p\u00e4\u00e4sy\u00e4 kehittyneisiin puolijohdeteknologioihin, mutta se voisi vaikeuttaa Euroopan, ja erityisesti suuren hollantilaisen ASML-yhti\u00f6n, toimitusketjun toimintaa. Jettenin pyrkimys on varmistaa, ett\u00e4 Euroopan asemointi Yhdysvaltojen ja Kiinan v\u00e4listen ristiriitojen v\u00e4liss\u00e4 ei haittaa alueen kilpailukyky\u00e4 teknologiasektorilla.", "stream": "politiikka", "summary": "The legislation aims to restrict China\u2019s access to advanced chipmaking technology \u2014 but could create major problems for European semiconductor suppliers, including Dutch giant ASML.", "title": "Dutch leader Jetten will lobby Trump to block chip export control bill", "why_relevant": "ASML:\u00e4\u00e4 koskeva vientivalvontalaki voi vaikuttaa suoraan Euroopan puolijohdeteollisuuden toimitusketjuihin ja siihen, kuinka Hollanti ja EU asemoituvat Yhdysvaltojen ja Kiinan v\u00e4liss\u00e4."}];
+  const text = topics.map((topic, index) => [
+    (index + 1) + '. ' + topic.title, topic.speech, topic.source_url,
+    new URL('../' + topic.digest, location.href).href
+  ].join('\n')).join('\n\n');
+  try {
+    await navigator.clipboard.writeText('Aamukatsaus 2026-12-14\n\n' + text);
+    document.getElementById('copied').textContent = 'Katsaus kopioitu.';
+  } catch {
+    document.getElementById('copied').textContent = 'Kopiointi estyi. Voit valita ja kopioida tekstin sivulta.';
+  }
+};
+</script>
+
+
+  </main>
+  <script>
+    (function() {
+      var d = new Date();
+      var days = ['Su','Ma','Ti','Ke','To','Pe','La'];
+      var months = ['tammik.','helmik.','maalisk.','huhtik.','toukok.','kesäk.','heinäk.','elok.','syysk.','lokak.','marrask.','jouluk.'];
+      var el = document.getElementById('site-date');
+      if (el) el.textContent = days[d.getDay()] + ' ' + d.getDate() + '. ' + months[d.getMonth()] + ' ' + d.getFullYear();
+
+      document.querySelectorAll('a[href]').forEach(function(a) {
+        var href = a.getAttribute('href');
+        if (href && href.startsWith('http')) {
+          a.setAttribute('target', '_blank');
+          a.setAttribute('rel', 'noopener');
+        }
+      });
+
+      document.querySelectorAll('.digest-body').forEach(function(body) {
+        body.querySelectorAll('h3').forEach(function(h3) {
+          var div = document.createElement('div');
+          div.className = 'deep-dive';
+          h3.parentNode.insertBefore(div, h3);
+          div.appendChild(h3);
+          var next = div.nextSibling;
+          while (next && next.nodeName !== 'H2' && next.nodeName !== 'H3') {
+            var n = next.nextSibling;
+            div.appendChild(next);
+            next = n;
+          }
+        });
+        body.querySelectorAll('ul').forEach(function(ul) {
+          ul.classList.add('brief-list');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

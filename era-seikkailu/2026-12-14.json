@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-14",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään on tarjolla joukko erä- ja metsästysaiheisia lyhyitä uutisia. Teemoina ovat muun muassa vanhat metsästystaktiikat, ikääntyneen metsästäjän ainutlaatuinen saavutus ja uuden kiipeilyreitin yrittäminen Patagoniassa. Lisäksi testataan uutta kalastusvarustetta ja esitellään tehokkaimpia metsästysampumatarvikkeita suurriistan jahtiin.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p><strong>Vanhan koulukunnan taktiikka houkuttelee punaketut paikalle</strong>\nTutkija jahtaa punakettuja imitoimalla kuolevan hiiren äänteitä. <a href=\"https://www.outdoorlife.com/hunting/old-school-fox-hunting/\">Lue lisää</a></p>\n</li>\n<li>\n<p><strong>103-vuotias metsästäjä kaatoi mustakarhun ja valkohäntäpeuran</strong>\nVanhin metsästäjä, Ray Swingle, onnistui kaatamaan mustakarhun ja komean valkohäntäpeuran samana metsästyskautena metsästäessään yksin. <a href=\"https://www.outdoorlife.com/hunting/this-103-year-old-hunter-took-a-black-bear-and-whitetail-buck-in-the-same-season/\">Lue lisää</a></p>\n</li>\n<li>\n<p><strong>Vuoden opit vuorilla sorsastamisesta</strong>\nVedän metsästystä julkisilla mailla Lännessä ja opin erityisiä taktiikoita vuoden aikana. <a href=\"https://www.outdoorlife.com/hunting/what-i-learned-from-my-first-year-of-hunting-ducks-in-the-mountains/\">Lue lisää</a></p>\n</li>\n<li>\n<p><strong>Italialaiskaksikko yrittää uutta reittiä Patagonian Cerro Garcían rinteellä</strong>\nSilvia Loreggian ja Stefano Ragazzo tavoittelevat uutta 1 300 metrin reittiä Cerro Garcían pohjoisrinteellä, syrjäisellä alueella Pohjois-Patagonian jääkentällä. <a href=\"https://explorersweb.com/italian-duo-attempting-new-route-on-patagonias-remote-cerro-garcia/\">Lue lisää</a></p>\n</li>\n<li>\n<p><strong>Kivivyöryn kautta lähes maailmanennätyslammasetäisyydelle</strong>\nOpas metsästää kaksinkertaisen kiharasarvilampaan, mutta asiakkaat eivät suostuneet kiipeämään hänen kanssaan. <a href=\"https://www.outdoorlife.com/hunting/guide-rockslide-sheep-hunting/\">Lue lisää</a></p>\n</li>\n<li>\n<p><strong>Simms G3Z Pro -kahluuhousujen katsaus: Hype vai ei?</strong>\nTestasimme uudet Simms G3Z Pro -kahluuhousut selvittääksemme, ovatko ne mukavat, kestävät ja hintansa arvoiset. <a href=\"https://www.outdoorlife.com/gear/simms-g3z-pro-review/\">Lue lisää</a></p>\n</li>\n<li>\n<p><strong>Kaikkien aikojen parhaat vaarallisten riistaeläinten patruunat</strong>\nTämä luettelo ammusmalleista kattaa kaiken, mitä tarvitset metsästäessäsi maailman suurimpia ja pahamaineisimpia eläimiä. <a href=\"https://www.outdoorlife.com/hunting/the-best-dangerous-game-cartridges-of-all-time/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 7,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 2017,
+  "output_tokens": 739,
+  "sources": [
+    {
+      "title": "This Old-School Tactic of Squeaking Like a Dying Mouse Will Bring Red Foxes Charging In",
+      "url": "https://www.outdoorlife.com/hunting/old-school-fox-hunting/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "This 103-Year-Old Hunter Took a Black Bear and Whitetail Buck In the Same Season",
+      "url": "https://www.outdoorlife.com/hunting/this-103-year-old-hunter-took-a-black-bear-and-whitetail-buck-in-the-same-season/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "What I Learned from My First Year of Hunting Ducks in the Mountains",
+      "url": "https://www.outdoorlife.com/hunting/what-i-learned-from-my-first-year-of-hunting-ducks-in-the-mountains/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Deviled Bluegill? We Had a The Ultimate Fish Fry Right on the Ice",
+      "url": "https://www.outdoorlife.com/fishing/fish-fry-on-ice/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Italian Duo Attempting New Route on Patagonia's Remote Cerro García",
+      "url": "https://explorersweb.com/italian-duo-attempting-new-route-on-patagonias-remote-cerro-garcia/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "I Rode a Rockslide to Get within Range of What Could Have Been a World Record, Double-Curl Ram",
+      "url": "https://www.outdoorlife.com/hunting/guide-rockslide-sheep-hunting/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Simms G3Z Pro Waders Review: Do They Live Up to the Hype?",
+      "url": "https://www.outdoorlife.com/gear/simms-g3z-pro-review/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Hanke esitteli kävelyn uudella tavalla – ota käyttöösi 12 teemaa",
+      "url": "https://www.suomenlatu.fi/hanke-esitteli-kavelyn-uudella-tavalla/",
+      "source_name": "Suomen Latu"
+    },
+    {
+      "title": "The Best Dangerous Game Cartridges of All Time",
+      "url": "https://www.outdoorlife.com/hunting/the-best-dangerous-game-cartridges-of-all-time/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}

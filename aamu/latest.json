@@ -1,46 +1,72 @@
 {
-  "date": "2026-12-13",
-  "transcript": "Aloitamme uutisemme Ranskasta, jossa oikeistopoliitikko David Lisnard on kohahduttanut poliittisella kampanjallaan. Cannen kaupunginjohtaja Lisnard hyökkäsi erityisesti Emmanuel Macronin tukemia uudistuksia ja Euroopan unionia vastaan merkittävässä kampanjatilaisuudessaan. Tämä EU-kriittinen linjaus voi vaikuttaa Ranskan suhteen tulevaisuuteen EU:n sääntelyn ja budjettikurin osalta. Tilaisuudessa haettiin myös kannatusta tuleville presidentinvaaleille, mikä tekee tästä uutisesta erityisen kiinnostavan, sillä se kuvastaa Ranskan poliittisen maiseman muutosta. Uutisen lähteenä on Politico Europe.\n\nSeuraavaksi siirrymme kansainväliseen politiikkaan, jossa Euroopan komission puheenjohtaja Ursula von der Leyen on ilmaissut valmiutensa uuteen alkuun Israelin vastavalitun hallituksen kanssa. Komission linjaus osoittaa EU:n halukkuuden tasapainottaa suhteitaan Lähi-itään ja vaikuttaa alueelliseen rauhanprosessiin. Tämä avaus on merkittävä, sillä se voi parantaa taloudellista ja poliittista vakautta koko alueella. Asialla on merkitystä myös suomalaisten yritysten kannalta, jotka toimivat Lähi-idän markkinoilla. Lähteenä toimii Politico Europe.\n\nKolmanneksi uutisena kyberturvallisuus, jossa Yhdysvaltojen ja Euroopan viranomaiset vaativat nopeita muutoksia henkilötietojen suojaan tekoälyn aiheuttamien turvallisuusriskien vuoksi. Asiantuntijat korostavat, että vaikka välitöntä uhkaa ei näytä olevan, on tärkeää pysyä kehityksen tahdissa. Tämä voi johtaa siihen, että EU:n tietosuojasäädäntöjä kiristetään, mikä vaikuttaa siihen, miten dataa kerätään ja käytetään. Suomalaisille yrityksille tämä merkitsee mahdollisia muutoksia tietojen käsittelyyn ja säilyttämiseen. Uutisen lähde on RFI English.",
+  "date": "2026-12-14",
+  "transcript": "Aloitetaan päivän katsaus agenttipohjaisen hyökkäyskehyksen käytöstä ohjelmistotoimitusketjun hyökkäyksessä, joka on vaikuttanut satoihin organisaatioihin. Microsoft on havainnut, että ai-agentit ovat toimineet credential stealer -ohjelmiston levittämisessä luotetun diagnostisen ohjelmistopäivityksen kautta. Tämä havainto korostaa tarvetta vahvistaa ohjelmistojen toimitusketjujen tietoturvaa ja huolehtia oikeanlaisesta valvonnasta ja toimenpiteistä tietovarkauksia vastaan. Microsoft Defender tarjoaa työkaluja hyökkäyksen havaitsemiseen, rajoittamiseen ja siitä toipumiseen. Tämä tieto on erityisen tärkeä yrityksille, jotka haluavat varmistaa digitietojensa ja verkkojensa turvallisuuden.\n\nToisena uutisenamme on Euroopan pankkiviranomaisen, EBA:n, julkaisema lausunto, joka vahvistaa, että nykyiset mappaukset soveltuvat luottoluokituksiin ilman valtiollista tukea. Tämä selvennys vähentää epävarmuutta pankkien pääomavaatimusten laskennassa ja vaikuttaa erityisesti sellaisten laitosten luottoluokituksiin, jotka eivät voi enää luottaa valtiolliseen tukeen. Tämä tukee Euroopan unionin finanssivakauden tavoitteita ja antaa pankeille selkeyttä luottoluokitusten käsittelyyn.\n\nEU ja Yhdistynyt kuningaskunta ovat asettaneet uusia pakotteita Venäjälle hybridihyökkäysten vuoksi. Hybridihyökkäykset koostuvat esimerkiksi kyberiskuista ja informaatiovaikuttamisesta. Pakotteet kohdistuvat erityisesti Kremlin toimijoihin ja ovat vastaus Venäjän viimeaikaisille toimenpiteille turvallisuustilanteen heikentämiseksi. Nämä toimet osoittavat EU:n ja Yhdistyneen kuningaskunnan yhtenäisyyttä vastata Venäjän toimintaan ja saattavat vaikuttaa jatkossa Euroopan turvallisuus- ja pakotepolitiikkaan.\n\nRanskassa pääministeri Sébastien Lecornu on onnistunut selviytymään neljästä epäluottamusäänestyksestä osallistuessaan maan budjetin läpivientiin hajautuneessa parlamentissa. Budjetin hyväksyminen on ollut haasteellista, mutta Lecornu onnistui saamaan väliaikaista tukea äärioikeiston puolelta. Tämä antaa Ranskan hallitukselle hengähdystauon jatkaa talouspolitiikan suunnan vakaannuttamista, mikä on tärkeää EU:n toisen suurimman talouden toiminnalle.\n\nLopuksi Alankomaiden johtaja Rob Jetten aikoo lobata Yhdysvaltojen ex-presidentti Donald Trumpia estääkseen uutta siruviennin kontrollointimääräystä. Uusi säädös tähtää rajoittamaan Kiinan pääsyä kehittyneisiin puolijohdeteknologioihin, mutta se voisi vaikeuttaa Euroopan, ja erityisesti suuren hollantilaisen ASML-yhtiön, toimitusketjun toimintaa. Jettenin pyrkimys on varmistaa, että Euroopan asemointi Yhdysvaltojen ja Kiinan välisten ristiriitojen välissä ei haittaa alueen kilpailukykyä teknologiasektorilla.",
   "topics": [
     {
-      "title": "France’s Lisnard takes aim at Macron’s heirs — and the EU — in first major campaign rally",
-      "source_url": "https://www.politico.eu/article/france-david-lisnard-takes-aim-at-macron-heirs-and-eu-first-major-campaign-rally/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source_name": "Politico Europe",
-      "summary": "The Cannes mayor spoke about immigration and reducing the size of the state, and drew loud cheers by ripping off an EU-mandated cap attached to a water bottle.",
-      "event_key": "lisnard-macron-eu-campaign-rally",
-      "score": 0,
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "source_name": "Microsoft Security Blog",
+      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.\nThe post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog.",
+      "event_key": "agentic-offensive-framework-supply-chain-attack",
+      "score": 88,
       "relevance": 5,
-      "why_relevant": "Ranskassa nouseva EU-kriittinen kampanjalinja voi vaikuttaa siihen, miten Pariisi suhtautuu EU:n sääntelyyn, budjettikuriin ja integraation seuraaviin askeliin.",
-      "stream": "politiikka",
-      "digest": "politiikka/2026-12-13.html",
-      "speech": "Aloitamme uutisemme Ranskasta, jossa oikeistopoliitikko David Lisnard on kohahduttanut poliittisella kampanjallaan. Cannen kaupunginjohtaja Lisnard hyökkäsi erityisesti Emmanuel Macronin tukemia uudistuksia ja Euroopan unionia vastaan merkittävässä kampanjatilaisuudessaan. Tämä EU-kriittinen linjaus voi vaikuttaa Ranskan suhteen tulevaisuuteen EU:n sääntelyn ja budjettikurin osalta. Tilaisuudessa haettiin myös kannatusta tuleville presidentinvaaleille, mikä tekee tästä uutisesta erityisen kiinnostavan, sillä se kuvastaa Ranskan poliittisen maiseman muutosta. Uutisen lähteenä on Politico Europe."
+      "why_relevant": "Microsoft Securityn havainto agenttihakuisesta hyökkäysketjusta antaa konkreettisen perusteen kiristää agenttien työkalurajoja, valvontaa ja supply chain -kontrolleja tuotannossa.",
+      "stream": "datascience-konsultointi",
+      "digest": "datascience-konsultointi/2026-12-14.html",
+      "speech": "Aloitetaan päivän katsaus agenttipohjaisen hyökkäyskehyksen käytöstä ohjelmistotoimitusketjun hyökkäyksessä, joka on vaikuttanut satoihin organisaatioihin. Microsoft on havainnut, että ai-agentit ovat toimineet credential stealer -ohjelmiston levittämisessä luotetun diagnostisen ohjelmistopäivityksen kautta. Tämä havainto korostaa tarvetta vahvistaa ohjelmistojen toimitusketjujen tietoturvaa ja huolehtia oikeanlaisesta valvonnasta ja toimenpiteistä tietovarkauksia vastaan. Microsoft Defender tarjoaa työkaluja hyökkäyksen havaitsemiseen, rajoittamiseen ja siitä toipumiseen. Tämä tieto on erityisen tärkeä yrityksille, jotka haluavat varmistaa digitietojensa ja verkkojensa turvallisuuden."
     },
     {
-      "title": "Von der Leyen: Europe ‘ready to reset’ with Israel’s new government",
-      "source_url": "https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source_name": "Politico Europe",
-      "summary": "The Commission president said the plans announced by Israel's new government \"will contribute both to lasting peace and stability for the entire region.\"",
-      "event_key": "von-der-leyen-israel-reset",
-      "score": 0,
+      "title": "The EBA confirms that existing mappings apply to credit ratings excluding government support",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support",
+      "source_name": "European Banking Authority",
+      "summary": "The European Banking Authority (EBA) today published a statement confirming that credit ratings excluding implicit government support, used for exposures to institutions, may be assigned to credit quality steps using the existing mappings. The statement gives institutions clarity ahead of the end of the transitional period applicable to them under the Capital Requirements Regulation (CRR).",
+      "event_key": "eba-credit-ratings-government-support-mapping",
+      "score": 80,
       "relevance": 5,
-      "why_relevant": "Komission linjaus Israelin uuden hallituksen kanssa kertoo, miten EU aikoo tasapainottaa Lähi-idän suhteitaan turvallisuus- ja rauhanprosesseissa.",
-      "stream": "politiikka",
-      "digest": "politiikka/2026-12-13.html",
-      "speech": "Seuraavaksi siirrymme kansainväliseen politiikkaan, jossa Euroopan komission puheenjohtaja Ursula von der Leyen on ilmaissut valmiutensa uuteen alkuun Israelin vastavalitun hallituksen kanssa. Komission linjaus osoittaa EU:n halukkuuden tasapainottaa suhteitaan Lähi-itään ja vaikuttaa alueelliseen rauhanprosessiin. Tämä avaus on merkittävä, sillä se voi parantaa taloudellista ja poliittista vakautta koko alueella. Asialla on merkitystä myös suomalaisten yritysten kannalta, jotka toimivat Lähi-idän markkinoilla. Lähteenä toimii Politico Europe."
+      "why_relevant": "EBA:n vahvistus poistaa epävarmuutta luottoluokitusmappingeista ja vaikuttaa suoraan pankkien pääomavaatimusten laskentaan EU:ssa.",
+      "stream": "datascience-konsultointi",
+      "digest": "datascience-konsultointi/2026-12-14.html",
+      "speech": "Toisena uutisenamme on Euroopan pankkiviranomaisen, EBA:n, julkaisema lausunto, joka vahvistaa, että nykyiset mappaukset soveltuvat luottoluokituksiin ilman valtiollista tukea. Tämä selvennys vähentää epävarmuutta pankkien pääomavaatimusten laskennassa ja vaikuttaa erityisesti sellaisten laitosten luottoluokituksiin, jotka eivät voi enää luottaa valtiolliseen tukeen. Tämä tukee Euroopan unionin finanssivakauden tavoitteita ja antaa pankeille selkeyttä luottoluokitusten käsittelyyn."
     },
     {
-      "title": "AI security fears drive push to overhaul how personal data is protected",
-      "source_url": "https://www.rfi.fr/en/international/20261213-ai-security-fears-drive-a-push-to-overhaul-how-personal-data-is-protected-cryptography",
+      "title": "Attaques hybrides : l’UE et le Royaume-Uni imposent des sanctions à la Russie",
+      "source_url": "https://www.politico.eu/article/attaques-hybrides-lue-et-le-royaume-uni-imposent-des-sanctions-a-la-russie/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source_name": "Politico Europe",
+      "summary": "Bruxelles a ciblé des responsables du Kremlin, des réseaux de propagande et un développeur de jeux vidéo, tandis que Londres a sanctionné une unité des services de renseignement russes pour une attaque contre le secteur énergétique britannique.",
+      "event_key": "eu-ukrussia-hybrid-sanctions",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "EU:n ja Britannian uudet Venäjä-pakotteet kertovat, että hybridivaikuttamiseen vastataan nyt konkreettisilla lisätoimilla, mikä voi kiristää Euroopan turvallisuus- ja pakotepolitiikkaa.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-14.html",
+      "speech": "EU ja Yhdistynyt kuningaskunta ovat asettaneet uusia pakotteita Venäjälle hybridihyökkäysten vuoksi. Hybridihyökkäykset koostuvat esimerkiksi kyberiskuista ja informaatiovaikuttamisesta. Pakotteet kohdistuvat erityisesti Kremlin toimijoihin ja ovat vastaus Venäjän viimeaikaisille toimenpiteille turvallisuustilanteen heikentämiseksi. Nämä toimet osoittavat EU:n ja Yhdistyneen kuningaskunnan yhtenäisyyttä vastata Venäjän toimintaan ja saattavat vaikuttaa jatkossa Euroopan turvallisuus- ja pakotepolitiikkaan."
+    },
+    {
+      "title": "French PM survives new no-confidence votes in budget marathon",
+      "source_url": "https://www.rfi.fr/en/france/20261214-french-pm-survives-new-no-confidence-votes-in-budget-marathon",
       "source_name": "RFI English",
-      "summary": "Cybersecurity authorities in the United States and Europe are calling for a rapid overhaul of the technology that protects everything from bank details to private messages – as artificial intelligence becomes increasingly adept at finding security flaws. While leading AI companies insist there is no immediate threat to the public, RFI spoke to experts who put the risks into perspective and explained why Europe has particular reason to worry.",
-      "event_key": "ai-data-protection-overhaul",
+      "summary": "French Prime Minister Sébastien Lecornu on Monday survived four no-confidence votes with backing from the far right as he seeks to force a 2027 budget through a hung parliament by year-end.",
+      "event_key": "france-budget-no-confidence-lecornu",
       "score": 0,
-      "relevance": 4,
-      "why_relevant": "Jos eurooppalaiset viranomaiset uudistavat henkilötietojen suojan AI-riskien takia, se voi muuttaa suoraan sitä, miten dataa kerätään, säilytetään ja käytetään EU:ssa.",
+      "relevance": 5,
+      "why_relevant": "Ranskan budjettikiista ja epävarma parlamenttitilanne vaikuttavat suoraan EU:n toiseksi suurimman talouden finanssipolitiikkaan ja sitä kautta koko unionin talouslinjaan.",
       "stream": "politiikka",
-      "digest": "politiikka/2026-12-13.html",
-      "speech": "Kolmanneksi uutisena kyberturvallisuus, jossa Yhdysvaltojen ja Euroopan viranomaiset vaativat nopeita muutoksia henkilötietojen suojaan tekoälyn aiheuttamien turvallisuusriskien vuoksi. Asiantuntijat korostavat, että vaikka välitöntä uhkaa ei näytä olevan, on tärkeää pysyä kehityksen tahdissa. Tämä voi johtaa siihen, että EU:n tietosuojasäädäntöjä kiristetään, mikä vaikuttaa siihen, miten dataa kerätään ja käytetään. Suomalaisille yrityksille tämä merkitsee mahdollisia muutoksia tietojen käsittelyyn ja säilyttämiseen. Uutisen lähde on RFI English."
+      "digest": "politiikka/2026-12-14.html",
+      "speech": "Ranskassa pääministeri Sébastien Lecornu on onnistunut selviytymään neljästä epäluottamusäänestyksestä osallistuessaan maan budjetin läpivientiin hajautuneessa parlamentissa. Budjetin hyväksyminen on ollut haasteellista, mutta Lecornu onnistui saamaan väliaikaista tukea äärioikeiston puolelta. Tämä antaa Ranskan hallitukselle hengähdystauon jatkaa talouspolitiikan suunnan vakaannuttamista, mikä on tärkeää EU:n toisen suurimman talouden toiminnalle."
+    },
+    {
+      "title": "Dutch leader Jetten will lobby Trump to block chip export control bill",
+      "source_url": "https://www.politico.eu/article/dutch-pm-to-ask-trump-for-help-blocking-the-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source_name": "Politico Europe",
+      "summary": "The legislation aims to restrict China’s access to advanced chipmaking technology — but could create major problems for European semiconductor suppliers, including Dutch giant ASML.",
+      "event_key": "us-chip-export-control-asml-lobbying",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "ASML:ää koskeva vientivalvontalaki voi vaikuttaa suoraan Euroopan puolijohdeteollisuuden toimitusketjuihin ja siihen, kuinka Hollanti ja EU asemoituvat Yhdysvaltojen ja Kiinan välissä.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-14.html",
+      "speech": "Lopuksi Alankomaiden johtaja Rob Jetten aikoo lobata Yhdysvaltojen ex-presidentti Donald Trumpia estääkseen uutta siruviennin kontrollointimääräystä. Uusi säädös tähtää rajoittamaan Kiinan pääsyä kehittyneisiin puolijohdeteknologioihin, mutta se voisi vaikeuttaa Euroopan, ja erityisesti suuren hollantilaisen ASML-yhtiön, toimitusketjun toimintaa. Jettenin pyrkimys on varmistaa, että Euroopan asemointi Yhdysvaltojen ja Kiinan välisten ristiriitojen välissä ei haittaa alueen kilpailukykyä teknologiasektorilla."
     }
   ],
-  "audio": "2026-12-13-9d0e97a68b1ce614.mp3"
+  "audio": "2026-12-14-0186a026b739bc51.mp3"
 }

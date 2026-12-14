@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-14",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään korostuu agenttipohjaisen hyökkäysohjelmiston käyttö ohjelmistotoimitusketjun hyökkäyksessä, joka vaikuttaa satoihin toimijoihin, sekä EBA:n päätös, että nykyiset luokitusmappaukset soveltuvat luottoluokituksiin ilman valtion tukea. Lisäksi HP:n mukaan agenttiajan tekoälyyn liittyvät suojatoimet ovat kiireellisin tietoturva-aukko. Azure Database for PostgreSQL tarjoaa nyt automaattista tallennuksen kasvua Premium SSD v2:lla.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>Agenttipohjainen hyökkäyskehys käytössä ohjelmistotoimitusketjun hyökkäyksessä</h3>\n<p>Microsoft on havainnut, että agenttipohjaista hyökkäyskehystä on käytetty ohjelmistotoimitusketjun hyökkäyksessä, joka on vaikuttanut satoihin organisaatioihin. Hyökkäyksessä käytettiin credential stealer -ohjelmistoa, joka toimitettiin luotetun ohjelmistoalustan kautta. Tämä korostaa tarvetta vahvistaa tietoturvakäytäntöjä ohjelmistotoimitusketjun suojelemiseksi ja tarkastaa käyttöoikeuksia ja tiedon valvontaa järjestelmissä. <strong><a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/\">Lue alkuperäinen →</a></strong></p>\n<h3>EBA vahvistaa nykyisten mappausten soveltuvan luottoluokituksiin ilman valtion tukea</h3>\n<p>Euroopan pankkiviranomainen (EBA) on vahvistanut, että nykyiset mappaukset ovat soveltuvia luottoluokituksiin, jotka eivät sisällä valtiollista tukea. Tämä vahvistus parantaa luottoluottamuslaitosten vakautta ja luotettavuutta etenkin tilanteessa, jossa valtion tukea voi olla vähäisesti tai ei lainkaan. Se tukee EU:n finanssivakauden tavoitteita ja antaa selkeyttä luottoluokitusten käsittelyyn. <strong><a href=\"https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>HP korostaa, että agentiajan tekoäly toimii koneen nopeudella, ja korostaa, että suojatoimet on oltava paikoillaan jo ennen mahdollisten ongelmien syntymistä, jotta yritykset voivat hallita tietoturva-aukkoja. <a href=\"https://news.google.com/rss/articles/CBMisgJBVV95cUxNeW45bDlBOE5iWjVFRVlkbzUyQk5PLTliVWprLVhRREZlU1VacDRrczlZcE8yVFlZUjJZbFAtM1paOVBXd0ZmVGhUTkV2U3FVMFVWTlFtZVIwNjJEbHFWelFfaG5RM19LOE01UXY1YkpUbEtkaFEzYUpDaGVDZzhCSGJPUTJ2UjJUQW8tLXpQZGJoZHJpYXJ2ZFkxdDM1Y0FEbHVUOG1WZTdmOV9pZnBrZ1hUaGNjYTFDcFdzQ01RRThsX1RWdUxnV3VWbTZNSFBKRXZ5LVVpS1RGV3BUajFXbGtMUk1hU2hmQTl6N0ljT2lBMjBhQWtIQWV5X0N6NWlVaU1IMjU5ZGNXd0V4ZTItLU5DUVZZM1FHYlM5MXUycU1pT3NVRnN3Z0ZQcmtFSkhuTkE?oc=5\">Lue lisää</a></li>\n<li>Azure Database for PostgreSQL on nyt yleisesti saatavilla Premium SSD v2 -tallennustilan automaattisella kasvulla, mikä mahdollistaa kasvavien datamäärien käsittelyn ilman tarvetta manuaaliselle koon muutokselle tai työkuorman keskeyttämiselle. <a href=\"https://azure.microsoft.com/updates?id=580100\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 4,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 3310,
+  "output_tokens": 998,
+  "sources": [
+    {
+      "title": "'Agents work at machine speed, so safeguards must be in place before anything goes wrong': HP tells us why agentic AI is the most urgent security gap facing businesses today - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNeW45bDlBOE5iWjVFRVlkbzUyQk5PLTliVWprLVhRREZlU1VacDRrczlZcE8yVFlZUjJZbFAtM1paOVBXd0ZmVGhUTkV2U3FVMFVWTlFtZVIwNjJEbHFWelFfaG5RM19LOE01UXY1YkpUbEtkaFEzYUpDaGVDZzhCSGJPUTJ2UjJUQW8tLXpQZGJoZHJpYXJ2ZFkxdDM1Y0FEbHVUOG1WZTdmOV9pZnBrZ1hUaGNjYTFDcFdzQ01RRThsX1RWdUxnV3VWbTZNSFBKRXZ5LVVpS1RGV3BUajFXbGtMUk1hU2hmQTl6N0ljT2lBMjBhQWtIQWV5X0N6NWlVaU1IMjU5ZGNXd0V4ZTItLU5DUVZZM1FHYlM5MXUycU1pT3NVRnN3Z0ZQcmtFSkhuTkE?oc=5",
+      "source_name": "Google News: (\"AI agents\" OR \"agentic AI\") (security OR safeguards OR guidance)"
+    },
+    {
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "source_name": "Microsoft Security Blog"
+    },
+    {
+      "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
+      "url": "https://azure.microsoft.com/updates?id=580100",
+      "source_name": "Azure Service Updates"
+    },
+    {
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "The EBA confirms that existing mappings apply to credit ratings excluding government support",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support",
+      "source_name": "European Banking Authority"
+    }
+  ],
+  "homepage_candidates": [
+    {
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "published_at": "2026-12-14T18:45:07+00:00",
+      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.\nThe post Agentic offensive framework used in",
+      "why_relevant": "Microsoft Securityn havainto agenttihakuisesta hyökkäysketjusta antaa konkreettisen perusteen kiristää agenttien työkalurajoja, valvontaa ja supply chain -kontrolleja tuotannossa.",
+      "homepage_eligible": true,
+      "homepage_score": 88,
+      "keep_days": 4,
+      "personal_relevance": 5,
+      "strategic_importance": 5,
+      "actionability": 5,
+      "novelty": 5,
+      "event_key": "agentic-offensive-framework-supply-chain-attack",
+      "category": "tärkea"
+    },
+    {
+      "title": "The EBA confirms that existing mappings apply to credit ratings excluding government support",
+      "source_name": "European Banking Authority",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support",
+      "published_at": "2026-12-14T09:00:00+00:00",
+      "summary": "The European Banking Authority (EBA) today published a statement confirming that credit ratings excluding implicit government support, used for exposures to institutions, may be assigned to credit quality steps using the existing mappings. The statement gives institutions clarity ahead of the end of",
+      "why_relevant": "EBA:n vahvistus poistaa epävarmuutta luottoluokitusmappingeista ja vaikuttaa suoraan pankkien pääomavaatimusten laskentaan EU:ssa.",
+      "homepage_eligible": true,
+      "homepage_score": 80,
+      "keep_days": 3,
+      "personal_relevance": 4,
+      "strategic_importance": 5,
+      "actionability": 4,
+      "novelty": 4,
+      "event_key": "eba-credit-ratings-government-support-mapping",
+      "category": "tärkea"
+    }
+  ],
+  "briefing_items": [
+    {
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "source_name": "Microsoft Security Blog",
+      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.\nThe post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog.",
+      "event_key": "agentic-offensive-framework-supply-chain-attack",
+      "score": 88,
+      "relevance": 5,
+      "why_relevant": "Microsoft Securityn havainto agenttihakuisesta hyökkäysketjusta antaa konkreettisen perusteen kiristää agenttien työkalurajoja, valvontaa ja supply chain -kontrolleja tuotannossa."
+    },
+    {
+      "title": "The EBA confirms that existing mappings apply to credit ratings excluding government support",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support",
+      "source_name": "European Banking Authority",
+      "summary": "The European Banking Authority (EBA) today published a statement confirming that credit ratings excluding implicit government support, used for exposures to institutions, may be assigned to credit quality steps using the existing mappings. The statement gives institutions clarity ahead of the end of the transitional period applicable to them under the Capital Requirements Regulation (CRR).",
+      "event_key": "eba-credit-ratings-government-support-mapping",
+      "score": 80,
+      "relevance": 5,
+      "why_relevant": "EBA:n vahvistus poistaa epävarmuutta luottoluokitusmappingeista ja vaikuttaa suoraan pankkien pääomavaatimusten laskentaan EU:ssa."
+    }
+  ]
+}
