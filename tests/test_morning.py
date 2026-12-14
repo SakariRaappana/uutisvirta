@@ -1,10 +1,12 @@
 from datetime import date, datetime, timedelta, timezone
 import json
+from pathlib import Path
 from types import SimpleNamespace
 
 import pytest
+import yaml
 
-from uutisvirta import briefing, fetcher, homepage, publisher
+from uutisvirta import briefing, fetcher, generator, homepage, publisher
 
 DAY = date(2026, 12, 10)
 CONFIGS = [{"name": "Työ", "slug": briefing.WORK_STREAM}, {"name": "Politiikka", "slug": "politiikka"}]
@@ -29,7 +31,7 @@ class Reader:
     def complete(self, prompt, material, **kwargs):
         self.writes += 1
         topics = [{"index": n, "speech": "Päivän aihe on " + item["title"] + "."}
-                  for n, item in enumerate(json.loads(material)["uutiset"][:4])]
+                  for n, item in enumerate(json.loads(material)["uutiset"][:briefing.MAX_TOPICS])]
         return SimpleNamespace(content=json.dumps({"topics": topics}))
 
     def synthesize(self, text, *, audio_format):
@@ -137,3 +139,51 @@ def test_priority_survives_busy_day_and_short_intro(monkeypatch):
     assert len(result) == 30
     for name in ("foundry", "anthropic"):
         assert sum(i.source_name == name for i in result) == 2
+
+def test_news_rich_episode_keeps_more_than_four_distinct_stories(tmp_path, monkeypatch):
+    client = Reader()
+    monkeypatch.setattr(briefing.llm, "get_client", lambda: client)
+    manifest(tmp_path, briefing.WORK_STREAM, [
+        story("Asiakasdata", score=77), story("Azure-analyysi"), story("Agenttiturva"),
+    ])
+    manifest(tmp_path, "politiikka", [
+        story("Asiakasdata", score=93), story("Vaalit"), story("Energia"), story("Liikenne"),
+    ])
+    briefing.build(CONFIGS, tmp_path, DAY)
+    episode = latest(tmp_path)
+    assert len(episode["topics"]) == 6
+    customer_news = [item for item in episode["topics"] if item["title"] == "Asiakasdata"]
+    assert customer_news[0]["stream"] == briefing.WORK_STREAM
+    assert len(customer_news) == 1
+    assert episode["topics"][0]["stream"] == briefing.WORK_STREAM
+    assert (tmp_path / "aamu" / episode["audio"]).is_file()
+
+
+def test_professional_editorial_rule_is_scoped():
+    root = Path(__file__).resolve().parents[1]
+    work = yaml.safe_load((root / "streams/datascience-konsultointi.yaml").read_text())
+    politics = yaml.safe_load((root / "streams/politiikka.yaml").read_text())
+    work_prompt = generator.build_classify_system_prompt(work)
+    general_prompt = generator.build_classify_system_prompt(politics)
+    assert "ei tarvitse olla poikkeuksellinen" in work_prompt
+    assert "Tämä on poikkeuksellinen uutinen" in general_prompt
+    assert "Document Intelligence" in work_prompt
+    assert "petostorjunnassa" in work_prompt
+    assert "virallinen säädösehdotus" in work_prompt
+    assert "puolustavat suunnittelumallit" in work_prompt
+    assert any("agentic AI" in q for q in work["keyword_searches"])
+    assert not any("prompt injection" in q.lower() for q in work["keyword_searches"])
+
+
+def test_fourth_professional_main_story_can_reach_homepage():
+    now = datetime.now(timezone.utc)
+    items = [fetcher.NewsItem(name, f"https://example.org/{idx}", "Tiivistelmä", now, "Lähde", "rss")
+             for idx, name in enumerate(("Azure", "Petostorjunta", "Agenttiturva", "EU:n asiakasdata"))]
+    raw = [{"index": idx, "category": "tärkea", "relevance": 5,
+            "homepage_eligible": True, "homepage_score": 80, "keep_days": 2}
+           for idx, _item in enumerate(items)]
+    normal = generator._apply_scoring(raw, items)
+    professional = generator._apply_scoring(raw, items, max_important=4)
+    assert normal[items[-1].url] == "lyhyt"
+    assert professional[items[-1].url] == "tärkea"
+    assert len(generator._extract_homepage_candidates(raw, items, professional)) == 4

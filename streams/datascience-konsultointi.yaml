@@ -20,9 +20,26 @@ profile: |
   ilman uutta teknistä tietoa on ohitettava. Microsoft Agent Framework ja
   Purview kiinnostavat erityisesti suhteessa näihin valintoihin.
 
-  Vaatimustenmukaisuusnäkökulma on tärkeä: EU AI Act, GDPR ja finanssialan
-  erityissääntelyä koskevat päivitykset. Haluan pysyä kartalla siitä, mitä
-  compliance-vaatimuksia tulee voimaan ja milloin.
+  Azure AI kiinnostaa myös Foundry-agenttien ulkopuolella: dokumenttien käsittely
+  (Document Intelligence ja Content Understanding), Azure AI Search ja muu
+  tiedonhaku, mallit, tunnistautuminen, datan sijainti ja tietosuoja. Nosta uudet
+  kyvykkyydet, rajapintamuutokset ja saatavuus, kun ne vaikuttavat palveluvalintaan,
+  tuotantokäyttöön, kustannuksiin tai asiakasdatan käsittelyyn.
+
+  Finanssialalla seuraan tekoälyn käyttöönottoja ja tutkimusnäyttöä etenkin
+  petostorjunnassa, rahanpesun estossa, asiakkaan tunnistamisessa ja riskienhallinnassa.
+  Käytännön agenttiturvassa kiinnostavat puolustavat suunnittelumallit ja opit:
+  käyttöoikeudet, työkalujen ja datan rajat, luottamus ulkoiseen sisältöön,
+  valvonta, turvallisuustestaus ja tuotannossa todetut toimivat suojaukset.
+  Älä sido aihepiiriä tiettyyn hyökkäystekniikkaan tai tuota hyökkäysohjeita.
+
+  Seuraa EU:n asiakasdataan, yksityisyyteen ja tekoälyyn liittyviä muutoksia,
+  vaikka jutussa ei mainita tekoälyä: tietojen käyttö, jakaminen, säilytys,
+  siirrot sekä automatisoidut päätökset. EU AI Act, GDPR ja finanssialan
+  erityissääntely ovat esimerkkejä, eivät tyhjentävä lista. Erottele ehdotus,
+  viranomaisohje, hyväksytty säädös ja soveltamispäivä. Kansainväliset tekniset
+  uutiset ovat relevantteja, jos oppi soveltuu Suomeen; sääntelyssä kerro,
+  mitä päätös koskee ja missä sitä sovelletaan.
 
   Pohdin myös omaa urakehitystäni: miten AI-konsultin rooli kehittyy lähivuosina,
   mitä teknologioita ja taitoja kannattaa opiskella, miten lisätä omaa arvoa
@@ -32,9 +49,22 @@ profile: |
   En halua yksinkertaista tekoälyjargonia ja ympäripyöreitä lupauksia — haluan ymmärtää arkkitehtuurilliset
   perusteet ja strategisen kokonaiskuvan.
 
+editorial_priority: |
+  Nämä neljä aihepiiriä ovat ammatillisia pääuutisia, jos lähteessä on konkreettista
+  uutta tietoa, joka vaikuttaa ratkaisuun, riskiin, velvoitteeseen tai käytännön
+  päätökseen. Esimerkkejä: Azure-dokumenttianalyysin uusi datavyöhykesaatavuus;
+  pankin mitattu petostorjuntakokeilu; uusi käytännön agenttien suojausohje;
+  virallinen ehdotus, joka muuttaisi asiakasdatan käyttöä. Myös perusteltu
+  esiversio, rajattu oppi tai virallinen säädösehdotus voi olla tärkeä.
+  Älä nosta yleistä trendipuhetta, sponsoroitua puffia tai vanhan tiedon
+  uudelleenpaketointia. Ensisijaisia ovat alkuperäiset julkaisut ja viranomaislähteet.
+
 rss_sources:
   - name: "Azure Blog"
     url: "https://azure.microsoft.com/en-us/blog/feed/"
+  - name: "Azure Service Updates"
+    url: "https://www.microsoft.com/releasecommunications/api/v2/azure/rss"
+    priority: true
   - name: "Microsoft News"
     url: "https://news.microsoft.com/feed/"
   - name: "The Register — AI"
@@ -54,6 +84,16 @@ rss_sources:
     kind: engineering_index
     priority: true
 
+  - name: "Microsoft Security Blog"
+    url: "https://www.microsoft.com/en-us/security/blog/feed/"
+    priority: true
+  - name: "European Data Protection Board"
+    url: "https://www.edpb.europa.eu/feed/news_en"
+    priority: true
+  - name: "European Banking Authority"
+    url: "https://www.eba.europa.eu/news-press/news/rss.xml"
+    priority: true
+
 keyword_searches:
   - "Azure AI Foundry"
   - "Microsoft Agent Framework"
@@ -62,9 +102,15 @@ keyword_searches:
   - "Microsoft Purview AI governance"
   - '"MCP" "Azure Container Apps"'
   - '"agent skills" evaluations'
+  - '"Azure AI" (release OR "general availability" OR preview)'
+  - '"Azure Document Intelligence" OR "Azure Content Understanding" OR "Azure AI Search"'
+  - '("AI agents" OR "agentic AI") (security OR safeguards OR guidance)'
+  - '(AI OR "machine learning") (banking OR payments OR insurance) (fraud OR risk OR "money laundering" OR identity)'
+  - '(EU OR EDPB OR "European Commission") (GDPR OR privacy OR "personal data") (proposal OR guidance OR regulation)'
 
 digest_config:
   max_rss_items_per_source: 20
-  max_final_items: 30
+  max_final_items: 40
+  max_important_items: 4
   language: fi
   lookback_hours: 26

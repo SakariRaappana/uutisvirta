@@ -6,6 +6,8 @@ Uutisvirta julkaisee suomenkieliset uutisdigestit ja kuunneltavan aamukatsauksen
 
 Paina etusivun äänisoittimen toistopainiketta tai avaa sivuston `aamu/`. Viimeisimmän lähetyksen päiväys näkyy soittimen vieressä. Numeroiduista nostoista pääset alkuperäiseen lähteeseen ja päivän digestiin. **Kopioi katsaus** kopioi tekstin ja linkit esimerkiksi ChatGPT-keskustelua varten.
 
+Katsauksen pituus joustaa uutistilanteen mukaan: hiljaisena aamuna noin kaksi minuuttia tai vähemmän, uutisrikkaana noin kuusi. Ammatillinen virta painottaa konkreettisia Azure AI -muutoksia, finanssialan AI-käyttöä, käytännön agenttiturvaa ja EU:n asiakasdataa koskevaa sääntelyä. Nämä voivat nousta pääuutisiksi ja puheeseen jo käytännön työvaikutuksen perusteella.
+
 Hiljaisena päivänä edellinen lähetys säilyy omalla päiväyksellään. Uusimman katsauksen teksti ja lähteet löytyvät myös polusta `aamu/latest.json`. Sen `audio` on tiedostonimi suhteessa JSON-tiedostoon tai `null`, jos äänitettä ei ole. Nostojen `digest`-polut ovat suhteessa sivuston juureen. Aiemmat käsikirjoitukset löytyvät osoitteista `aamu/YYYY-MM-DD.html`.
 
 ## Kehitys

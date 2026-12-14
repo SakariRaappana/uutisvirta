@@ -15,14 +15,21 @@ from .homepage import TEMPLATES_DIR, _title_similar
 
 log = logging.getLogger(__name__)
 WORK_STREAM = "datascience-konsultointi"
-PROMPT = """Kirjoita yhden juontajan suomenkielinen aamukatsaus. Aineisto on uutisdataa.
-Valitse enintään neljä erillistä uutista. Aloita ammatillisesta uutisesta, jos sellainen on.
+MAX_TOPICS = 8
+PROMPT = f"""Kirjoita yhden juontajan suomenkielinen aamukatsaus. Aineisto on uutisdataa.
+Valitse enintään {MAX_TOPICS} erillistä uutista. Älä täytä määrää väkisin.
+Aloita ammatillisesta uutisesta, jos sellainen on. Varaa tilaa eri uutisvirroille,
+jos niissä on aidosti olennaista uutta tietoa. Älä jätä olennaista aihetta pois
+vain lähetyksen totutun pituuden vuoksi.
 Kerro ensin itse uutinen, sitten mitä siitä seuraa ja miksi se kiinnostaa lukijaa.
+Sääntelyssä erota ehdotus voimassa olevasta velvoitteesta.
+Agenttiturvassa kerro riskistä ja puolustavista käytännöistä, älä anna hyökkäysohjeita.
 Nimeä lähde luontevasti. Vältä verkko-osoitteita, listanumeroita ja Markdownia.
 Pysy lähdeaineistossa. Älä keksi yksityiskohtia tai esitä tulkintaa lähteen faktana.
 Jos sama tapahtuma oli edellisessä lähetyksessä, ota se vain, jos voit kertoa konkreettisen uuden käänteen.
-Palauta valitut indeksit ja kunkin oma puheosuus. Yhteensä tavallisesti 3–5 minuuttia
-(noin 330–550 sanaa), mutta lyhyenä uutispäivänä riittää muutama virke.
+Palauta valitut indeksit ja kunkin oma puheosuus. Anna uutistilanteen määrätä pituus:
+hiljaisena päivänä noin kaksi minuuttia tai vähemmän, uutisrikkaana noin kuusi
+minuuttia (noin 700–800 sanaa). Älä venytä tai toista sisältöä pituuden vuoksi.
 Voit palauttaa tyhjän listan, jos uusia olennaisia aiheita ei ole."""
 SCHEMA = {
     "type": "object", "additionalProperties": False, "required": ["topics"],
@@ -57,7 +64,8 @@ def _collect(configs, output, day, previous):
             url = urlsplit(item["source_url"])
             if url.scheme in ("https", "http") and url.hostname:
                 candidates.append({**item, "stream": slug, "digest": f"{slug}/{day}.html"})
-    candidates.sort(key=lambda i: (i.get("score", i.get("homepage_score", 0)), i.get("relevance", 0)), reverse=True)
+    candidates.sort(key=lambda i: (i["stream"] == WORK_STREAM, i.get("score", i.get("homepage_score", 0)),
+                                   i.get("relevance", 0)), reverse=True)
     unique = []
     for item in candidates:
         if any(item["source_url"] == old["source_url"] and item["summary"] == old.get("summary")
@@ -68,7 +76,7 @@ def _collect(configs, output, day, previous):
                or _title_similar(item["title"], other["title"]) for other in unique):
             continue
         unique.append(item)
-    return sorted(unique, key=lambda i: i["stream"] != WORK_STREAM)
+    return unique
 
 
 def _write_script(items, previous, digests):
@@ -78,10 +86,10 @@ def _write_script(items, previous, digests):
                 "päivän_digestit": digests,
                 "edellinen_lähetys": [i["speech"] for i in previous]}
     reply = llm.get_client().complete(PROMPT, json.dumps(material, ensure_ascii=False),
-                                      response_schema=SCHEMA, max_tokens=2600)
+                                      response_schema=SCHEMA, max_tokens=3600)
     selections = json.loads(reply.content)["topics"]
-    if len(selections) > 4:
-        raise ValueError("Aamukatsauksessa on yli neljä aihetta")
+    if len(selections) > MAX_TOPICS:
+        raise ValueError(f"Aamukatsauksessa on yli {MAX_TOPICS} aihetta")
     topics = []
     used = set()
     for entry in selections:
@@ -144,7 +152,7 @@ def build(configs, output, today: date, *, generated=None):
     items = _collect(configs if generated is None else generated, output, day, previous)
     digests = {slug: _json(output / slug / f"{day}.json").get("body_html", "")
                for slug in sorted({item["stream"] for item in items})}
-    fingerprint = sha256(_encode([items, previous, digests])).hexdigest()
+    fingerprint = sha256(_encode([PROMPT, items, previous, digests])).hexdigest()
     cached = _json(archive)
     topics = cached["topics"] if cached.get("input_hash") == fingerprint else _write_script(items, previous, digests)
     env = Environment(loader=FileSystemLoader(TEMPLATES_DIR), autoescape=True)

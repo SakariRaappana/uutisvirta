@@ -90,7 +90,7 @@ def _parse_classify_json(raw: str, n_items: int) -> list[dict] | None:
     return data
 
 
-def _apply_scoring(data: list[dict], items: list[NewsItem]) -> dict[str, str]:
+def _apply_scoring(data: list[dict], items: list[NewsItem], max_important: int = _MAX_TÄRKEAT) -> dict[str, str]:
     """Apply relevance/geo_match filtering and hard caps; return {url: category}."""
     entries = []
     for e in data:
@@ -106,12 +106,12 @@ def _apply_scoring(data: list[dict], items: list[NewsItem]) -> dict[str, str]:
         for i, cat, rel, geo in entries
     ]
 
-    # Keep only the top _MAX_TÄRKEAT by relevance (ties broken by lower index = more recent)
+    # Keep only the top max_important by relevance (ties broken by lower index = more recent)
     tärkeat_entries = sorted(
         [(i, rel) for i, cat, rel, geo in entries if cat == "tärkea"],
         key=lambda x: (-x[1], x[0]),
     )
-    kept_tärkea_indices = {i for i, _ in tärkeat_entries[:_MAX_TÄRKEAT]}
+    kept_tärkea_indices = {i for i, _ in tärkeat_entries[:max_important]}
 
     result = {}
     for idx, cat, rel, geo in entries:
@@ -130,17 +130,29 @@ def _env(output_dir: Path) -> Environment:
 
 def build_classify_system_prompt(stream_config: dict) -> str:
     profile = stream_config.get("profile", "").strip()
+    priority = stream_config.get("editorial_priority", "").strip()
+    max_important = stream_config.get("digest_config", {}).get("max_important_items", _MAX_TÄRKEAT)
+    priority_section = f"\nVirran tärkeimmät painotukset:\n{priority}\n" if priority else ""
+    homepage_bar = (
+        "Näissä profiilin painopisteissä riittää tuore, lähteistetty tieto, jolla on yllä kuvattu käytännön vaikutus. "
+        "Sen ei tarvitse olla poikkeuksellinen."
+        if priority else "Tämä on poikkeuksellinen uutinen — suurimmalla osalla tärkea-uutisista tämä on false"
+    )
+    homepage_anchor = (
+        "Selvästi hyödyllinen ja ajankohtainen, voi muuttaa käytännön päätöstä tai riskiarviota lähiviikkoina"
+        if priority else "Selvästi merkittävä, muuttaa jonkin päätöksen tai toiminnan lähiviikkoina"
+    )
     return f"""Olet uutisluokittelija. Luokittele jokainen uutinen lukijaprofiilin perusteella.
 
 Lukijaprofiili:
 {profile}
-
+{priority_section}
 Luokitukset:
 - "tärkea": uutinen täyttää KAIKKI seuraavat ehdot:
   1. Koskee suoraan jotain profiilissa mainittua teknologiaa, regulaatiota tai aihetta (ei yleistä AI-uutisointia)
   2. Sisältää konkreettisen uuden tiedon: julkaisu, GA-siirtymä, arkkitehtuurimuutos, laki voimaan, merkittävä tutkimustulos
   3. Lukijan kannalta toiminnallinen tai strategisesti merkittävä — ei vain kiinnostava taustatieto
-  Käytä "tärkea"-luokkaa säästeliäästi: enintään 2–3 uutista tästä erästä ansaitsee syvällisen analyysin.
+  Käytä "tärkea"-luokkaa säästeliäästi: enintään {max_important} uutista tästä erästä ansaitsee syvällisen analyysin.
 - "lyhyt": aihe liittyy profiiliin ja on hyvä tietää, mutta ei täytä kaikkia "tärkea"-ehtoja
 - "ohita": ei liity lukijaan lainkaan, tai on niin yleinen AI-hype-uutinen ettei se tuo lisäarvoa
 
@@ -158,11 +170,11 @@ Henkilökohtaisen etusivun kentät (kaikille uutisille):
     * category on "tärkea"
     * Uutinen voi konkreettisesti muuttaa sitä, mitä lukija oppii, tekee, ostaa tai ehdottaa asiakkaalle
     * Vaikutus on ajankohtainen, ei hypoteettinen
-    * Tämä on poikkeuksellinen uutinen — suurimmalla osalla tärkea-uutisista tämä on false
+    * {homepage_bar}
   Muille: false
 - "homepage_score": 0–100. Etusivun minimi on 75. Käytä ankkuripisteinä:
     90–100: Poikkeuksellinen, vaikuttaa suoraan lukijan ammatilliseen toimintaan jo tällä viikolla
-    75–89: Selvästi merkittävä, muuttaa jonkin päätöksen tai toiminnan lähiviikkoina
+    75–89: {homepage_anchor}
     50–74: Kiinnostava mutta ei etusivukelpoinen (homepage_eligible pitäisi olla false)
     0–49: Marginaalinen tai epäolennainen
   0 kaikille joille homepage_eligible on false.
@@ -186,13 +198,13 @@ Palauta JSON-objekti muodossa {{"classifications": [{{"index": 0, "category": ".
 Yksi objekti per uutinen. Ei muuta tekstiä."""
 
 
-def build_classify_user_prompt(items: list[NewsItem]) -> str:
+def build_classify_user_prompt(items: list[NewsItem], summary_limit: int = 200) -> str:
     lines = [f"Luokittele {len(items)} uutista:\n"]
     for i, item in enumerate(items):
         lines.append(f"[{i}] {item.title}")
         lines.append(f"Lähde: {item.source_name}")
         if item.summary:
-            lines.append(item.summary[:200])
+            lines.append(item.summary[:summary_limit])
         lines.append("---")
     return "\n".join(lines)
 
@@ -269,7 +281,7 @@ def build_user_prompt(
             lines.append(f"### {item.title}")
             lines.append(f"Lähde: {item.source_name} | URL: {item.url}")
             if item.summary:
-                lines.append(item.summary[:200])
+                lines.append(item.summary[:summary_limit])
             lines.append("---")
 
     return "\n".join(lines)
@@ -280,9 +292,10 @@ def _classify_batch(
     offset: int,
     system: str,
     client: LLMClient,
+    summary_limit: int = 200,
 ) -> list[dict] | None:
     """Classify one batch. Returns entries with global indices (offset applied), or None on failure."""
-    base_user = build_classify_user_prompt(batch)
+    base_user = build_classify_user_prompt(batch, summary_limit)
     for attempt in range(2):
         user = base_user if attempt == 0 else (
             base_user + f"\n\nHUOM: Edellinen vastauksesi puuttui joitain indeksejä. "
@@ -313,13 +326,14 @@ def _classify_items(
     raw_data: full LLM classification entries with global indices, used for homepage metadata
     """
     system = build_classify_system_prompt(stream_config)
+    summary_limit = 500 if stream_config.get("editorial_priority") else 200
     batches = [items[i:i + CLASSIFY_BATCH_SIZE] for i in range(0, len(items), CLASSIFY_BATCH_SIZE)]
     log.info("Classifying %d items in %d batches with %s...", len(items), len(batches), CLASSIFY_MODEL)
 
     all_data: list[dict] = []
     with ThreadPoolExecutor(max_workers=len(batches)) as executor:
         futures = {
-            executor.submit(_classify_batch, batch, i * CLASSIFY_BATCH_SIZE, system, client): i
+            executor.submit(_classify_batch, batch, i * CLASSIFY_BATCH_SIZE, system, client, summary_limit): i
             for i, batch in enumerate(batches)
         }
         for future in as_completed(futures):
@@ -329,7 +343,8 @@ def _classify_items(
                 return None
             all_data.extend(result)
 
-    categories = _apply_scoring(all_data, items)
+    max_important = stream_config.get("digest_config", {}).get("max_important_items", _MAX_TÄRKEAT)
+    categories = _apply_scoring(all_data, items, max_important)
     log.info(
         "Classification ok: %d tärkea, %d lyhyt, %d ohita",
         sum(1 for v in categories.values() if v == "tärkea"),
