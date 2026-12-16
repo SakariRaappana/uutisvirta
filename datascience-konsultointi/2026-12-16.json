@@ -2,12 +2,52 @@
   "date": "2026-12-16",
   "stream_slug": "datascience-konsultointi",
   "stream_name": "Datascience konsultointi",
-  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Microsoft Foundry esitteli CI/CD-käytännöt prompt-agenttien hallintaan, mikä tehostaa kehitysprosessia käyttäen GitHub Actions -työkaluja. Lisäksi Microsoft on tunnustettu johtajaksi AI-SPM-alueella, Azure SQL Databaseen lisättiin uusi ominaisuus, ja Eurooppalainen tietosuojalautakunta sakotti lääketieteen opiskelijaa tietosuojarikkeestä. Euroopan pankkiviranomainen aloitti uuden RTS-menetelmän kuulemisen ja Foundry päivitti ONNX-tietovarastonsa.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>CI/CD for prompt agents in Microsoft Foundry</h3>\n<p>Microsoft Foundry on julkaissut artikkelin, joka käsittelee jatkuvan integraation ja jatkuvan toimituksen (CI/CD) käytäntöjä prompt-agenttien hallitsemiseksi Foundryssa. Uudistus pyrkii tehostamaan agenttien kehitysprosessia integroimalla GitHub Actions -työkalun, joka mahdollistaa automaattiset versiointipäivitykset ja testauksen ennen agenttien käyttöönottoa. Tämä kehitys tukee sujuvampaa versionhallintaa ja nopeampaa pääsyä uusiin ominaisuuksiin. Käytössä olevat CI/CD-käytännöt parantavat agenttien luotettavuutta ja vähentävät potentiaalisia virheitä tuotantoympäristöön siirryttäessä. Tämä muutos voi vaikuttaa arkkitehtuuripäätöksiin niillä, jotka hyödyntävät samaa teknologiaa agenttiratkaisujensa kehittämisessä. <strong><a href=\"https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Microsoft on nimetty yleiseksi johtajaksi KuppingerCole Analysts Leadership Compass AI-SPM 2026 -raportissa, korostaen Microsoftin roolia tekoälyturvallisuuden hallinnassa. <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Azure SQL Database Geo Replicas -datan synkronointiviiveen mittaaminen on nyt yleisesti saatavilla Azure-portaalissa, mikä helpottaa tietokantojen replikointi- ja hallintaprosessia. <a href=\"https://azure.microsoft.com/updates?id=583252\">Lue lisää</a></p>\n</li>\n<li>\n<p>Lääketieteen opiskelija sai 20 000 euron sakot EU:n tietosuojalainsäädännön rikkomisesta, koska hän käsitteli terveysdataa lainvastaisesti ja laiminlöi tietopyyntöön vastaamisen. <a href=\"https://www.edpb.europa.eu/news/medical-student-fined-eur-20000-for-unlawful-processing-of-health-data-and-failure-to-respond_en\">Lue lisää</a></p>\n</li>\n<li>\n<p>Euroopan pankkiviranomainen (EBA) on aloittanut julkisen kuulemisen RTS-muutoksista, jotka laajentavat P2R- ja CBR-menetelmien käyttöä MREL-asetuksissa. <a href=\"https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-amendments-rts-expanding-scope-methodology-estimating-p2r-and-cbr-mrel-setting\">Lue lisää</a></p>\n</li>\n<li>\n<p>Foundry Local ja ONNX Runtime -tietovarastot on päivitetty, mikä saattaa vaikuttaa kehittäjien käyttämien työkalujen saatavuuteen ja tehokkuuteen. <a href=\"https://devblogs.microsoft.com/foundry/foundry-local-repository-update/\">Lue lisää</a></p>\n</li>\n</ul>\n",
-  "item_count": 6,
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>EDPB hyväksyi uuden GDPR-mielipiteen ja sertifioinnin, eurooppalaiset finanssialan valvontaviranomaiset nimesivät 19 ICT-palveluntarjoajaa kriittisiksi ja Microsoft Foundry esitteli CI/CD-prosessin agenttien hallintaan. Näihin muutoksiin vaikuttavat tietosuojasäädökset, kriittiset teknologiatoimitukset ja ohjelmistokehityksen automatisointi.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>EDPB hyväksyy mielipiteen rikosasioiden henkilötietojen käsittelystä ja Ranskan tietosuojaviranomaisen GDPR-sertifikaatin</h3>\n<p>Euroopan tietosuojaneuvosto (EDPB) on hyväksynyt mielipiteen rikosasioihin liittyvien henkilötietojen käsittelystä GDPR:n artiklan 10 perusteella. Tämä seuraa Ruotsin tietosuojaviranomaisen pyynnöstä. Mielipiteellä on merkittävä vaikutus henkilötietojen yleisiin käsittelyperusteisiin EU-maissa. Lisäksi EDPB on hyväksynyt Ranskan tietosuojaviranomaisen GDPR-sertifiointikriteerit eurooppalaiseksi tietosuojamerkinnäksi. Tämä parantaa yhteiseurooppalaista tietosuojastandardia. <strong><a href=\"https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en\">Lue alkuperäinen →</a></strong></p>\n<h3>EBA, EIOPA ja ESMA nimeävät 19 ICT-palveluntarjoajaa kriittisiksi DORA-prosessin perusteella</h3>\n<p>Euroopan pankkiviranomainen (EBA), Euroopan vakuutus- ja lisäeläkeviranomainen (EIOPA) ja Euroopan arvopaperimarkkinaviranomainen (ESMA) ovat DORA-prosessin perusteella määrittäneet 19 ICT-kolmannen osapuolen palveluntarjoajaa kriittisiksi. Tämä nimitys korostaa ICT-toimittajien merkitystä finanssialalla, erityisesti kun otetaan huomioon palveluiden turvallisuus ja toiminnan jatkuvuus. DORA:n avulla pyritään vähentämään teknologisiin toimittajiin liittyviä riskejä. <strong><a href=\"https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation\">Lue alkuperäinen →</a></strong></p>\n<h3>CI/CD-prosessi Microsoft Foundryn prompt-agenteille</h3>\n<p>Microsoft Foundry on julkaissut uuden blogikirjoituksen, joka käsittelee CI/CD-prosessien käyttöä prompt-agenttien hallinnassa. Tämän prosessin avulla voidaan automatisoida ohjelmistojen jatkuvaa integraatiota ja toimitusta (Continuous Integration/Continuous Delivery), mikä parantaa kehitysnopeutta ja ohjelmistopäivitysten laatua. GitHub Actions on keskeinen komponentti tässä ratkaisussa, tarjoten versionhallintaa ja automatisoituja testausprosesseja. Tämä muutos voi vaikuttaa valintaan, käyttääkö erillisiä agentteja vai uudelleenkäytettäviä taitoja ja ohjeita. <strong><a href=\"https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Yritysarkkitehtuurin modernisointi tekoälyn aikakaudelle nostaa tarpeen siirtyä pilvipainotteisista ratkaisuista hybridiin infrastruktuuriin. <a href=\"https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/\">Lue lisää</a></li>\n<li>Tiedon turvallisuus nähtävyytenä AI-aikakaudella on yhä tärkeämpää, jotta organisaatiot voivat hyödyntää tekoälyn potentiaalia täysimääräisesti. <a href=\"https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/\">Lue lisää</a></li>\n<li>EBA ehdottaa täsmällisiä parannuksia EU-viranomaisten yhteistyön ja julkisen toiminnan tehostamiseksi. <a href=\"https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public\">Lue lisää</a></li>\n<li>Microsoft nimettiin johtavaksi toimijaksi KuppingerCole Analysts Leadership Compass AI-SPM 2026 -raportissa, mikä korostaa sen roolia AI-turvallisuudessa eri ympäristöissä. <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/\">Lue lisää</a></li>\n<li>Azure SQL Database Geo Replicas -toiminnallisuudessa voi nyt mitata replikointiviivettä Azure-portaalissa, mikä on saatavilla yleisesti. <a href=\"https://azure.microsoft.com/updates?id=583252\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 8,
   "model": "gpt-4o-2024-08-06",
-  "input_tokens": 2803,
-  "output_tokens": 840,
+  "input_tokens": 3828,
+  "output_tokens": 1143,
   "sources": [
+    {
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+      "url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
+      "source_name": "European Data Protection Board"
+    },
+    {
+      "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+      "source_name": "European Banking Authority"
+    },
+    {
+      "title": "Introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "The EBA proposes targeted enhancements to strengthen the efficiency of EU authorities’ cooperation and public action",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public",
+      "source_name": "European Banking Authority"
+    },
     {
       "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
@@ -22,31 +62,6 @@
       "title": "CI/CD for prompt agents in Microsoft Foundry",
       "url": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
       "source_name": "Microsoft Foundry Blog"
-    },
-    {
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "source_name": "MIT Technology Review — AI"
-    },
-    {
-      "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
-      "url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
-      "source_name": "European Data Protection Board"
-    },
-    {
-      "title": "The EBA consults on amendments to RTS expanding the scope of the methodology for estimating P2R and CBR in MREL setting",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-consults-amendments-rts-expanding-scope-methodology-estimating-p2r-and-cbr-mrel-setting",
-      "source_name": "European Banking Authority"
-    },
-    {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "source_name": "MIT Technology Review — AI"
-    },
-    {
-      "title": "Foundry Local and ONNX Runtime repository update",
-      "url": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
-      "source_name": "Microsoft Foundry Blog"
     }
   ],
   "homepage_candidates": [
@@ -56,15 +71,49 @@
       "source_url": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
       "published_at": "2026-12-15T17:00:08+00:00",
       "summary": "Set up CI/CD for prompt agents in Microsoft Foundry. Use GitHub Actions to deploy changes, test each version, and choose when it goes live.\nThe post CI/CD for prompt agents in Microsoft Foundry appeared first on Microsoft Foundry Blog.",
-      "why_relevant": "Tämä antaa suoran käytännön mallin prompt-agenttien CI/CD:hen Microsoft Foundryssa, eli miten versionhallinta, testaus ja julkaisu kannattaa rakentaa tuotantokäyttöä varten.",
+      "why_relevant": "Tämä vaikuttaa suoraan siihen, miten voit rakentaa prompt-agenttien julkaisun, testauksen ja käyttöönoton hallitusti Microsoft Foundryssa asiakkaiden tuotantoympäristöihin.",
       "homepage_eligible": true,
-      "homepage_score": 88,
+      "homepage_score": 86,
       "keep_days": 4,
       "personal_relevance": 5,
-      "strategic_importance": 5,
+      "strategic_importance": 4,
       "actionability": 5,
-      "novelty": 5,
-      "event_key": "microsoft-foundry-prompt-agents-ci-cd",
+      "novelty": 4,
+      "event_key": "microsoft-foundry-prompt-agent-cicd",
+      "category": "tärkea"
+    },
+    {
+      "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+      "source_name": "European Data Protection Board",
+      "source_url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
+      "published_at": "2026-12-16T12:00:00+00:00",
+      "summary": "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA). Art. 64(2) GDPR provides that any DPA can ask the Board to issue an opinion on matters of general applic",
+      "why_relevant": "EDPB:n Art. 10 -lausunto vaikuttaa suoraan siihen, miten rikosepäilyihin liittyvää henkilötietoa voidaan käsitellä, joten se muuttaa asiakkaiden data- ja compliance-ratkaisujen suunnittelua EU:ssa.",
+      "homepage_eligible": true,
+      "homepage_score": 88,
+      "keep_days": 5,
+      "personal_relevance": 5,
+      "strategic_importance": 4,
+      "actionability": 4,
+      "novelty": 4,
+      "event_key": "edpb-art10-gdpr-opinion-criminal-data",
+      "category": "tärkea"
+    },
+    {
+      "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+      "source_name": "European Banking Authority",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+      "published_at": "2026-12-16T10:00:00+00:00",
+      "summary": "The three European Supervisory Authorities (ESAs) today published their annual list of critical ICT third-party service providers (CTPPs) as required by the Digital Operational Resilience Act (DORA).",
+      "why_relevant": "DORA:n kriittisten ICT-palveluntarjoajien listaus vaikuttaa suoraan hankinta-, riskienhallinta- ja alihankintamalliin finanssialan AI- ja pilviratkaisuissa EU:ssa.",
+      "homepage_eligible": true,
+      "homepage_score": 84,
+      "keep_days": 4,
+      "personal_relevance": 4,
+      "strategic_importance": 5,
+      "actionability": 4,
+      "novelty": 4,
+      "event_key": "dora-critical-ict-third-party-providers-2026",
       "category": "tärkea"
     }
   ],
@@ -74,10 +123,30 @@
       "source_url": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
       "source_name": "Microsoft Foundry Blog",
       "summary": "Set up CI/CD for prompt agents in Microsoft Foundry. Use GitHub Actions to deploy changes, test each version, and choose when it goes live.\nThe post CI/CD for prompt agents in Microsoft Foundry appeared first on Microsoft Foundry Blog.",
-      "event_key": "microsoft-foundry-prompt-agents-ci-cd",
+      "event_key": "microsoft-foundry-prompt-agent-cicd",
+      "score": 86,
+      "relevance": 5,
+      "why_relevant": "Tämä vaikuttaa suoraan siihen, miten voit rakentaa prompt-agenttien julkaisun, testauksen ja käyttöönoton hallitusti Microsoft Foundryssa asiakkaiden tuotantoympäristöihin."
+    },
+    {
+      "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+      "source_url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
+      "source_name": "European Data Protection Board",
+      "summary": "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA). Art. 64(2) GDPR provides that any DPA can ask the Board to issue an opinion on matters of general application or producing effects in more than one Member State.The Opinion addresses scenarios in which data controllers or processors handle personal data related to behaviours that could constitute a crim",
+      "event_key": "edpb-art10-gdpr-opinion-criminal-data",
       "score": 88,
       "relevance": 5,
-      "why_relevant": "Tämä antaa suoran käytännön mallin prompt-agenttien CI/CD:hen Microsoft Foundryssa, eli miten versionhallinta, testaus ja julkaisu kannattaa rakentaa tuotantokäyttöä varten."
+      "why_relevant": "EDPB:n Art. 10 -lausunto vaikuttaa suoraan siihen, miten rikosepäilyihin liittyvää henkilötietoa voidaan käsitellä, joten se muuttaa asiakkaiden data- ja compliance-ratkaisujen suunnittelua EU:ssa."
+    },
+    {
+      "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+      "source_name": "European Banking Authority",
+      "summary": "The three European Supervisory Authorities (ESAs) today published their annual list of critical ICT third-party service providers (CTPPs) as required by the Digital Operational Resilience Act (DORA).",
+      "event_key": "dora-critical-ict-third-party-providers-2026",
+      "score": 84,
+      "relevance": 5,
+      "why_relevant": "DORA:n kriittisten ICT-palveluntarjoajien listaus vaikuttaa suoraan hankinta-, riskienhallinta- ja alihankintamalliin finanssialan AI- ja pilviratkaisuissa EU:ssa."
     }
   ]
 }
