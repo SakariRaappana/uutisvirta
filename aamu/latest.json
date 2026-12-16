@@ -1,72 +1,59 @@
 {
-  "date": "2026-12-14",
-  "transcript": "Aloitetaan päivän katsaus agenttipohjaisen hyökkäyskehyksen käytöstä ohjelmistotoimitusketjun hyökkäyksessä, joka on vaikuttanut satoihin organisaatioihin. Microsoft on havainnut, että ai-agentit ovat toimineet credential stealer -ohjelmiston levittämisessä luotetun diagnostisen ohjelmistopäivityksen kautta. Tämä havainto korostaa tarvetta vahvistaa ohjelmistojen toimitusketjujen tietoturvaa ja huolehtia oikeanlaisesta valvonnasta ja toimenpiteistä tietovarkauksia vastaan. Microsoft Defender tarjoaa työkaluja hyökkäyksen havaitsemiseen, rajoittamiseen ja siitä toipumiseen. Tämä tieto on erityisen tärkeä yrityksille, jotka haluavat varmistaa digitietojensa ja verkkojensa turvallisuuden.\n\nToisena uutisenamme on Euroopan pankkiviranomaisen, EBA:n, julkaisema lausunto, joka vahvistaa, että nykyiset mappaukset soveltuvat luottoluokituksiin ilman valtiollista tukea. Tämä selvennys vähentää epävarmuutta pankkien pääomavaatimusten laskennassa ja vaikuttaa erityisesti sellaisten laitosten luottoluokituksiin, jotka eivät voi enää luottaa valtiolliseen tukeen. Tämä tukee Euroopan unionin finanssivakauden tavoitteita ja antaa pankeille selkeyttä luottoluokitusten käsittelyyn.\n\nEU ja Yhdistynyt kuningaskunta ovat asettaneet uusia pakotteita Venäjälle hybridihyökkäysten vuoksi. Hybridihyökkäykset koostuvat esimerkiksi kyberiskuista ja informaatiovaikuttamisesta. Pakotteet kohdistuvat erityisesti Kremlin toimijoihin ja ovat vastaus Venäjän viimeaikaisille toimenpiteille turvallisuustilanteen heikentämiseksi. Nämä toimet osoittavat EU:n ja Yhdistyneen kuningaskunnan yhtenäisyyttä vastata Venäjän toimintaan ja saattavat vaikuttaa jatkossa Euroopan turvallisuus- ja pakotepolitiikkaan.\n\nRanskassa pääministeri Sébastien Lecornu on onnistunut selviytymään neljästä epäluottamusäänestyksestä osallistuessaan maan budjetin läpivientiin hajautuneessa parlamentissa. Budjetin hyväksyminen on ollut haasteellista, mutta Lecornu onnistui saamaan väliaikaista tukea äärioikeiston puolelta. Tämä antaa Ranskan hallitukselle hengähdystauon jatkaa talouspolitiikan suunnan vakaannuttamista, mikä on tärkeää EU:n toisen suurimman talouden toiminnalle.\n\nLopuksi Alankomaiden johtaja Rob Jetten aikoo lobata Yhdysvaltojen ex-presidentti Donald Trumpia estääkseen uutta siruviennin kontrollointimääräystä. Uusi säädös tähtää rajoittamaan Kiinan pääsyä kehittyneisiin puolijohdeteknologioihin, mutta se voisi vaikeuttaa Euroopan, ja erityisesti suuren hollantilaisen ASML-yhtiön, toimitusketjun toimintaa. Jettenin pyrkimys on varmistaa, että Euroopan asemointi Yhdysvaltojen ja Kiinan välisten ristiriitojen välissä ei haittaa alueen kilpailukykyä teknologiasektorilla.",
+  "date": "2026-12-16",
+  "transcript": "Hyvää huomenta ja tervetuloa aamukatsaukseen! Aloitetaan Microsoftista, joka on julkaissut uuden artikkelin prompt-agenttien hallinnasta Microsoft Foundryssa CI/CD-käytännöillä. Foundry käyttää GitHub Actions -työkalua automaattiseen versiointiin ja testaukseen, mikä nopeuttaa päivitysten käyttöönottoa ja vähentää virheiden riskiä tuotantoympäristöissä. Tämä kehitys on tärkeä niille, jotka hyödyntävät AI-agentteja omissa ratkaisuissaan, sillä se luo tehokkaat puitteet agenttien luotettavalle hallinnalle.\n\nSitten kansainvälisiin uutisiin. USA:n presidentti Donald Trump on jälleen herättänyt keskustelua kiistanalaisilla kommenteillaan. Hän kyseenalaisti Ukrainan presidentti Volodymyr Zelenskyyn halukkuuden rauhansopimukseen Venäjän kanssa ja jopa kehotti Zelenskyä harkitsemaan eroamista, jos se auttaisi konfliktin ratkaisemisessa. Nämä kommentit saattavat vaikuttaa geopoliittisiin jännitteisiin ja Ukrainan sisäiseen poliittiseen tilanteeseen.\n\nSamanaikaisesti Venäjän suorittama ohjusisku Kiovaan eilen illalla johti seitsemän henkilön kuolemaan ja useisiin loukkaantumisiin. Isku tapahtui G20-kokouksen yhteydessä, jossa Trump myös esitti mielipiteitään Zelenskyyn eroamisesta. Nämä tapahtumat osoittavat, että sekä sotilaallinen että diplomaattinen paine konfliktin ratkaisemiseksi on kasvamassa.\n\nUkrainan presidentti Zelensky on nyt julkisesti ilmoittanut olevansa valmis eroamaan, jos se johtaisi Venäjän vetäytymiseen ja sodan päättymiseen. Tämä voi olla merkittävä askel neuvotteluissa, sillä se viestii valmiudesta tehdä poliittisia uhrauksia konfliktin ratkaisemiseksi. Zelenskyn lausunto voi muuttaa neuvotteluiden dynamiikkaa ja tuo uuden ulottuvuuden nykyisiin jännitteisiin.",
   "topics": [
     {
-      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-      "source_name": "Microsoft Security Blog",
-      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.\nThe post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog.",
-      "event_key": "agentic-offensive-framework-supply-chain-attack",
+      "title": "CI/CD for prompt agents in Microsoft Foundry",
+      "source_url": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
+      "source_name": "Microsoft Foundry Blog",
+      "summary": "Set up CI/CD for prompt agents in Microsoft Foundry. Use GitHub Actions to deploy changes, test each version, and choose when it goes live.\nThe post CI/CD for prompt agents in Microsoft Foundry appeared first on Microsoft Foundry Blog.",
+      "event_key": "microsoft-foundry-prompt-agents-ci-cd",
       "score": 88,
       "relevance": 5,
-      "why_relevant": "Microsoft Securityn havainto agenttihakuisesta hyökkäysketjusta antaa konkreettisen perusteen kiristää agenttien työkalurajoja, valvontaa ja supply chain -kontrolleja tuotannossa.",
+      "why_relevant": "Tämä antaa suoran käytännön mallin prompt-agenttien CI/CD:hen Microsoft Foundryssa, eli miten versionhallinta, testaus ja julkaisu kannattaa rakentaa tuotantokäyttöä varten.",
       "stream": "datascience-konsultointi",
-      "digest": "datascience-konsultointi/2026-12-14.html",
-      "speech": "Aloitetaan päivän katsaus agenttipohjaisen hyökkäyskehyksen käytöstä ohjelmistotoimitusketjun hyökkäyksessä, joka on vaikuttanut satoihin organisaatioihin. Microsoft on havainnut, että ai-agentit ovat toimineet credential stealer -ohjelmiston levittämisessä luotetun diagnostisen ohjelmistopäivityksen kautta. Tämä havainto korostaa tarvetta vahvistaa ohjelmistojen toimitusketjujen tietoturvaa ja huolehtia oikeanlaisesta valvonnasta ja toimenpiteistä tietovarkauksia vastaan. Microsoft Defender tarjoaa työkaluja hyökkäyksen havaitsemiseen, rajoittamiseen ja siitä toipumiseen. Tämä tieto on erityisen tärkeä yrityksille, jotka haluavat varmistaa digitietojensa ja verkkojensa turvallisuuden."
+      "digest": "datascience-konsultointi/2026-12-16.html",
+      "speech": "Hyvää huomenta ja tervetuloa aamukatsaukseen! Aloitetaan Microsoftista, joka on julkaissut uuden artikkelin prompt-agenttien hallinnasta Microsoft Foundryssa CI/CD-käytännöillä. Foundry käyttää GitHub Actions -työkalua automaattiseen versiointiin ja testaukseen, mikä nopeuttaa päivitysten käyttöönottoa ja vähentää virheiden riskiä tuotantoympäristöissä. Tämä kehitys on tärkeä niille, jotka hyödyntävät AI-agentteja omissa ratkaisuissaan, sillä se luo tehokkaat puitteet agenttien luotettavalle hallinnalle."
     },
     {
-      "title": "The EBA confirms that existing mappings apply to credit ratings excluding government support",
-      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-confirms-existing-mappings-apply-credit-ratings-excluding-government-support",
-      "source_name": "European Banking Authority",
-      "summary": "The European Banking Authority (EBA) today published a statement confirming that credit ratings excluding implicit government support, used for exposures to institutions, may be assigned to credit quality steps using the existing mappings. The statement gives institutions clarity ahead of the end of the transitional period applicable to them under the Capital Requirements Regulation (CRR).",
-      "event_key": "eba-credit-ratings-government-support-mapping",
-      "score": 80,
-      "relevance": 5,
-      "why_relevant": "EBA:n vahvistus poistaa epävarmuutta luottoluokitusmappingeista ja vaikuttaa suoraan pankkien pääomavaatimusten laskentaan EU:ssa.",
-      "stream": "datascience-konsultointi",
-      "digest": "datascience-konsultointi/2026-12-14.html",
-      "speech": "Toisena uutisenamme on Euroopan pankkiviranomaisen, EBA:n, julkaisema lausunto, joka vahvistaa, että nykyiset mappaukset soveltuvat luottoluokituksiin ilman valtiollista tukea. Tämä selvennys vähentää epävarmuutta pankkien pääomavaatimusten laskennassa ja vaikuttaa erityisesti sellaisten laitosten luottoluokituksiin, jotka eivät voi enää luottaa valtiolliseen tukeen. Tämä tukee Euroopan unionin finanssivakauden tavoitteita ja antaa pankeille selkeyttä luottoluokitusten käsittelyyn."
-    },
-    {
-      "title": "Attaques hybrides : l’UE et le Royaume-Uni imposent des sanctions à la Russie",
-      "source_url": "https://www.politico.eu/article/attaques-hybrides-lue-et-le-royaume-uni-imposent-des-sanctions-a-la-russie/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source_name": "Politico Europe",
-      "summary": "Bruxelles a ciblé des responsables du Kremlin, des réseaux de propagande et un développeur de jeux vidéo, tandis que Londres a sanctionné une unité des services de renseignement russes pour une attaque contre le secteur énergétique britannique.",
-      "event_key": "eu-ukrussia-hybrid-sanctions",
+      "title": "Ukraine: Trump questions Zelenskyy's interest in Russia peace deal",
+      "source_url": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle",
+      "summary": "US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.",
+      "event_key": "trump-zelensky-peace-pressure",
       "score": 0,
       "relevance": 5,
-      "why_relevant": "EU:n ja Britannian uudet Venäjä-pakotteet kertovat, että hybridivaikuttamiseen vastataan nyt konkreettisilla lisätoimilla, mikä voi kiristää Euroopan turvallisuus- ja pakotepolitiikkaa.",
+      "why_relevant": "Trumpin kommentit Ukrainan neuvotteluasemasta vaikuttavat suoraan siihen, millaiseksi Yhdysvaltojen paine rauhanratkaisuun ja Euroopan turvallisuusympäristöön voi muodostua.",
       "stream": "politiikka",
-      "digest": "politiikka/2026-12-14.html",
-      "speech": "EU ja Yhdistynyt kuningaskunta ovat asettaneet uusia pakotteita Venäjälle hybridihyökkäysten vuoksi. Hybridihyökkäykset koostuvat esimerkiksi kyberiskuista ja informaatiovaikuttamisesta. Pakotteet kohdistuvat erityisesti Kremlin toimijoihin ja ovat vastaus Venäjän viimeaikaisille toimenpiteille turvallisuustilanteen heikentämiseksi. Nämä toimet osoittavat EU:n ja Yhdistyneen kuningaskunnan yhtenäisyyttä vastata Venäjän toimintaan ja saattavat vaikuttaa jatkossa Euroopan turvallisuus- ja pakotepolitiikkaan."
+      "digest": "politiikka/2026-12-16.html",
+      "speech": "Sitten kansainvälisiin uutisiin. USA:n presidentti Donald Trump on jälleen herättänyt keskustelua kiistanalaisilla kommenteillaan. Hän kyseenalaisti Ukrainan presidentti Volodymyr Zelenskyyn halukkuuden rauhansopimukseen Venäjän kanssa ja jopa kehotti Zelenskyä harkitsemaan eroamista, jos se auttaisi konfliktin ratkaisemisessa. Nämä kommentit saattavat vaikuttaa geopoliittisiin jännitteisiin ja Ukrainan sisäiseen poliittiseen tilanteeseen."
     },
     {
-      "title": "French PM survives new no-confidence votes in budget marathon",
-      "source_url": "https://www.rfi.fr/en/france/20261214-french-pm-survives-new-no-confidence-votes-in-budget-marathon",
-      "source_name": "RFI English",
-      "summary": "French Prime Minister Sébastien Lecornu on Monday survived four no-confidence votes with backing from the far right as he seeks to force a 2027 budget through a hung parliament by year-end.",
-      "event_key": "france-budget-no-confidence-lecornu",
+      "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
+      "source_url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+      "source_name": "France 24 — Europe",
+      "summary": "Russian ​forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. On the sidelines of the G20 summit in Florida, US President Donald Trump encouraged Ukraine's leader, Volodymyr Zelensky, to step aside if it would help end the war with Russia. Follow our liveblog for the latest updates.",
+      "event_key": "ukraine-missile-strike-trump-pressure",
       "score": 0,
       "relevance": 5,
-      "why_relevant": "Ranskan budjettikiista ja epävarma parlamenttitilanne vaikuttavat suoraan EU:n toiseksi suurimman talouden finanssipolitiikkaan ja sitä kautta koko unionin talouslinjaan.",
+      "why_relevant": "Kyiviin kohdistunut suuri ohjusisku yhdistettynä Trumpin linjauksiin kertoo, että sodan sotilaallinen ja diplomaattinen paine samanaikaisesti kovenee.",
       "stream": "politiikka",
-      "digest": "politiikka/2026-12-14.html",
-      "speech": "Ranskassa pääministeri Sébastien Lecornu on onnistunut selviytymään neljästä epäluottamusäänestyksestä osallistuessaan maan budjetin läpivientiin hajautuneessa parlamentissa. Budjetin hyväksyminen on ollut haasteellista, mutta Lecornu onnistui saamaan väliaikaista tukea äärioikeiston puolelta. Tämä antaa Ranskan hallitukselle hengähdystauon jatkaa talouspolitiikan suunnan vakaannuttamista, mikä on tärkeää EU:n toisen suurimman talouden toiminnalle."
+      "digest": "politiikka/2026-12-16.html",
+      "speech": "Samanaikaisesti Venäjän suorittama ohjusisku Kiovaan eilen illalla johti seitsemän henkilön kuolemaan ja useisiin loukkaantumisiin. Isku tapahtui G20-kokouksen yhteydessä, jossa Trump myös esitti mielipiteitään Zelenskyyn eroamisesta. Nämä tapahtumat osoittavat, että sekä sotilaallinen että diplomaattinen paine konfliktin ratkaisemiseksi on kasvamassa."
     },
     {
-      "title": "Dutch leader Jetten will lobby Trump to block chip export control bill",
-      "source_url": "https://www.politico.eu/article/dutch-pm-to-ask-trump-for-help-blocking-the-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source_name": "Politico Europe",
-      "summary": "The legislation aims to restrict China’s access to advanced chipmaking technology — but could create major problems for European semiconductor suppliers, including Dutch giant ASML.",
-      "event_key": "us-chip-export-control-asml-lobbying",
+      "title": "Zelensky says he is ready to step down if Russia ends the war",
+      "source_url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
+      "source_name": "France 24 — Europe",
+      "summary": "Ukraine's President Volodymyr ​Zelensky in an exclusive interview with Reuters on Tuesday said that ​he would be willing to step aside and forgo future ​elections ‌if Russia ⁠agrees to stop its war. Zelensky also ⁠rejected Russian President Vladimir Putin's claims that the ​Ukrainian government is illegitimate, describing them as a pretext for Moscow to prolong the conflict.",
+      "event_key": "zelensky-ready-to-step-down",
       "score": 0,
       "relevance": 5,
-      "why_relevant": "ASML:ää koskeva vientivalvontalaki voi vaikuttaa suoraan Euroopan puolijohdeteollisuuden toimitusketjuihin ja siihen, kuinka Hollanti ja EU asemoituvat Yhdysvaltojen ja Kiinan välissä.",
+      "why_relevant": "Zelenskyin valmis olo luopua vallasta rauhan ehtona voi muuttaa neuvotteluasetelmia ja on merkittävä signaali siitä, millaista painetta Ukrainaan nyt kohdistuu.",
       "stream": "politiikka",
-      "digest": "politiikka/2026-12-14.html",
-      "speech": "Lopuksi Alankomaiden johtaja Rob Jetten aikoo lobata Yhdysvaltojen ex-presidentti Donald Trumpia estääkseen uutta siruviennin kontrollointimääräystä. Uusi säädös tähtää rajoittamaan Kiinan pääsyä kehittyneisiin puolijohdeteknologioihin, mutta se voisi vaikeuttaa Euroopan, ja erityisesti suuren hollantilaisen ASML-yhtiön, toimitusketjun toimintaa. Jettenin pyrkimys on varmistaa, että Euroopan asemointi Yhdysvaltojen ja Kiinan välisten ristiriitojen välissä ei haittaa alueen kilpailukykyä teknologiasektorilla."
+      "digest": "politiikka/2026-12-16.html",
+      "speech": "Ukrainan presidentti Zelensky on nyt julkisesti ilmoittanut olevansa valmis eroamaan, jos se johtaisi Venäjän vetäytymiseen ja sodan päättymiseen. Tämä voi olla merkittävä askel neuvotteluissa, sillä se viestii valmiudesta tehdä poliittisia uhrauksia konfliktin ratkaisemiseksi. Zelenskyn lausunto voi muuttaa neuvotteluiden dynamiikkaa ja tuo uuden ulottuvuuden nykyisiin jännitteisiin."
     }
   ],
-  "audio": "2026-12-14-0186a026b739bc51.mp3"
+  "audio": "2026-12-16-94f273c2e79881f0.mp3"
 }

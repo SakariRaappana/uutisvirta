@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aamukatsaus 2026-12-16 · Uutisvirta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #F0F1EB;
+      --surface: #E7E9E2;
+      --border: #C6CAC0;
+      --rule: #1B1D19;
+      --text: #191C18;
+      --muted: #6A6F65;
+      --accent: #3A6558;
+      --accent-pale: #C6D8D3;
+      --accent-border: #7AB0A4;
+      --stamp: #8A4C34;
+      --font-mono: "Courier Prime", "Courier New", Courier, monospace;
+      --font-serif: "Lora", Georgia, serif;
+      --font-display: "Playfair Display", Georgia, serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121519;
+        --surface: #1A1E22;
+        --border: #282D31;
+        --rule: #D8DDD8;
+        --text: #DCE1DC;
+        --muted: #787E78;
+        --accent: #78B8AB;
+        --accent-pale: #182824;
+        --accent-border: #3D7068;
+        --stamp: #C07A5A;
+      }
+    }
+
+    html { font-size: 18px; }
+    body {
+      font-family: var(--font-serif);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── MASTHEAD ───────────────────────────── */
+    .site-header {
+      border-top: 3px solid var(--rule);
+    }
+    .masthead-row {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0.6rem 1.5rem 0.55rem;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .logo {
+      font-family: var(--font-mono);
+      font-size: 1rem;
+      font-weight: bold;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .masthead-date {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+    .nav-strip {
+      border-top: 1px solid var(--border);
+      border-bottom: 2px solid var(--rule);
+      padding: 0.45rem 1.5rem;
+    }
+    .nav-strip nav {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      gap: 1.75rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .nav-strip a {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .nav-strip a:hover { color: var(--accent); }
+    .nav-strip a.active {
+      color: var(--text);
+      border-bottom: 1.5px solid var(--text);
+    }
+
+    /* ── PAGE ───────────────────────────────── */
+    .page {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 1.75rem 1.5rem 5rem;
+    }
+
+    /* ── TYPOGRAPHY ─────────────────────────── */
+    h1 {
+      font-family: var(--font-display);
+      font-size: 2.1rem;
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      margin-bottom: 0.2rem;
+      text-wrap: balance;
+    }
+    h2 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.32;
+      margin: 2rem 0 0.65rem;
+      text-wrap: balance;
+    }
+    h3 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 400;
+      margin: 1.5rem 0 0.4rem;
+    }
+    p { margin-bottom: 0.9rem; max-width: 68ch; }
+    p:last-child { margin-bottom: 0; }
+    ul, ol { padding-left: 1.4rem; margin-bottom: 0.85rem; }
+    li { margin-bottom: 0.25rem; }
+    a { color: var(--accent); }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.83em;
+      background: var(--surface);
+      padding: 0.1em 0.35em;
+      border: 1px solid var(--border);
+    }
+    hr { border: none; border-top: 1px solid var(--border); margin: 1.75rem 0; }
+
+    /* ── META BAR ───────────────────────────── */
+    .meta {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .meta span + span::before { content: " · "; }
+
+    /* ── DIGEST BODY (Markdown-rendered content) ── */
+    .digest-body h2 {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: normal;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-top: 2px solid var(--text);
+      padding-top: 0.55rem;
+      margin: 2.2rem 0 1.2rem;
+    }
+    .digest-body h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.32;
+      margin: 0 0 0.7rem;
+      text-wrap: balance;
+    }
+
+    /* ── DEEP DIVE (JS-injected wrapper around h3 blocks) ── */
+    .deep-dive {
+      background: var(--accent-pale);
+      border-left: 3px solid var(--accent-border);
+      padding: 1.1rem 1.4rem 1.1rem 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+    .deep-dive p { font-size: 0.97rem; }
+    .deep-dive p:last-child { margin-bottom: 0; }
+
+    /* ── BRIEF LIST (JS-injected class on ul) ── */
+    .brief-list { list-style: none; padding: 0; }
+    .brief-list li {
+      padding: 0.72rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+      line-height: 1.56;
+      max-width: 68ch;
+    }
+    .brief-list li:last-child { border-bottom: none; }
+
+    /* ── DAY NAV ────────────────────────────── */
+    .day-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+    .day-nav a { color: var(--accent); text-decoration: none; }
+    .day-nav a:hover { text-decoration: underline; }
+
+    /* ── ARCHIVE LIST ───────────────────────── */
+    .archive-list { list-style: none; padding: 0; border-top: 2px solid var(--text); }
+    .archive-list li {
+      display: flex;
+      gap: 1.5rem;
+      align-items: baseline;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .archive-list li:last-child { border-bottom: none; }
+    .archive-list .date {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      min-width: 6rem;
+      flex-shrink: 0;
+      letter-spacing: 0.04em;
+    }
+    .archive-list a { color: var(--text); font-size: 0.93rem; text-decoration: none; }
+    .archive-list a:hover { color: var(--accent); }
+
+    /* ── STREAM CARDS ───────────────────────── */
+    .stream-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 0;
+      border-top: 2px solid var(--text);
+    }
+    .stream-card {
+      padding: 1.1rem 2rem 1.1rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .stream-card h2 {
+      font-size: 1rem;
+      margin-top: 0;
+      margin-bottom: 0.2rem;
+      font-weight: 400;
+    }
+    .stream-card h2 a { color: var(--text); text-decoration: none; }
+    .stream-card h2 a:hover { color: var(--accent); }
+    .stream-card .last-updated {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+    .stream-card .last-updated a { color: var(--accent); text-decoration: none; }
+
+    /* ── SOURCES ────────────────────────────── */
+    details {
+      margin-top: 2.5rem;
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }
+    details summary {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      cursor: pointer;
+      list-style: none;
+    }
+    details[open] summary { margin-bottom: 0.6rem; }
+    .source-list { list-style: none; padding: 0; margin-top: 0.4rem; }
+    .source-list li {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .source-list a { color: var(--accent); text-decoration: none; }
+    .source-list a:hover { text-decoration: underline; }
+
+    /* ── DAY SECTION (collapsible per-day digest) ── */
+    .day-section {
+      margin-top: 0;
+      border-top: 2px solid var(--rule);
+      padding-top: 0;
+    }
+    .day-section > summary {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--text);
+      text-transform: none;
+      padding: 1.25rem 0 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 0;
+    }
+    .day-section > summary::-webkit-details-marker { display: none; }
+    .day-section > summary::after {
+      content: "▾";
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+    .day-section:not([open]) > summary::after { content: "▸"; }
+    .day-section-body { padding-bottom: 2.5rem; }
+
+    /* ── ARCHIVE SECTION ────────────────────── */
+    .archive-section {
+      margin-top: 0;
+      border-top: 2px solid var(--rule);
+      padding-top: 0;
+    }
+    .archive-section > summary {
+      padding: 0.9rem 0;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+    .archive-section > summary::-webkit-details-marker { display: none; }
+    .archive-list--plain { border-top: none; margin-top: 0.25rem; }
+
+    /* ── DAY SPACER ─────────────────────────── */
+    .day-spacer {
+      height: 0;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="masthead-row">
+      <a href="../index.html" class="logo">Uutisvirta</a>
+      <span class="masthead-date" id="site-date"></span>
+    </div>
+    <div class="nav-strip">
+      <nav>
+        
+        <a href="../datascience-konsultointi/index.html"
+           >
+          Datascience konsultointi
+        </a>
+        
+        <a href="../era-seikkailu/index.html"
+           >
+          Erä &amp; seikkailu
+        </a>
+        
+        <a href="../politiikka/index.html"
+           >
+          Politiikka
+        </a>
+        
+      </nav>
+    </div>
+  </header>
+  <main class="page">
+    
+<h1>Aamukatsaus <time>2026-12-16</time></h1>
+
+
+
+<section id="nosto-1">
+  <h2>1. CI/CD for prompt agents in Microsoft Foundry</h2>
+  <p>Hyvää huomenta ja tervetuloa aamukatsaukseen! Aloitetaan Microsoftista, joka on julkaissut uuden artikkelin prompt-agenttien hallinnasta Microsoft Foundryssa CI/CD-käytännöillä. Foundry käyttää GitHub Actions -työkalua automaattiseen versiointiin ja testaukseen, mikä nopeuttaa päivitysten käyttöönottoa ja vähentää virheiden riskiä tuotantoympäristöissä. Tämä kehitys on tärkeä niille, jotka hyödyntävät AI-agentteja omissa ratkaisuissaan, sillä se luo tehokkaat puitteet agenttien luotettavalle hallinnalle.</p>
+  <p><a href="../datascience-konsultointi/2026-12-16.html">Lue päivän digesti</a> · <a href="https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/">Microsoft Foundry Blog</a></p>
+</section>
+
+<section id="nosto-2">
+  <h2>2. Ukraine: Trump questions Zelenskyy&#39;s interest in Russia peace deal</h2>
+  <p>Sitten kansainvälisiin uutisiin. USA:n presidentti Donald Trump on jälleen herättänyt keskustelua kiistanalaisilla kommenteillaan. Hän kyseenalaisti Ukrainan presidentti Volodymyr Zelenskyyn halukkuuden rauhansopimukseen Venäjän kanssa ja jopa kehotti Zelenskyä harkitsemaan eroamista, jos se auttaisi konfliktin ratkaisemisessa. Nämä kommentit saattavat vaikuttaa geopoliittisiin jännitteisiin ja Ukrainan sisäiseen poliittiseen tilanteeseen.</p>
+  <p><a href="../politiikka/2026-12-16.html">Lue päivän digesti</a> · <a href="https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-rdf">Deutsche Welle</a></p>
+</section>
+
+<section id="nosto-3">
+  <h2>3. Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down</h2>
+  <p>Samanaikaisesti Venäjän suorittama ohjusisku Kiovaan eilen illalla johti seitsemän henkilön kuolemaan ja useisiin loukkaantumisiin. Isku tapahtui G20-kokouksen yhteydessä, jossa Trump myös esitti mielipiteitään Zelenskyyn eroamisesta. Nämä tapahtumat osoittavat, että sekä sotilaallinen että diplomaattinen paine konfliktin ratkaisemiseksi on kasvamassa.</p>
+  <p><a href="../politiikka/2026-12-16.html">Lue päivän digesti</a> · <a href="https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down">France 24 — Europe</a></p>
+</section>
+
+<section id="nosto-4">
+  <h2>4. Zelensky says he is ready to step down if Russia ends the war</h2>
+  <p>Ukrainan presidentti Zelensky on nyt julkisesti ilmoittanut olevansa valmis eroamaan, jos se johtaisi Venäjän vetäytymiseen ja sodan päättymiseen. Tämä voi olla merkittävä askel neuvotteluissa, sillä se viestii valmiudesta tehdä poliittisia uhrauksia konfliktin ratkaisemiseksi. Zelenskyn lausunto voi muuttaa neuvotteluiden dynamiikkaa ja tuo uuden ulottuvuuden nykyisiin jännitteisiin.</p>
+  <p><a href="../politiikka/2026-12-16.html">Lue päivän digesti</a> · <a href="https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war">France 24 — Europe</a></p>
+</section>
+
+<button type="button" id="copy">Kopioi katsaus</button>
+<output id="copied" aria-live="polite"></output>
+<script>
+document.getElementById('copy').onclick = async function () {
+  const topics = [{"digest": "datascience-konsultointi/2026-12-16.html", "event_key": "microsoft-foundry-prompt-agents-ci-cd", "relevance": 5, "score": 88, "source_name": "Microsoft Foundry Blog", "source_url": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/", "speech": "Hyv\u00e4\u00e4 huomenta ja tervetuloa aamukatsaukseen! Aloitetaan Microsoftista, joka on julkaissut uuden artikkelin prompt-agenttien hallinnasta Microsoft Foundryssa CI/CD-k\u00e4yt\u00e4nn\u00f6ill\u00e4. Foundry k\u00e4ytt\u00e4\u00e4 GitHub Actions -ty\u00f6kalua automaattiseen versiointiin ja testaukseen, mik\u00e4 nopeuttaa p\u00e4ivitysten k\u00e4ytt\u00f6\u00f6nottoa ja v\u00e4hent\u00e4\u00e4 virheiden riski\u00e4 tuotantoymp\u00e4rist\u00f6iss\u00e4. T\u00e4m\u00e4 kehitys on t\u00e4rke\u00e4 niille, jotka hy\u00f6dynt\u00e4v\u00e4t AI-agentteja omissa ratkaisuissaan, sill\u00e4 se luo tehokkaat puitteet agenttien luotettavalle hallinnalle.", "stream": "datascience-konsultointi", "summary": "Set up CI/CD for prompt agents in Microsoft Foundry. Use GitHub Actions to deploy changes, test each version, and choose when it goes live.\nThe post CI/CD for prompt agents in Microsoft Foundry appeared first on Microsoft Foundry Blog.", "title": "CI/CD for prompt agents in Microsoft Foundry", "why_relevant": "T\u00e4m\u00e4 antaa suoran k\u00e4yt\u00e4nn\u00f6n mallin prompt-agenttien CI/CD:hen Microsoft Foundryssa, eli miten versionhallinta, testaus ja julkaisu kannattaa rakentaa tuotantok\u00e4ytt\u00f6\u00e4 varten."}, {"digest": "politiikka/2026-12-16.html", "event_key": "trump-zelensky-peace-pressure", "relevance": 5, "score": 0, "source_name": "Deutsche Welle", "source_url": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-rdf", "speech": "Sitten kansainv\u00e4lisiin uutisiin. USA:n presidentti Donald Trump on j\u00e4lleen her\u00e4tt\u00e4nyt keskustelua kiistanalaisilla kommenteillaan. H\u00e4n kyseenalaisti Ukrainan presidentti Volodymyr Zelenskyyn halukkuuden rauhansopimukseen Ven\u00e4j\u00e4n kanssa ja jopa kehotti Zelensky\u00e4 harkitsemaan eroamista, jos se auttaisi konfliktin ratkaisemisessa. N\u00e4m\u00e4 kommentit saattavat vaikuttaa geopoliittisiin j\u00e4nnitteisiin ja Ukrainan sis\u00e4iseen poliittiseen tilanteeseen.", "stream": "politiikka", "summary": "US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.", "title": "Ukraine: Trump questions Zelenskyy\u0027s interest in Russia peace deal", "why_relevant": "Trumpin kommentit Ukrainan neuvotteluasemasta vaikuttavat suoraan siihen, millaiseksi Yhdysvaltojen paine rauhanratkaisuun ja Euroopan turvallisuusymp\u00e4rist\u00f6\u00f6n voi muodostua."}, {"digest": "politiikka/2026-12-16.html", "event_key": "ukraine-missile-strike-trump-pressure", "relevance": 5, "score": 0, "source_name": "France 24 \u2014 Europe", "source_url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down", "speech": "Samanaikaisesti Ven\u00e4j\u00e4n suorittama ohjusisku Kiovaan eilen illalla johti seitsem\u00e4n henkil\u00f6n kuolemaan ja useisiin loukkaantumisiin. Isku tapahtui G20-kokouksen yhteydess\u00e4, jossa Trump my\u00f6s esitti mielipiteit\u00e4\u00e4n Zelenskyyn eroamisesta. N\u00e4m\u00e4 tapahtumat osoittavat, ett\u00e4 sek\u00e4 sotilaallinen ett\u00e4 diplomaattinen paine konfliktin ratkaisemiseksi on kasvamassa.", "stream": "politiikka", "summary": "Russian \u200bforces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. On the sidelines of the G20 summit in Florida, US President Donald Trump encouraged Ukraine\u0027s leader, Volodymyr Zelensky, to step aside if it would help end the war with Russia. Follow our liveblog for the latest updates.", "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down", "why_relevant": "Kyiviin kohdistunut suuri ohjusisku yhdistettyn\u00e4 Trumpin linjauksiin kertoo, ett\u00e4 sodan sotilaallinen ja diplomaattinen paine samanaikaisesti kovenee."}, {"digest": "politiikka/2026-12-16.html", "event_key": "zelensky-ready-to-step-down", "relevance": 5, "score": 0, "source_name": "France 24 \u2014 Europe", "source_url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war", "speech": "Ukrainan presidentti Zelensky on nyt julkisesti ilmoittanut olevansa valmis eroamaan, jos se johtaisi Ven\u00e4j\u00e4n vet\u00e4ytymiseen ja sodan p\u00e4\u00e4ttymiseen. T\u00e4m\u00e4 voi olla merkitt\u00e4v\u00e4 askel neuvotteluissa, sill\u00e4 se viestii valmiudesta tehd\u00e4 poliittisia uhrauksia konfliktin ratkaisemiseksi. Zelenskyn lausunto voi muuttaa neuvotteluiden dynamiikkaa ja tuo uuden ulottuvuuden nykyisiin j\u00e4nnitteisiin.", "stream": "politiikka", "summary": "Ukraine\u0027s President\u00a0Volodymyr \u200bZelensky in an exclusive interview with Reuters on Tuesday said that \u200bhe would be willing to step aside and forgo future \u200belections \u200cif Russia \u2060agrees to stop its war. Zelensky also\u00a0\u2060rejected Russian President Vladimir Putin\u0027s claims that the \u200bUkrainian government is illegitimate, describing them as a pretext for Moscow to prolong the conflict.", "title": "Zelensky says he is ready to step down if Russia ends the war", "why_relevant": "Zelenskyin valmis olo luopua vallasta rauhan ehtona voi muuttaa neuvotteluasetelmia ja on merkitt\u00e4v\u00e4 signaali siit\u00e4, millaista painetta Ukrainaan nyt kohdistuu."}];
+  const text = topics.map((topic, index) => [
+    (index + 1) + '. ' + topic.title, topic.speech, topic.source_url,
+    new URL('../' + topic.digest, location.href).href
+  ].join('\n')).join('\n\n');
+  try {
+    await navigator.clipboard.writeText('Aamukatsaus 2026-12-16\n\n' + text);
+    document.getElementById('copied').textContent = 'Katsaus kopioitu.';
+  } catch {
+    document.getElementById('copied').textContent = 'Kopiointi estyi. Voit valita ja kopioida tekstin sivulta.';
+  }
+};
+</script>
+
+
+  </main>
+  <script>
+    (function() {
+      var d = new Date();
+      var days = ['Su','Ma','Ti','Ke','To','Pe','La'];
+      var months = ['tammik.','helmik.','maalisk.','huhtik.','toukok.','kesäk.','heinäk.','elok.','syysk.','lokak.','marrask.','jouluk.'];
+      var el = document.getElementById('site-date');
+      if (el) el.textContent = days[d.getDay()] + ' ' + d.getDate() + '. ' + months[d.getMonth()] + ' ' + d.getFullYear();
+
+      document.querySelectorAll('a[href]').forEach(function(a) {
+        var href = a.getAttribute('href');
+        if (href && href.startsWith('http')) {
+          a.setAttribute('target', '_blank');
+          a.setAttribute('rel', 'noopener');
+        }
+      });
+
+      document.querySelectorAll('.digest-body').forEach(function(body) {
+        body.querySelectorAll('h3').forEach(function(h3) {
+          var div = document.createElement('div');
+          div.className = 'deep-dive';
+          h3.parentNode.insertBefore(div, h3);
+          div.appendChild(h3);
+          var next = div.nextSibling;
+          while (next && next.nodeName !== 'H2' && next.nodeName !== 'H3') {
+            var n = next.nextSibling;
+            div.appendChild(next);
+            next = n;
+          }
+        });
+        body.querySelectorAll('ul').forEach(function(ul) {
+          ul.classList.add('brief-list');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-16",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään ei ollut merkittäviä uutisia uusinnoista tai päätöksistä, mutta Metsästäjäliitto jatkaa DNA-näytteiden keräyksen palkitsemisohjelmaansa suden osalta.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Metsästäjäliitto ilmoitti jatkavansa suteen liittyvän DNA-näytteiden keräysohjelmaansa. Kuten aiempina talvina, kerätyistä näytteistä maksetaan palkkio. <a href=\"https://metsastajaliitto.fi/uutiset/suden-dna-naytteiden-keraykseen-palkkio\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 1,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1463,
+  "output_tokens": 162,
+  "sources": [
+    {
+      "title": "11-Year-Old Bowhunter Takes a Doe and His First Buck with His Recurve",
+      "url": "https://www.outdoorlife.com/hunting/youth-recurve-bowhunter-first-buck/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "The 10 Best Tasting Game Animals I’ve Eaten from Around the World",
+      "url": "https://www.outdoorlife.com/hunting/best-tasting-game-animals-exotic/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "I Hunted the Biggest Elk on the Mountain During a Wicked Blizzard",
+      "url": "https://www.outdoorlife.com/hunting/hunting-king-of-mountain-elk/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "“We Couldn’t Move It.” These Hunters Tagged One of the Biggest Black Bears Ever Taken in Pennsylvania",
+      "url": "https://www.outdoorlife.com/hunting/giant-pennsylvania-black-bear/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "The Mysterious Disappearance of This Teenager Still Haunts Southeast Alaska Today",
+      "url": "https://www.outdoorlife.com/survival/wade-tackett-mystery/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Alpinist Survives 50-Meter Fall, Night Alone in the Pyrenees",
+      "url": "https://explorersweb.com/alpinist-survives-50-meter-fall-night-alone-in-the-pyrenees/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "Suden DNA-näytteiden keräykseen palkkio",
+      "url": "https://metsastajaliitto.fi/uutiset/suden-dna-naytteiden-keraykseen-palkkio",
+      "source_name": "Metsästäjäliitto"
+    },
+    {
+      "title": "Mera Peak Victims Identified",
+      "url": "https://explorersweb.com/mera-peak-victims-identified/",
+      "source_name": "ExploresWeb"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}

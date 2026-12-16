@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-16",
+  "transcript": "Hyvää huomenta ja tervetuloa aamukatsaukseen! Aloitetaan Microsoftista, joka on julkaissut uuden artikkelin prompt-agenttien hallinnasta Microsoft Foundryssa CI/CD-käytännöillä. Foundry käyttää GitHub Actions -työkalua automaattiseen versiointiin ja testaukseen, mikä nopeuttaa päivitysten käyttöönottoa ja vähentää virheiden riskiä tuotantoympäristöissä. Tämä kehitys on tärkeä niille, jotka hyödyntävät AI-agentteja omissa ratkaisuissaan, sillä se luo tehokkaat puitteet agenttien luotettavalle hallinnalle.\n\nSitten kansainvälisiin uutisiin. USA:n presidentti Donald Trump on jälleen herättänyt keskustelua kiistanalaisilla kommenteillaan. Hän kyseenalaisti Ukrainan presidentti Volodymyr Zelenskyyn halukkuuden rauhansopimukseen Venäjän kanssa ja jopa kehotti Zelenskyä harkitsemaan eroamista, jos se auttaisi konfliktin ratkaisemisessa. Nämä kommentit saattavat vaikuttaa geopoliittisiin jännitteisiin ja Ukrainan sisäiseen poliittiseen tilanteeseen.\n\nSamanaikaisesti Venäjän suorittama ohjusisku Kiovaan eilen illalla johti seitsemän henkilön kuolemaan ja useisiin loukkaantumisiin. Isku tapahtui G20-kokouksen yhteydessä, jossa Trump myös esitti mielipiteitään Zelenskyyn eroamisesta. Nämä tapahtumat osoittavat, että sekä sotilaallinen että diplomaattinen paine konfliktin ratkaisemiseksi on kasvamassa.\n\nUkrainan presidentti Zelensky on nyt julkisesti ilmoittanut olevansa valmis eroamaan, jos se johtaisi Venäjän vetäytymiseen ja sodan päättymiseen. Tämä voi olla merkittävä askel neuvotteluissa, sillä se viestii valmiudesta tehdä poliittisia uhrauksia konfliktin ratkaisemiseksi. Zelenskyn lausunto voi muuttaa neuvotteluiden dynamiikkaa ja tuo uuden ulottuvuuden nykyisiin jännitteisiin.",
+  "topics": [
+    {
+      "title": "CI/CD for prompt agents in Microsoft Foundry",
+      "source_url": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
+      "source_name": "Microsoft Foundry Blog",
+      "summary": "Set up CI/CD for prompt agents in Microsoft Foundry. Use GitHub Actions to deploy changes, test each version, and choose when it goes live.\nThe post CI/CD for prompt agents in Microsoft Foundry appeared first on Microsoft Foundry Blog.",
+      "event_key": "microsoft-foundry-prompt-agents-ci-cd",
+      "score": 88,
+      "relevance": 5,
+      "why_relevant": "Tämä antaa suoran käytännön mallin prompt-agenttien CI/CD:hen Microsoft Foundryssa, eli miten versionhallinta, testaus ja julkaisu kannattaa rakentaa tuotantokäyttöä varten.",
+      "stream": "datascience-konsultointi",
+      "digest": "datascience-konsultointi/2026-12-16.html",
+      "speech": "Hyvää huomenta ja tervetuloa aamukatsaukseen! Aloitetaan Microsoftista, joka on julkaissut uuden artikkelin prompt-agenttien hallinnasta Microsoft Foundryssa CI/CD-käytännöillä. Foundry käyttää GitHub Actions -työkalua automaattiseen versiointiin ja testaukseen, mikä nopeuttaa päivitysten käyttöönottoa ja vähentää virheiden riskiä tuotantoympäristöissä. Tämä kehitys on tärkeä niille, jotka hyödyntävät AI-agentteja omissa ratkaisuissaan, sillä se luo tehokkaat puitteet agenttien luotettavalle hallinnalle."
+    },
+    {
+      "title": "Ukraine: Trump questions Zelenskyy's interest in Russia peace deal",
+      "source_url": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle",
+      "summary": "US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.",
+      "event_key": "trump-zelensky-peace-pressure",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "Trumpin kommentit Ukrainan neuvotteluasemasta vaikuttavat suoraan siihen, millaiseksi Yhdysvaltojen paine rauhanratkaisuun ja Euroopan turvallisuusympäristöön voi muodostua.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-16.html",
+      "speech": "Sitten kansainvälisiin uutisiin. USA:n presidentti Donald Trump on jälleen herättänyt keskustelua kiistanalaisilla kommenteillaan. Hän kyseenalaisti Ukrainan presidentti Volodymyr Zelenskyyn halukkuuden rauhansopimukseen Venäjän kanssa ja jopa kehotti Zelenskyä harkitsemaan eroamista, jos se auttaisi konfliktin ratkaisemisessa. Nämä kommentit saattavat vaikuttaa geopoliittisiin jännitteisiin ja Ukrainan sisäiseen poliittiseen tilanteeseen."
+    },
+    {
+      "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
+      "source_url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+      "source_name": "France 24 — Europe",
+      "summary": "Russian ​forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. On the sidelines of the G20 summit in Florida, US President Donald Trump encouraged Ukraine's leader, Volodymyr Zelensky, to step aside if it would help end the war with Russia. Follow our liveblog for the latest updates.",
+      "event_key": "ukraine-missile-strike-trump-pressure",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "Kyiviin kohdistunut suuri ohjusisku yhdistettynä Trumpin linjauksiin kertoo, että sodan sotilaallinen ja diplomaattinen paine samanaikaisesti kovenee.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-16.html",
+      "speech": "Samanaikaisesti Venäjän suorittama ohjusisku Kiovaan eilen illalla johti seitsemän henkilön kuolemaan ja useisiin loukkaantumisiin. Isku tapahtui G20-kokouksen yhteydessä, jossa Trump myös esitti mielipiteitään Zelenskyyn eroamisesta. Nämä tapahtumat osoittavat, että sekä sotilaallinen että diplomaattinen paine konfliktin ratkaisemiseksi on kasvamassa."
+    },
+    {
+      "title": "Zelensky says he is ready to step down if Russia ends the war",
+      "source_url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
+      "source_name": "France 24 — Europe",
+      "summary": "Ukraine's President Volodymyr ​Zelensky in an exclusive interview with Reuters on Tuesday said that ​he would be willing to step aside and forgo future ​elections ‌if Russia ⁠agrees to stop its war. Zelensky also ⁠rejected Russian President Vladimir Putin's claims that the ​Ukrainian government is illegitimate, describing them as a pretext for Moscow to prolong the conflict.",
+      "event_key": "zelensky-ready-to-step-down",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "Zelenskyin valmis olo luopua vallasta rauhan ehtona voi muuttaa neuvotteluasetelmia ja on merkittävä signaali siitä, millaista painetta Ukrainaan nyt kohdistuu.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-16.html",
+      "speech": "Ukrainan presidentti Zelensky on nyt julkisesti ilmoittanut olevansa valmis eroamaan, jos se johtaisi Venäjän vetäytymiseen ja sodan päättymiseen. Tämä voi olla merkittävä askel neuvotteluissa, sillä se viestii valmiudesta tehdä poliittisia uhrauksia konfliktin ratkaisemiseksi. Zelenskyn lausunto voi muuttaa neuvotteluiden dynamiikkaa ja tuo uuden ulottuvuuden nykyisiin jännitteisiin."
+    }
+  ],
+  "input_hash": "f9239b973467f091a4f6352bf2aae4a9a2de9ffa7bb091689dbfd6e0b231cc81"
+}
