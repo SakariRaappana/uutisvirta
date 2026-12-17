@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-17",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään käsiteltiin monipuolisesti aiheita luonnonsuojelusta ja metsästykseen liittyvistä trendeistä. Jollakin tasolla puhuttaa myös maanvaihtohanke Coloradossa sekä amerikkalaisen metsästyksen mahdollinen muutos eurooppalaisen mallin suuntaan.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Colorado Parks and Wildlife on huolissaan liittovaltion maavaihdosta, joka yksityistäisi osan Coloradon parhaista julkisista metsästysmaista. Vaihto voisi heikentää pääsyä alueille ja lisätä ruuhkaa. <a href=\"https://www.outdoorlife.com/conservation/colorado-land-swap-blm-parcel/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Arvostettu metsästys- ja luonnonsuojelulehden toimittaja Andrew McKean tutkii Skotlannin alkuperäisten punahirvien leikkaamiseen liittyviä hallituksen toimia ja pohtii, viekö Yhdysvaltain metsästys kehitys Eurooppalaiseen suuntaan. <a href=\"https://www.outdoorlife.com/conservation/will-european-hunting-model-take-over-america/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Vaikka kojootin hyökkäykset ihmisiin ovat harvinaisia, neovat arvaamattomia ja voivat toisinaan osoittaa aggressiivisuutta ihmisiä kohtaan. <a href=\"https://www.outdoorlife.com/survival/do-coyotes-ever-attack-humans/\">Lue lisää</a></p>\n</li>\n<li>\n<p>PEAX Equipment ja Rokslide esittelevät uuden STATIC-malliston, johon kuuluvat untuvatakki ja housut, jotka on suunniteltu erityisesti passiiviseen käyttöön kuten passipaikalla tai leirissä ollessa. <a href=\"https://www.rokslide.com/peax-static-down-jacket-and-pants-review/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 4,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1688,
+  "output_tokens": 416,
+  "sources": [
+    {
+      "title": "A Controversial Federal Land Swap Would Privatize Some of Colorado’s Best Public Hunting",
+      "url": "https://www.outdoorlife.com/conservation/colorado-land-swap-blm-parcel/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Will Hunting in America Turn into the European Model?",
+      "url": "https://www.outdoorlife.com/conservation/will-european-hunting-model-take-over-america/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "They Named the Mountain After Me Because of This One Epic Dall Sheep Hunt",
+      "url": "https://www.outdoorlife.com/hunting/they-named-the-mountain-after-me-because-of-this-one-epic-dall-sheep-hunt/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Do Coyotes Ever Attack Humans? Here’s What Outdoorsmen Need to Know",
+      "url": "https://www.outdoorlife.com/survival/do-coyotes-ever-attack-humans/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Has Forward-Facing Sonar Doomed Deepwater Crappie Schools?",
+      "url": "https://www.outdoorlife.com/fishing/has-forward-facing-sonar-doomed-deepwater-crappie-schools/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "PEAX STATIC Down Jacket and Pants Review",
+      "url": "https://www.rokslide.com/peax-static-down-jacket-and-pants-review/",
+      "source_name": "Rokslide"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}

@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-17",
+  "transcript": "Hyvää huomenta! Aloitamme aamukatsauksen Euroopan pankkiviranomaisen tuoreella raportilla, joka arvioi ympäristö- ja sosiaalitekijöiden vaikutusta pankkien luottoriskeihin. Raportti osoittaa, että näillä tekijöillä on merkittävä vaikutus pankkien sisäisiin luottoluokituksiin ja mahdollisesti myös oletusriskien ennusteisiin. Sen sijaan konsistentteja vaikutuksia eri riskitekijöiden ja omaisuusluokkien välillä ei vielä ole todettu riittävästi, jotta tähän yhdistettäisiin erityisiä pääomavaatimuksia. Tämänhetkinen päätös tarkoittaa, että pankit voivat joustavasti sopeutua muuttuviin sääntelyvaatimuksiin, mikä tarjoaa myös suomalaisille finanssialan toimijoille mahdollisuuden kehittää riskienhallintaansa ajan tasalla säilytetyssä ympäristössä. Tämä voi myös vaikuttaa keskusteluihin asiakkaiden riskimallin arkkitehtuurissa.\n\nSeuraamme kehitystä tarkasti, sillä mahdolliset uudet pääomavaatimukset saattavat tulla ajankohtaisiksi tulevaisuudessa. Euroopan pankkiviranomainen antaa lisää tietoa asiasta raportissaan.\n\nToinen merkittävä uutinen Euroopasta on Espanjan taloustieteilijä Pablo Hernández de Cosin nimittäminen Euroopan keskuspankin (EKP) uudeksi pääjohtajaksi, kun Christine Lagarde jättää tehtävänsä helmikuussa. De Cos tunnetaan suhtautumisestaan löysään rahapolitiikkaan ja mataliin korkoihin, mikä saattaa heijastua euroalueen talouspolitiikan linjauksiin. Tämä puolestaan voi vaikuttaa Suomen lainaehtoihin ja inflaatio-odotuksiin. Odotamme mielenkiinnolla, miten hänen aikansa EKP:n johdossa mahdollisesti muuttaa talouspolitiikan suuntaa Suomessa ja muualla Euroopassa. Deutsche Welle raportoi nimityksestä.\n\nSitten Euroopan energiamarkkinoille, joissa suurta huolta herättää toimitusvarmuuden turvaaminen meneillään olevan energiasiirtymän aikana. Euroopan unionin haasteena on tasapainottaa dekarbonisaatio ja energian toimitusvarmuus siten, ettei menetetä kilpailukykyä. Tämä voi vaikuttaa sähköntuotannon ja teollisuuden ehtojen säätelyyn tulevina vuosina. Juuri nyt on kriittisen tärkeää seurata, miten EU käsittelee energiakriisin aikaansaamia haasteita ja suunnittelee tulevia investointeja energia-alan infrastruktuuriin. Politico Europe käsittelee aihetta.\n\nLopuksi tarkastelemme Euroopan lääkintälaitteiden ja bioteknologian sääntelyä. Belgian terveysministeri Frank Vandenbroucke on vaatinut EU-ministereille, että bioteknologian suojelua jatketaan, mutta vain, jos se oikeasti edistää uusia innovaatioita. Hän varoittaa myös heikentämästä lääkintälaitteiden sääntelyä keskusteluissa Euroopan parlamentin kanssa. Tällä voi olla suoria vaikutuksia innovaatioiden edistämiseen, markkinoille pääsyyn sekä terveysalan kilpailukykyyn koko Euroopassa. Nämä keskustelut ovat keskeisiä alan toimijoille, jotka seuraavat tarkasti innovaatiokentän ja kilpailuedellytysten muotoutumista EU:n sisällä. Lisää aiheesta kirjoittaa EURACTIV.",
+  "topics": [
+    {
+      "title": "The EBA finds evidence that environmental and social factors affect credit risk, but supports using supervisory tools rather than introducing specific capital requirements at this stage",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-evidence-environmental-and-social-factors-affect-credit-risk-supports-using-supervisory",
+      "source_name": "European Banking Authority",
+      "summary": "The European Banking Authority (EBA) today published a report assessing the impact of environmental and social factors on banks’ credit risk. The analysis finds that these factors are most clearly associated with banks' internal credit ratings, with some evidence of effects on estimated probabilities of default (PDs) and limited and less consistent evidence on realised defaults. Since the evidence does not establish consistent risk differentials across risk factors and asset classes, the EBA doe",
+      "event_key": "eba-esg-credit-risk-report",
+      "score": 82,
+      "relevance": 4,
+      "why_relevant": "EBA:n kannanotto vaikuttaa siihen, miten asiakkaiden luottoriskimalleissa huomioidaan ympäristö- ja sosiaalitekijät ilman uutta pääomavaatimusta, joten se ohjaa suoraan finanssiasiakkaiden riskimallinnuksen ja sääntelydialogin arkkitehtuuria.",
+      "stream": "datascience-konsultointi",
+      "digest": "datascience-konsultointi/2026-12-17.html",
+      "speech": "Hyvää huomenta! Aloitamme aamukatsauksen Euroopan pankkiviranomaisen tuoreella raportilla, joka arvioi ympäristö- ja sosiaalitekijöiden vaikutusta pankkien luottoriskeihin. Raportti osoittaa, että näillä tekijöillä on merkittävä vaikutus pankkien sisäisiin luottoluokituksiin ja mahdollisesti myös oletusriskien ennusteisiin. Sen sijaan konsistentteja vaikutuksia eri riskitekijöiden ja omaisuusluokkien välillä ei vielä ole todettu riittävästi, jotta tähän yhdistettäisiin erityisiä pääomavaatimuksia. Tämänhetkinen päätös tarkoittaa, että pankit voivat joustavasti sopeutua muuttuviin sääntelyvaatimuksiin, mikä tarjoaa myös suomalaisille finanssialan toimijoille mahdollisuuden kehittää riskienhallintaansa ajan tasalla säilytetyssä ympäristössä. Tämä voi myös vaikuttaa keskusteluihin asiakkaiden riskimallin arkkitehtuurissa.\n\nSeuraamme kehitystä tarkasti, sillä mahdolliset uudet pääomavaatimukset saattavat tulla ajankohtaisiksi tulevaisuudessa. Euroopan pankkiviranomainen antaa lisää tietoa asiasta raportissaan."
+    },
+    {
+      "title": "EU appoints de Cos new head of European Central Bank",
+      "source_url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle",
+      "summary": "Spanish economist Pablo Hernandez de Cos will replace the departing Christine Lagarde as ECB president in February. De Cos is considered an advocate of a relatively loose monetary policy with lower interest rates.",
+      "event_key": "ecb-president-de-cos",
+      "score": 88,
+      "relevance": 5,
+      "why_relevant": "EKP:n uuden pääjohtajan valinta voi muuttaa euroalueen korko- ja inflaatiolinjaa, mikä heijastuu suoraan lainaehtoihin, sijoituksiin ja talousnäkymään Suomessa.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-17.html",
+      "speech": "Toinen merkittävä uutinen Euroopasta on Espanjan taloustieteilijä Pablo Hernández de Cosin nimittäminen Euroopan keskuspankin (EKP) uudeksi pääjohtajaksi, kun Christine Lagarde jättää tehtävänsä helmikuussa. De Cos tunnetaan suhtautumisestaan löysään rahapolitiikkaan ja mataliin korkoihin, mikä saattaa heijastua euroalueen talouspolitiikan linjauksiin. Tämä puolestaan voi vaikuttaa Suomen lainaehtoihin ja inflaatio-odotuksiin. Odotamme mielenkiinnolla, miten hänen aikansa EKP:n johdossa mahdollisesti muuttaa talouspolitiikan suuntaa Suomessa ja muualla Euroopassa. Deutsche Welle raportoi nimityksestä."
+    },
+    {
+      "title": "Security of supply challenges Europe’s energy transition",
+      "source_url": "https://www.politico.eu/sponsored-content/security-of-supply-challenges-europes-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source_name": "Politico Europe",
+      "summary": "Europe's energy system is undergoing a transformation at a decisive moment. Naturgy advocates for an energy transition that advances decarbonization without compromising competitiveness or security of supply.",
+      "event_key": "europe-energy-transition-supply-security",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "Euroopan energiasiirtymän ja toimitusvarmuuden ristiriita vaikuttaa suoraan siihen, miten EU säätää sähköntuotannon, verkkojen ja teollisuuden kilpailukyvyn ehtoja lähivuosina.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-17.html",
+      "speech": "Sitten Euroopan energiamarkkinoille, joissa suurta huolta herättää toimitusvarmuuden turvaaminen meneillään olevan energiasiirtymän aikana. Euroopan unionin haasteena on tasapainottaa dekarbonisaatio ja energian toimitusvarmuus siten, ettei menetetä kilpailukykyä. Tämä voi vaikuttaa sähköntuotannon ja teollisuuden ehtojen säätelyyn tulevina vuosina. Juuri nyt on kriittisen tärkeää seurata, miten EU käsittelee energiakriisin aikaansaamia haasteita ja suunnittelee tulevia investointeja energia-alan infrastruktuuriin. Politico Europe käsittelee aihetta."
+    },
+    {
+      "title": "Belgium backs extra year of biotech protection, warns against weakening of device rules [Partner Content]",
+      "source_url": "https://www.rapporteur.com/news/belgium-backs-extra-year-of-biotech-protection-warns-against-weakening-of-device-rules/",
+      "source_name": "EURACTIV",
+      "summary": "Health Minister Frank Vandenbroucke told EU ministers that a 12-month SPC extension must reward \"genuine innovation\" and not enable evergreening; on medical devices, Belgium sees \"no room for further weakening\" in talks with Parliament",
+      "event_key": "eu-spc-extension-medical-device-rules",
+      "score": 0,
+      "relevance": 4,
+      "why_relevant": "EU:ssa ratkotaan nyt lääkepatenttien pidennyksiä ja laitesääntelyn kiristystä tavalla, joka vaikuttaa suoraan innovaatiokannusteisiin, markkinoilletuloon ja terveysalan kilpailukykyyn.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-17.html",
+      "speech": "Lopuksi tarkastelemme Euroopan lääkintälaitteiden ja bioteknologian sääntelyä. Belgian terveysministeri Frank Vandenbroucke on vaatinut EU-ministereille, että bioteknologian suojelua jatketaan, mutta vain, jos se oikeasti edistää uusia innovaatioita. Hän varoittaa myös heikentämästä lääkintälaitteiden sääntelyä keskusteluissa Euroopan parlamentin kanssa. Tällä voi olla suoria vaikutuksia innovaatioiden edistämiseen, markkinoille pääsyyn sekä terveysalan kilpailukykyyn koko Euroopassa. Nämä keskustelut ovat keskeisiä alan toimijoille, jotka seuraavat tarkasti innovaatiokentän ja kilpailuedellytysten muotoutumista EU:n sisällä. Lisää aiheesta kirjoittaa EURACTIV."
+    }
+  ],
+  "input_hash": "3aeadb2e022ccb0e0813ffc9fa862f8b2d070ac076855bf254dbfec528fef5d2"
+}

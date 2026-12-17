@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-17",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Euroopan pankkiviranomainen EBA on tunnistanut ympäristö- ja sosiaalitekijöiden vaikutukset luottoriskeihin mutta suosittelee valvontakeinojen käyttöä erillisten pääomavaatimusten sijasta. EDPB on hyväksynyt Ranskan tietosuojaviranomaisen GDPR-prosessointisertifikaation Euroopan tietosuojaleimaksi. Lisäksi 19 kolmannen osapuolen ICT-palveluntarjoajaa on nimetty kriittisiksi toimijoiksi DORA-prosessissa.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>Ympäristö- ja sosiaalitekijät vaikuttavat luottoriskeihin, mutta erillisiä pääomavaatimuksia ei toistaiseksi esitetä</h3>\n<p>Euroopan pankkiviranomainen (EBA) on julkaissut raportin, jonka mukaan ympäristö- ja sosiaalitekijöillä on vaikutusta luottoriskeihin. Raportissa todetaan, että tällä hetkellä olisi tarkoituksenmukaisempaa hyödyntää valvontatyökaluja sen sijasta, että otettaisiin käyttöön erityisiä pääomavaatimuksia näiden tekijöiden osalta. EBA keskittyy siten valvontakeinoihin ja sääntelyllisiin toimenpiteisiin varmistaakseen, että pankit huomioivat ympäristö- ja sosiaaliriskit strategiassaan ja riskienhallinnassaan. Tämä lähestymistapa antaa mahdollisuuden joustavaan sopeutumiseen jatkuvasti muuttuvassa sääntely-ympäristössä. Uudet pääomavaatimukset voivat muodostua ajankohtaisiksi vasta myöhemmin, kun valvontatyökalujen tehokkuutta on arvioitu. <strong><a href=\"https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-evidence-environmental-and-social-factors-affect-credit-risk-supports-using-supervisory\">Lue alkuperäinen →</a></strong></p>\n<h3>EDPB hyväksyy Ranskan GDPR-prosessointisertifikaation Euroopan tietosuojaleimaksi</h3>\n<p>Euroopan tietosuojaneuvosto (EDPB) on antanut positiivisen lausunnon Ranskan tietosuojaviranomaisen ehdottamalle GDPR-prosessointisertifikaatiolle, joka toimii nyt Euroopan tietosuojaleimana. Tällä sertifikaatilla pyritään yhdenmukaistamaan henkilötietojen käsittelyyn liittyviä standardeja EU:n laajuisesti ja tarjota selkeät ohjeet yrityksille tietosuojan alalla. Lisäksi EDPB:ssä keskusteltiin GDPR:n artiklan 10 soveltamisesta rikkomuksista tehtävään henkilötietojen käsittelyyn. Tämä päätös on askel kohti parempaa tietosuojan hallintaa ja sertifioinnin avulla pyritään lisäämään luottamusta tietosuojakäytäntöihin. <strong><a href=\"https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en\">Lue alkuperäinen →</a></strong></p>\n<h3>19 ICT-palveluntarjoajaa nimetty kriittisiksi DORA-prosessissa</h3>\n<p>Euroopan pankkiviranomainen (EBA), Euroopan vakuutus- ja työeläkeviranomainen (EIOPA) ja Euroopan arvopaperimarkkinaviranomainen (ESMA) ovat nimenneet 19 kolmannen osapuolen ICT-palveluntarjoajaa kriittisiksi toimijoiksi DORA-prosessissa. Tämä nimitys on osa EU:n pyrkimystä vahvistaa digitaalisesti kriittisten infrastruktuurien riskienhallintaa ja varmistaa, että finanssisektori pystyy tehokkaasti hallitsemaan ja testaamaan ulkoisia ICT-riskejä. Kriittisten palveluntarjoajien nimeäminen mahdollistaa kohdennetumman valvonnan ja vaatimusten asettamisen, mikä osaltaan lisää finanssisektorin toimitusketjun turvaa ja vakautta. <strong><a href=\"https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Modernisaatioprojektit yritysten IT-infrastruktuurissa ovat muuttuneet, sillä pilvipalvelut eivät enää ole ykkösvalinta kaikkiin työkuormiin. Tänä päivänä IT-johtajat etsivät vaihtoehtoja, joilla voidaan täyttää uudet ja monimuotoiset tarpeet. <a href=\"https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/\">Lue lisää</a></li>\n<li>Tietoturvan hyödyntäminen kilpailuetuna tekoälyn aikakaudella korostuu, kun yritykset laajentavat tekoälyn käyttöään arvon tuottamiseen datasta. Oikeat tietoturvakäytännöt voivat parantaa analytiikan ja mallien tehokkuutta. <a href=\"https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 5,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 3158,
+  "output_tokens": 1170,
+  "sources": [
+    {
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "The EBA finds evidence that environmental and social factors affect credit risk, but supports using supervisory tools rather than introducing specific capital requirements at this stage",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-evidence-environmental-and-social-factors-affect-credit-risk-supports-using-supervisory",
+      "source_name": "European Banking Authority"
+    },
+    {
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+      "url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
+      "source_name": "European Data Protection Board"
+    },
+    {
+      "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+      "source_name": "European Banking Authority"
+    },
+    {
+      "title": "Introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "source_name": "MIT Technology Review — AI"
+    }
+  ],
+  "homepage_candidates": [
+    {
+      "title": "The EBA finds evidence that environmental and social factors affect credit risk, but supports using supervisory tools rather than introducing specific capital requirements at this stage",
+      "source_name": "European Banking Authority",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-evidence-environmental-and-social-factors-affect-credit-risk-supports-using-supervisory",
+      "published_at": "2026-12-17T09:00:00+00:00",
+      "summary": "The European Banking Authority (EBA) today published a report assessing the impact of environmental and social factors on banks’ credit risk. The analysis finds that these factors are most clearly associated with banks' internal credit ratings, with some evidence of effects on estimated probabilitie",
+      "why_relevant": "EBA:n kannanotto vaikuttaa siihen, miten asiakkaiden luottoriskimalleissa huomioidaan ympäristö- ja sosiaalitekijät ilman uutta pääomavaatimusta, joten se ohjaa suoraan finanssiasiakkaiden riskimallinnuksen ja sääntelydialogin arkkitehtuuria.",
+      "homepage_eligible": true,
+      "homepage_score": 82,
+      "keep_days": 4,
+      "personal_relevance": 3,
+      "strategic_importance": 4,
+      "actionability": 4,
+      "novelty": 4,
+      "event_key": "eba-esg-credit-risk-report",
+      "category": "tärkea"
+    },
+    {
+      "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+      "source_name": "European Data Protection Board",
+      "source_url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
+      "published_at": "2026-12-16T12:00:00+00:00",
+      "summary": "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA). Art. 64(2) GDPR provides that any DPA can ask the Board to issue an opinion on matters of general applic",
+      "why_relevant": "EDPB:n Art. 10 -lausunto ja sertifiointikriteerien hyväksyntä vaikuttavat suoraan siihen, miten rikosepäilyihin liittyvää henkilötietoa voidaan käsitellä ja millä EU-tason sertifiointikehyksellä prosessoreita voidaan arvioida.",
+      "homepage_eligible": true,
+      "homepage_score": 88,
+      "keep_days": 5,
+      "personal_relevance": 4,
+      "strategic_importance": 5,
+      "actionability": 4,
+      "novelty": 5,
+      "event_key": "edpb-art10-criminal-offences-opinion",
+      "category": "tärkea"
+    },
+    {
+      "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+      "source_name": "European Banking Authority",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+      "published_at": "2026-12-16T10:00:00+00:00",
+      "summary": "The three European Supervisory Authorities (ESAs) today published their annual list of critical ICT third-party service providers (CTPPs) as required by the Digital Operational Resilience Act (DORA).",
+      "why_relevant": "DORA:n kriittisten ICT-palveluntarjoajien lista vaikuttaa suoraan siihen, millaisia valvonta- ja riskivaatimuksia finanssiasiakkaiden pilvi- ja alustatoimittajiin kohdistuu, mikä on olennaista palveluarkkitehtuurin ja sopimusrakenteen kannalta.",
+      "homepage_eligible": true,
+      "homepage_score": 91,
+      "keep_days": 5,
+      "personal_relevance": 4,
+      "strategic_importance": 5,
+      "actionability": 5,
+      "novelty": 4,
+      "event_key": "dora-critical-ict-third-party-providers-2026",
+      "category": "tärkea"
+    }
+  ],
+  "briefing_items": [
+    {
+      "title": "The EBA finds evidence that environmental and social factors affect credit risk, but supports using supervisory tools rather than introducing specific capital requirements at this stage",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-evidence-environmental-and-social-factors-affect-credit-risk-supports-using-supervisory",
+      "source_name": "European Banking Authority",
+      "summary": "The European Banking Authority (EBA) today published a report assessing the impact of environmental and social factors on banks’ credit risk. The analysis finds that these factors are most clearly associated with banks' internal credit ratings, with some evidence of effects on estimated probabilities of default (PDs) and limited and less consistent evidence on realised defaults. Since the evidence does not establish consistent risk differentials across risk factors and asset classes, the EBA doe",
+      "event_key": "eba-esg-credit-risk-report",
+      "score": 82,
+      "relevance": 4,
+      "why_relevant": "EBA:n kannanotto vaikuttaa siihen, miten asiakkaiden luottoriskimalleissa huomioidaan ympäristö- ja sosiaalitekijät ilman uutta pääomavaatimusta, joten se ohjaa suoraan finanssiasiakkaiden riskimallinnuksen ja sääntelydialogin arkkitehtuuria."
+    },
+    {
+      "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+      "source_url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
+      "source_name": "European Data Protection Board",
+      "summary": "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA). Art. 64(2) GDPR provides that any DPA can ask the Board to issue an opinion on matters of general application or producing effects in more than one Member State.The Opinion addresses scenarios in which data controllers or processors handle personal data related to behaviours that could constitute a crim",
+      "event_key": "edpb-art10-criminal-offences-opinion",
+      "score": 88,
+      "relevance": 5,
+      "why_relevant": "EDPB:n Art. 10 -lausunto ja sertifiointikriteerien hyväksyntä vaikuttavat suoraan siihen, miten rikosepäilyihin liittyvää henkilötietoa voidaan käsitellä ja millä EU-tason sertifiointikehyksellä prosessoreita voidaan arvioida."
+    },
+    {
+      "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+      "source_name": "European Banking Authority",
+      "summary": "The three European Supervisory Authorities (ESAs) today published their annual list of critical ICT third-party service providers (CTPPs) as required by the Digital Operational Resilience Act (DORA).",
+      "event_key": "dora-critical-ict-third-party-providers-2026",
+      "score": 91,
+      "relevance": 5,
+      "why_relevant": "DORA:n kriittisten ICT-palveluntarjoajien lista vaikuttaa suoraan siihen, millaisia valvonta- ja riskivaatimuksia finanssiasiakkaiden pilvi- ja alustatoimittajiin kohdistuu, mikä on olennaista palveluarkkitehtuurin ja sopimusrakenteen kannalta."
+    }
+  ]
+}

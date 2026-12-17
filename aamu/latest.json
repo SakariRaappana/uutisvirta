@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-16",
-  "transcript": "Euroopan tietosuojaneuvosto eli EDPB on antanut lausunnon GDPR:n artiklasta 10, jossa käsitellään rikosasioihin liittyvien henkilötietojen prosessointia. Lausuntoon pyysi käsittelyä Ruotsin tietosuojaviranomainen. Tämä päätös selkiyttää henkilötietolakia ja yhtenäistää EU:n jäsenmaiden käytäntöjä. Lisäksi EDPB on hyväksynyt Ranskan tietosuojaviranomaisen luomat GDPR-sertifiointikriteerit. Tämä voi kiinnostaa erityisesti yrityksiä, jotka haluavat varmistaa tietosuojakäytäntöjensä vastaavuuden EU:n standardien kanssa. Näin yritykset voivat paremmin hallita rikosaiheisiin liittyviä henkilötietoja ja varmistaa yhteensopivuuden näiden uusien suositusten kanssa. Tieto perustuu Euroopan tietosuojaneuvoston tiedotteeseen.\n\nEuroopan pankkiviranomainen (EBA), Euroopan vakuutus- ja lisäeläkeviranomainen (EIOPA) ja Euroopan arvopaperimarkkinaviranomainen (ESMA) ovat julkaisseet vuotuisen luettelon kriittisistä ICT-kolmannen osapuolen palveluntarjoajista DORA:n (Digital Operational Resilience Act) mukaisesti. Tämä nimitys on erityisen relevantti finanssialan toimijoille, sillä se auttaa ymmärtämään ja vähentämään riskejä, jotka liittyvät näiden kolmannen osapuolen palveluntarjoajien käyttöön. Luettelon avulla yritykset voivat paremmin arvioida toimitusketjujensa turvallisuutta ja operatiivista resilienssiä. Tämä ilmoitus tukee paremmin riskienhallinnan ja hankintamallien suunnittelua finanssisektorilla. Tarkempia tietoja löytyy Euroopan pankkiviranomaisen tiedotteesta.\n\nMicrosoft Foundry on tuonut uuden tavan hallita prompt-agenttien jatkuvaa integraatiota ja toimitusta eli CI/CD-prosesseja. GitHub Actions -toiminnallisuuden hyödyntäminen mahdollistaa ohjelmistoversioiden tehokkaan testauksen ja käyttöönoton. Ratkaisu on erityisen hyödyllinen organisaatioille, jotka haluavat parantaa kehitysnopeuttaan ja ohjelmistopäivitysten laatua automatisoinnin avulla. Tämä prosessi voi vaikuttaa yritysten päätöksiin siitä, miten ne hallitsevat ja toteuttavat agenttiteknologioita sekä niihin liittyviä kehitysprosesseja. Lisätietoja on saatavilla Microsoft Foundryn blogista.\n\nRanskan presidentti Emmanuel Macron on ilmoittanut, että ensimmäinen Freya-ohjuksen torjuntatestit aloitetaan vuonna 2027. Freya on osa eurooppalais-ukrainalaista yhteistyötä, joka pyrkii vahvistamaan Ukrainan ilmapuolustusta Venäjän hyökkäysten varalta. Tämä hanke osoittaa Euroopan maiden sitoutumista puolustusyhteistyön ja teknologisen osaamisen kehittämiseen. Hanke kiinnostaa varsinkin niitä, jotka seuraavat Euroopan puolustuksen ja Ukrainan turvallisuustilanteen kehitystä. Lisää tietoa löytyy France 24:n raportista.",
+  "date": "2026-12-17",
+  "transcript": "Hyvää huomenta! Aloitamme aamukatsauksen Euroopan pankkiviranomaisen tuoreella raportilla, joka arvioi ympäristö- ja sosiaalitekijöiden vaikutusta pankkien luottoriskeihin. Raportti osoittaa, että näillä tekijöillä on merkittävä vaikutus pankkien sisäisiin luottoluokituksiin ja mahdollisesti myös oletusriskien ennusteisiin. Sen sijaan konsistentteja vaikutuksia eri riskitekijöiden ja omaisuusluokkien välillä ei vielä ole todettu riittävästi, jotta tähän yhdistettäisiin erityisiä pääomavaatimuksia. Tämänhetkinen päätös tarkoittaa, että pankit voivat joustavasti sopeutua muuttuviin sääntelyvaatimuksiin, mikä tarjoaa myös suomalaisille finanssialan toimijoille mahdollisuuden kehittää riskienhallintaansa ajan tasalla säilytetyssä ympäristössä. Tämä voi myös vaikuttaa keskusteluihin asiakkaiden riskimallin arkkitehtuurissa.\n\nSeuraamme kehitystä tarkasti, sillä mahdolliset uudet pääomavaatimukset saattavat tulla ajankohtaisiksi tulevaisuudessa. Euroopan pankkiviranomainen antaa lisää tietoa asiasta raportissaan.\n\nToinen merkittävä uutinen Euroopasta on Espanjan taloustieteilijä Pablo Hernández de Cosin nimittäminen Euroopan keskuspankin (EKP) uudeksi pääjohtajaksi, kun Christine Lagarde jättää tehtävänsä helmikuussa. De Cos tunnetaan suhtautumisestaan löysään rahapolitiikkaan ja mataliin korkoihin, mikä saattaa heijastua euroalueen talouspolitiikan linjauksiin. Tämä puolestaan voi vaikuttaa Suomen lainaehtoihin ja inflaatio-odotuksiin. Odotamme mielenkiinnolla, miten hänen aikansa EKP:n johdossa mahdollisesti muuttaa talouspolitiikan suuntaa Suomessa ja muualla Euroopassa. Deutsche Welle raportoi nimityksestä.\n\nSitten Euroopan energiamarkkinoille, joissa suurta huolta herättää toimitusvarmuuden turvaaminen meneillään olevan energiasiirtymän aikana. Euroopan unionin haasteena on tasapainottaa dekarbonisaatio ja energian toimitusvarmuus siten, ettei menetetä kilpailukykyä. Tämä voi vaikuttaa sähköntuotannon ja teollisuuden ehtojen säätelyyn tulevina vuosina. Juuri nyt on kriittisen tärkeää seurata, miten EU käsittelee energiakriisin aikaansaamia haasteita ja suunnittelee tulevia investointeja energia-alan infrastruktuuriin. Politico Europe käsittelee aihetta.\n\nLopuksi tarkastelemme Euroopan lääkintälaitteiden ja bioteknologian sääntelyä. Belgian terveysministeri Frank Vandenbroucke on vaatinut EU-ministereille, että bioteknologian suojelua jatketaan, mutta vain, jos se oikeasti edistää uusia innovaatioita. Hän varoittaa myös heikentämästä lääkintälaitteiden sääntelyä keskusteluissa Euroopan parlamentin kanssa. Tällä voi olla suoria vaikutuksia innovaatioiden edistämiseen, markkinoille pääsyyn sekä terveysalan kilpailukykyyn koko Euroopassa. Nämä keskustelut ovat keskeisiä alan toimijoille, jotka seuraavat tarkasti innovaatiokentän ja kilpailuedellytysten muotoutumista EU:n sisällä. Lisää aiheesta kirjoittaa EURACTIV.",
   "topics": [
     {
-      "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
-      "source_url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en",
-      "source_name": "European Data Protection Board",
-      "summary": "Brussels, 16 December – During its latest plenary, the EDPB has adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the Swedish Data Protection Authority (DPA). Art. 64(2) GDPR provides that any DPA can ask the Board to issue an opinion on matters of general application or producing effects in more than one Member State.The Opinion addresses scenarios in which data controllers or processors handle personal data related to behaviours that could constitute a crim",
-      "event_key": "edpb-art10-gdpr-opinion-criminal-data",
+      "title": "The EBA finds evidence that environmental and social factors affect credit risk, but supports using supervisory tools rather than introducing specific capital requirements at this stage",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-finds-evidence-environmental-and-social-factors-affect-credit-risk-supports-using-supervisory",
+      "source_name": "European Banking Authority",
+      "summary": "The European Banking Authority (EBA) today published a report assessing the impact of environmental and social factors on banks’ credit risk. The analysis finds that these factors are most clearly associated with banks' internal credit ratings, with some evidence of effects on estimated probabilities of default (PDs) and limited and less consistent evidence on realised defaults. Since the evidence does not establish consistent risk differentials across risk factors and asset classes, the EBA doe",
+      "event_key": "eba-esg-credit-risk-report",
+      "score": 82,
+      "relevance": 4,
+      "why_relevant": "EBA:n kannanotto vaikuttaa siihen, miten asiakkaiden luottoriskimalleissa huomioidaan ympäristö- ja sosiaalitekijät ilman uutta pääomavaatimusta, joten se ohjaa suoraan finanssiasiakkaiden riskimallinnuksen ja sääntelydialogin arkkitehtuuria.",
+      "stream": "datascience-konsultointi",
+      "digest": "datascience-konsultointi/2026-12-17.html",
+      "speech": "Hyvää huomenta! Aloitamme aamukatsauksen Euroopan pankkiviranomaisen tuoreella raportilla, joka arvioi ympäristö- ja sosiaalitekijöiden vaikutusta pankkien luottoriskeihin. Raportti osoittaa, että näillä tekijöillä on merkittävä vaikutus pankkien sisäisiin luottoluokituksiin ja mahdollisesti myös oletusriskien ennusteisiin. Sen sijaan konsistentteja vaikutuksia eri riskitekijöiden ja omaisuusluokkien välillä ei vielä ole todettu riittävästi, jotta tähän yhdistettäisiin erityisiä pääomavaatimuksia. Tämänhetkinen päätös tarkoittaa, että pankit voivat joustavasti sopeutua muuttuviin sääntelyvaatimuksiin, mikä tarjoaa myös suomalaisille finanssialan toimijoille mahdollisuuden kehittää riskienhallintaansa ajan tasalla säilytetyssä ympäristössä. Tämä voi myös vaikuttaa keskusteluihin asiakkaiden riskimallin arkkitehtuurissa.\n\nSeuraamme kehitystä tarkasti, sillä mahdolliset uudet pääomavaatimukset saattavat tulla ajankohtaisiksi tulevaisuudessa. Euroopan pankkiviranomainen antaa lisää tietoa asiasta raportissaan."
+    },
+    {
+      "title": "EU appoints de Cos new head of European Central Bank",
+      "source_url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle",
+      "summary": "Spanish economist Pablo Hernandez de Cos will replace the departing Christine Lagarde as ECB president in February. De Cos is considered an advocate of a relatively loose monetary policy with lower interest rates.",
+      "event_key": "ecb-president-de-cos",
       "score": 88,
       "relevance": 5,
-      "why_relevant": "EDPB:n Art. 10 -lausunto vaikuttaa suoraan siihen, miten rikosepäilyihin liittyvää henkilötietoa voidaan käsitellä, joten se muuttaa asiakkaiden data- ja compliance-ratkaisujen suunnittelua EU:ssa.",
-      "stream": "datascience-konsultointi",
-      "digest": "datascience-konsultointi/2026-12-16.html",
-      "speech": "Euroopan tietosuojaneuvosto eli EDPB on antanut lausunnon GDPR:n artiklasta 10, jossa käsitellään rikosasioihin liittyvien henkilötietojen prosessointia. Lausuntoon pyysi käsittelyä Ruotsin tietosuojaviranomainen. Tämä päätös selkiyttää henkilötietolakia ja yhtenäistää EU:n jäsenmaiden käytäntöjä. Lisäksi EDPB on hyväksynyt Ranskan tietosuojaviranomaisen luomat GDPR-sertifiointikriteerit. Tämä voi kiinnostaa erityisesti yrityksiä, jotka haluavat varmistaa tietosuojakäytäntöjensä vastaavuuden EU:n standardien kanssa. Näin yritykset voivat paremmin hallita rikosaiheisiin liittyviä henkilötietoja ja varmistaa yhteensopivuuden näiden uusien suositusten kanssa. Tieto perustuu Euroopan tietosuojaneuvoston tiedotteeseen."
-    },
-    {
-      "title": "CI/CD for prompt agents in Microsoft Foundry",
-      "source_url": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
-      "source_name": "Microsoft Foundry Blog",
-      "summary": "Set up CI/CD for prompt agents in Microsoft Foundry. Use GitHub Actions to deploy changes, test each version, and choose when it goes live.\nThe post CI/CD for prompt agents in Microsoft Foundry appeared first on Microsoft Foundry Blog.",
-      "event_key": "microsoft-foundry-prompt-agent-cicd",
-      "score": 86,
-      "relevance": 5,
-      "why_relevant": "Tämä vaikuttaa suoraan siihen, miten voit rakentaa prompt-agenttien julkaisun, testauksen ja käyttöönoton hallitusti Microsoft Foundryssa asiakkaiden tuotantoympäristöihin.",
-      "stream": "datascience-konsultointi",
-      "digest": "datascience-konsultointi/2026-12-16.html",
-      "speech": "Euroopan pankkiviranomainen (EBA), Euroopan vakuutus- ja lisäeläkeviranomainen (EIOPA) ja Euroopan arvopaperimarkkinaviranomainen (ESMA) ovat julkaisseet vuotuisen luettelon kriittisistä ICT-kolmannen osapuolen palveluntarjoajista DORA:n (Digital Operational Resilience Act) mukaisesti. Tämä nimitys on erityisen relevantti finanssialan toimijoille, sillä se auttaa ymmärtämään ja vähentämään riskejä, jotka liittyvät näiden kolmannen osapuolen palveluntarjoajien käyttöön. Luettelon avulla yritykset voivat paremmin arvioida toimitusketjujensa turvallisuutta ja operatiivista resilienssiä. Tämä ilmoitus tukee paremmin riskienhallinnan ja hankintamallien suunnittelua finanssisektorilla. Tarkempia tietoja löytyy Euroopan pankkiviranomaisen tiedotteesta."
-    },
-    {
-      "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
-      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
-      "source_name": "European Banking Authority",
-      "summary": "The three European Supervisory Authorities (ESAs) today published their annual list of critical ICT third-party service providers (CTPPs) as required by the Digital Operational Resilience Act (DORA).",
-      "event_key": "dora-critical-ict-third-party-providers-2026",
-      "score": 84,
-      "relevance": 5,
-      "why_relevant": "DORA:n kriittisten ICT-palveluntarjoajien listaus vaikuttaa suoraan hankinta-, riskienhallinta- ja alihankintamalliin finanssialan AI- ja pilviratkaisuissa EU:ssa.",
-      "stream": "datascience-konsultointi",
-      "digest": "datascience-konsultointi/2026-12-16.html",
-      "speech": "Microsoft Foundry on tuonut uuden tavan hallita prompt-agenttien jatkuvaa integraatiota ja toimitusta eli CI/CD-prosesseja. GitHub Actions -toiminnallisuuden hyödyntäminen mahdollistaa ohjelmistoversioiden tehokkaan testauksen ja käyttöönoton. Ratkaisu on erityisen hyödyllinen organisaatioille, jotka haluavat parantaa kehitysnopeuttaan ja ohjelmistopäivitysten laatua automatisoinnin avulla. Tämä prosessi voi vaikuttaa yritysten päätöksiin siitä, miten ne hallitsevat ja toteuttavat agenttiteknologioita sekä niihin liittyviä kehitysprosesseja. Lisätietoja on saatavilla Microsoft Foundryn blogista."
-    },
-    {
-      "title": "Live: First Freya missile interceptor to be tested in early 2027, Macron says",
-      "source_url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-      "source_name": "France 24 — Europe",
-      "summary": "The first Ukrainian-European Freya anti-ballistic missile interceptor is set to be tested in early 2027, French President Emmanuel Macron said Wednesday following a Ukraine ballistic missile defence coalition meeting.The coalition of major European powers is aimed at strengthening Ukraine’s air defence capabilities amid increased Russian attacks. Follow our liveblog for the latest updates.",
-      "event_key": "ukraine-freya-missile-project",
-      "score": 86,
-      "relevance": 5,
-      "why_relevant": "Uusi eurooppalais-ukrainalainen Freya-ohjushanke ja sen testiaikataulu kertovat konkreettisesti, miten EU-maat rakentavat Ukrainan ilmatorjuntakykyä ja samalla omaa puolustusteollista kapasiteettiaan.",
+      "why_relevant": "EKP:n uuden pääjohtajan valinta voi muuttaa euroalueen korko- ja inflaatiolinjaa, mikä heijastuu suoraan lainaehtoihin, sijoituksiin ja talousnäkymään Suomessa.",
       "stream": "politiikka",
-      "digest": "politiikka/2026-12-16.html",
-      "speech": "Ranskan presidentti Emmanuel Macron on ilmoittanut, että ensimmäinen Freya-ohjuksen torjuntatestit aloitetaan vuonna 2027. Freya on osa eurooppalais-ukrainalaista yhteistyötä, joka pyrkii vahvistamaan Ukrainan ilmapuolustusta Venäjän hyökkäysten varalta. Tämä hanke osoittaa Euroopan maiden sitoutumista puolustusyhteistyön ja teknologisen osaamisen kehittämiseen. Hanke kiinnostaa varsinkin niitä, jotka seuraavat Euroopan puolustuksen ja Ukrainan turvallisuustilanteen kehitystä. Lisää tietoa löytyy France 24:n raportista."
+      "digest": "politiikka/2026-12-17.html",
+      "speech": "Toinen merkittävä uutinen Euroopasta on Espanjan taloustieteilijä Pablo Hernández de Cosin nimittäminen Euroopan keskuspankin (EKP) uudeksi pääjohtajaksi, kun Christine Lagarde jättää tehtävänsä helmikuussa. De Cos tunnetaan suhtautumisestaan löysään rahapolitiikkaan ja mataliin korkoihin, mikä saattaa heijastua euroalueen talouspolitiikan linjauksiin. Tämä puolestaan voi vaikuttaa Suomen lainaehtoihin ja inflaatio-odotuksiin. Odotamme mielenkiinnolla, miten hänen aikansa EKP:n johdossa mahdollisesti muuttaa talouspolitiikan suuntaa Suomessa ja muualla Euroopassa. Deutsche Welle raportoi nimityksestä."
+    },
+    {
+      "title": "Security of supply challenges Europe’s energy transition",
+      "source_url": "https://www.politico.eu/sponsored-content/security-of-supply-challenges-europes-energy-transition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source_name": "Politico Europe",
+      "summary": "Europe's energy system is undergoing a transformation at a decisive moment. Naturgy advocates for an energy transition that advances decarbonization without compromising competitiveness or security of supply.",
+      "event_key": "europe-energy-transition-supply-security",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "Euroopan energiasiirtymän ja toimitusvarmuuden ristiriita vaikuttaa suoraan siihen, miten EU säätää sähköntuotannon, verkkojen ja teollisuuden kilpailukyvyn ehtoja lähivuosina.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-17.html",
+      "speech": "Sitten Euroopan energiamarkkinoille, joissa suurta huolta herättää toimitusvarmuuden turvaaminen meneillään olevan energiasiirtymän aikana. Euroopan unionin haasteena on tasapainottaa dekarbonisaatio ja energian toimitusvarmuus siten, ettei menetetä kilpailukykyä. Tämä voi vaikuttaa sähköntuotannon ja teollisuuden ehtojen säätelyyn tulevina vuosina. Juuri nyt on kriittisen tärkeää seurata, miten EU käsittelee energiakriisin aikaansaamia haasteita ja suunnittelee tulevia investointeja energia-alan infrastruktuuriin. Politico Europe käsittelee aihetta."
+    },
+    {
+      "title": "Belgium backs extra year of biotech protection, warns against weakening of device rules [Partner Content]",
+      "source_url": "https://www.rapporteur.com/news/belgium-backs-extra-year-of-biotech-protection-warns-against-weakening-of-device-rules/",
+      "source_name": "EURACTIV",
+      "summary": "Health Minister Frank Vandenbroucke told EU ministers that a 12-month SPC extension must reward \"genuine innovation\" and not enable evergreening; on medical devices, Belgium sees \"no room for further weakening\" in talks with Parliament",
+      "event_key": "eu-spc-extension-medical-device-rules",
+      "score": 0,
+      "relevance": 4,
+      "why_relevant": "EU:ssa ratkotaan nyt lääkepatenttien pidennyksiä ja laitesääntelyn kiristystä tavalla, joka vaikuttaa suoraan innovaatiokannusteisiin, markkinoilletuloon ja terveysalan kilpailukykyyn.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-17.html",
+      "speech": "Lopuksi tarkastelemme Euroopan lääkintälaitteiden ja bioteknologian sääntelyä. Belgian terveysministeri Frank Vandenbroucke on vaatinut EU-ministereille, että bioteknologian suojelua jatketaan, mutta vain, jos se oikeasti edistää uusia innovaatioita. Hän varoittaa myös heikentämästä lääkintälaitteiden sääntelyä keskusteluissa Euroopan parlamentin kanssa. Tällä voi olla suoria vaikutuksia innovaatioiden edistämiseen, markkinoille pääsyyn sekä terveysalan kilpailukykyyn koko Euroopassa. Nämä keskustelut ovat keskeisiä alan toimijoille, jotka seuraavat tarkasti innovaatiokentän ja kilpailuedellytysten muotoutumista EU:n sisällä. Lisää aiheesta kirjoittaa EURACTIV."
     }
   ],
-  "audio": "2026-12-16-61cb45c19f1cc014.mp3"
+  "audio": "2026-12-17-d8d9119bdd25c7a0.mp3"
 }
