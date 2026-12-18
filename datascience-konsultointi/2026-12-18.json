@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-18",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään Euroopan pankkiviranomainen (EBA) julkisti yksinkertaistetut ja sujuvammat raportointivaatimukset EU:n pankkisektorille. Lisäksi useita GDPR-caseja Puolasta nousi esiin, kun maan tietosuojaviranomainen langetti sakkoja muun muassa kuriiriyritykselle ja ruokatoimitusalustalle.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>EBA toimittaa yksinkertaisemmat ja älykkäämmät raportointivaatimukset</h3>\n<p>Euroopan pankkiviranomainen (EBA) on julkaissut uusia raportointivaatimuksia, joiden tavoitteena on helpottaa pankkialan sääntelytaakkaa. Näitä uusia vaatimuksia kuvataan sekä yksinkertaisemmiksi että älykkäämmiksi, ja ne ovat näin ollen suhteellisemmin soveltuvia pankkien kokoluokasta riippumatta. EBA pyrkii tällä muutoksella parantamaan EU:n pankkisektorin vakautta ja varmuutta. Vaatimuksissa pyritään siihen, että raportointiprosessi tukee entistä paremmin pankkien liiketoimintamalleja, ja että pankit voisivat keskittyä ydinliiketoimintaansa paremmin ilman liiallista byrokratiaa. Tämä muutos voi vaikuttaa pankkien tietojärjestelmiin ja niiden kehitykseen, kun uusia raportointistandardeja otetaan käyttöön. <strong><a href=\"https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>EDPB:n puheenjohtaja Anu Talus käsitteli vuosikatsauksessaan digitaalisen innovaation ja perusoikeuksien kasvavaa merkitystä. <a href=\"https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en\">Lue lisää</a></li>\n<li>Microsoft Security Blog raportoi Project Hyenas -hankkeesta, jossa löydettiin ja validoitiin vikasietoisuuden puute Linuxin SMB-palvelimesta. <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/\">Lue lisää</a></li>\n<li>Azure on julkaissut yleisesti saataville Service Tags -tuen saapuville säännöille verkkoturvaperimetrissä kolmannen osapuolen asiakkaille. <a href=\"https://azure.microsoft.com/updates?id=583641\">Lue lisää</a></li>\n<li>SqlClient | AI-taitojen julkaisu on nyt yleisesti saatavilla, mahdollistaa .NET-sovellusten migraation System.Data.SqlClientista Microsoft.Data.SqlClientiin. <a href=\"https://azure.microsoft.com/updates?id=583435\">Lue lisää</a></li>\n<li>Azure Database for PostgreSQL:n joustavat klusterit tukevat nyt Change Data Capture (CDC) -ominaisuutta julkisen esikatselun kautta. <a href=\"https://azure.microsoft.com/updates?id=571509\">Lue lisää</a></li>\n<li>EBA esittää EU:n palkitsemissäännösten kohdennettuja yksinkertaistuksia ja on toimittanut raportin Euroopan komissiolle. <a href=\"https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplifications-eu-remuneration-rules\">Lue lisää</a></li>\n<li>Puolan tietosuojaviranomainen sakotti kuriiriyritystä 2 728 232 euroa GDPR-rikkomuksesta. <a href=\"https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en\">Lue lisää</a></li>\n<li>Asuin- ja kiinteistöyhteisö Puolassa sai 1 155 euron sakon laiminlyötyään tietojen tietovuodon ilmoituksen valvontaviranomaiselle. <a href=\"https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en\">Lue lisää</a></li>\n<li>Ruokatoimitusalustaa Glovoa sakotettiin Puolassa 1 404 000 euroa GDPR-rikkomuksista. <a href=\"https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en\">Lue lisää</a></li>\n<li>Lumus Foundation sai 5 220 euron sakon Puolan tietosuojaviranomaiselta tietovuotoilmoituksista ja tietosuojavastaavan velvollisuuksien laiminlyönnistä. <a href=\"https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 11,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 2876,
+  "output_tokens": 1088,
+  "sources": [
+    {
+      "title": "End of year message from EDPB Chair Anu Talus",
+      "url": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
+      "source_name": "European Data Protection Board"
+    },
+    {
+      "title": "Why people aren’t always onboard with longevity research",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "The EBA delivers simpler, smarter and more proportionate reporting requirements",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements",
+      "source_name": "European Banking Authority"
+    },
+    {
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "source_name": "Microsoft Security Blog"
+    },
+    {
+      "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
+      "url": "https://azure.microsoft.com/updates?id=583641",
+      "source_name": "Azure Service Updates"
+    },
+    {
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
+      "url": "https://azure.microsoft.com/updates?id=583435",
+      "source_name": "Azure Service Updates"
+    },
+    {
+      "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
+      "url": "https://azure.microsoft.com/updates?id=571509",
+      "source_name": "Azure Service Updates"
+    },
+    {
+      "title": "The EBA proposes targeted simplifications to EU remuneration rules",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplifications-eu-remuneration-rules",
+      "source_name": "European Banking Authority"
+    },
+    {
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Polish DPA fines courier company EUR 2 728 232 for GDPR breach",
+      "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en",
+      "source_name": "European Data Protection Board"
+    },
+    {
+      "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+      "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en",
+      "source_name": "European Data Protection Board"
+    },
+    {
+      "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+      "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en",
+      "source_name": "European Data Protection Board"
+    },
+    {
+      "title": "Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures",
+      "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en",
+      "source_name": "European Data Protection Board"
+    },
+    {
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source_name": "MIT Technology Review — AI"
+    }
+  ],
+  "homepage_candidates": [
+    {
+      "title": "The EBA delivers simpler, smarter and more proportionate reporting requirements",
+      "source_name": "European Banking Authority",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements",
+      "published_at": "2026-12-18T09:25:21+00:00",
+      "summary": "The European Banking Authority (EBA) today published its final proposals to revise and simplify the Implementing Technical Standards (ITS) on supervisory reporting. The proposals deliver a 53% net reduction in reporting data points, alongside lower reporting frequencies, increased proportionality an",
+      "why_relevant": "EBA:n raportti voi muuttaa pankkiasiakkaiden sääntelyraportoinnin datavaatimuksia ja siten vaikuttaa siihen, miten rakennat raportointi- ja tiedonkeruuprosessit. ",
+      "homepage_eligible": true,
+      "homepage_score": 82,
+      "keep_days": 4,
+      "personal_relevance": 4,
+      "strategic_importance": 4,
+      "actionability": 4,
+      "novelty": 4,
+      "event_key": "eba-reporting-simplification-its-revision",
+      "category": "tärkea"
+    }
+  ],
+  "briefing_items": [
+    {
+      "title": "The EBA delivers simpler, smarter and more proportionate reporting requirements",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements",
+      "source_name": "European Banking Authority",
+      "summary": "The European Banking Authority (EBA) today published its final proposals to revise and simplify the Implementing Technical Standards (ITS) on supervisory reporting. The proposals deliver a 53% net reduction in reporting data points, alongside lower reporting frequencies, increased proportionality and the integration of parallel data collections. They aim to reduce reporting costs and improve the efficiency of the reporting framework while keeping it fit for supervisory purposes. To support the i",
+      "event_key": "eba-reporting-simplification-its-revision",
+      "score": 82,
+      "relevance": 4,
+      "why_relevant": "EBA:n raportti voi muuttaa pankkiasiakkaiden sääntelyraportoinnin datavaatimuksia ja siten vaikuttaa siihen, miten rakennat raportointi- ja tiedonkeruuprosessit. "
+    }
+  ]
+}

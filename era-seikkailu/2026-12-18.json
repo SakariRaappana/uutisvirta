@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-18",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään uutisissa käsiteltiin muun muassa turvallista liikkumista jäällä, DIY-metsästysvarusteiden valmistamista ja julkisten maiden infrastruktuurirahoituksen elvytystä Yhdysvalloissa. Lisäksi kerrottiin poikkeuksellisen myöhäisestä sorsastuskaudesta Kanadassa ja varoitettiin kolmansien osapuolien lumivyöryapplikaatioista.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Vaihteleva talvisää tekee jäästä arvaamattoman. Suomen Latu tarjoaa neljä vinkkiä turvalliseen jääretkeen. <a href=\"https://www.suomenlatu.fi/kuinka-paksu-jaan-pitaa-olla/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Metsästäjäliitto luovutti presidenttiparille hirvipaistin joulutervehdyksenä. <a href=\"https://metsastajaliitto.fi/uutiset/presidenttiparille-hirvipaisti-metsastajaliiton-joulutervehdyksena\">Lue lisää</a></p>\n</li>\n<li>\n<p>Puolan Tatra-vuoriston pelastuspalvelu TOPR varoittaa käyttämästä epävirallisia lumivyöryapplikaatioita, koska ne voivat antaa väärää tietoa vuorilla liikkujille. <a href=\"https://explorersweb.com/the-debate-over-third-party-avalanche-apps/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Kanadassa koettiin poikkeuksellisen myöhäinen sorsastuskausi, kun marras- ja joulukuussa havaittiin runsaasti sorsia ja hanhia. <a href=\"https://www.outdoorlife.com/hunting/the-strangest-duck-hunting-season-i-shot-mallards-in-canada-in-mid-december/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Yhdysvaltain kongressi myönsi 3,6 miljardin dollarin lisärahoituksen julkisten maiden infrastruktuurin ylläpitoon, mikä auttaa torjumaan kasvavia huoltovelkoja. <a href=\"https://www.outdoorlife.com/conservation/congress-passes-america-the-beautiful-act/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Jääkalastajien hauskanpito suurten valkoahvenien perässä talvella on aliarvostettua. <a href=\"https://www.outdoorlife.com/fishing/ice-fishing-white-perch/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Amerikkalainen Dane Steadman teki ensimmäisen talvikiipeämisen vapaana Slovakian Tatravuorilla reitillä &quot;Orient Express&quot;, jota ei ole onnistuttu täysin vapaasti kiipeämään 23 vuoteen. <a href=\"https://explorersweb.com/dane-steadman-frees-difficult-winter-route-in-the-high-tatras/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Jameson McFarland Hall jakaa vinkkejä DIY-metsästysvarusteiden valmistamiseen, jotta varusteet olisivat käyttäjän tarpeisiin sopivia ja katseet kääntäviä. <a href=\"https://www.rokslide.com/diy-hunting-gear-that-fits-your-needs-and-turns-heads-with-jameson-mcfarland-hall/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 8,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 2171,
+  "output_tokens": 691,
+  "sources": [
+    {
+      "title": "Kuinka paksu jään pitää olla, että sen päällä voi kävellä, hiihtää tai luistella?",
+      "url": "https://www.suomenlatu.fi/kuinka-paksu-jaan-pitaa-olla/",
+      "source_name": "Suomen Latu"
+    },
+    {
+      "title": "Presidenttiparille hirvipaisti Metsästäjäliiton joulutervehdyksenä",
+      "url": "https://metsastajaliitto.fi/uutiset/presidenttiparille-hirvipaisti-metsastajaliiton-joulutervehdyksena",
+      "source_name": "Metsästäjäliitto"
+    },
+    {
+      "title": "‘I Want Justice.’ Criminal Investigation Underway After 4 Bird Dogs Shot Dead on Public Land",
+      "url": "https://www.outdoorlife.com/hunting/four-bird-dogs-killed-idaho/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Polish Rescuers Warn About Using Third-Party Avalanche Apps",
+      "url": "https://explorersweb.com/the-debate-over-third-party-avalanche-apps/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "The Strangest Duck Hunting Season: I Shot Mallards In Canada In Mid-December",
+      "url": "https://www.outdoorlife.com/hunting/the-strangest-duck-hunting-season-i-shot-mallards-in-canada-in-mid-december/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Congress Throws $3.6 Billion Lifeline to Crumbling Public-Land Infrastructure",
+      "url": "https://www.outdoorlife.com/conservation/congress-passes-america-the-beautiful-act/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Jack O’Connor Once Took a Giant Coues Deer Buck on a ‘God-Forsaken Pile of Boulders’",
+      "url": "https://www.outdoorlife.com/hunting/jack-oconnor-giant-coues-deer-buck-adventure/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "How to Catch Giant White Perch Through the Ice (This Is One of the Most Underrated Winter Bites)",
+      "url": "https://www.outdoorlife.com/fishing/ice-fishing-white-perch/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Dane Steadman Frees Difficult Winter Route in the High Tatras",
+      "url": "https://explorersweb.com/dane-steadman-frees-difficult-winter-route-in-the-high-tatras/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "DIY Hunting Gear That Fits Your Needs—and Turns Heads with Jameson McFarland Hall",
+      "url": "https://www.rokslide.com/diy-hunting-gear-that-fits-your-needs-and-turns-heads-with-jameson-mcfarland-hall/",
+      "source_name": "Rokslide"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}
