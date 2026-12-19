@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-19",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Azure Databricksin Private Network Gateway on nyt yleisesti saatavilla, mikä parantaa tietoturvamahdollisuuksia virtuaalisten verkkojen hallinnassa. Euroopan pankkiviranomainen EBA on esitellyt yksinkertaisempia ja älykkäämpiä raportointivaatimuksia. Microsoft edistää vahvempaa kryptografiaa niin post-kvanttikryptografian kuin perinteisen kryptografian kautta.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>Azure Databricksin yksityinen verkkoportti nyt saatavilla</h3>\n<p>Azure Databricksin Private Network Gateway -ominaisuus on nyt yleisesti saatavilla (GA). Tämä portti yhdistää Azure Databricksin palvelittoman laskennan asiakkaan virtuaaliseen verkkoon (VNet) ja siihen yhdistyneisiin verkkoihin yhden hallitun portin kautta. Tämä ratkaisu mahdollistaa turvallisemman ja tehokkaamman yhteyden infrastruktuurissa, mikä on merkittävä parannus tietoturvaan ja hallittavuuteen pilvipohjaisissa palveluissa. Erityisesti rahoitusalalla tämä voi yksinkertaistaa tietoturvakäytäntöjä ja vähentää ylläpitointensiteettiä. <strong><a href=\"https://azure.microsoft.com/updates?id=583590\">Lue alkuperäinen →</a></strong></p>\n<h3>Microsoft nopeuttaa siirtymistä post-kvanttikryptografiaan</h3>\n<p>Microsoft edistää post-kvanttikryptografian (PQC) käyttöönottoa eri tuotteissaan ja palveluissa. Yhteistyössä alan toimijoiden kanssa Microsoft kehittää uusia standardeja, jotka parantavat yleistä kyberturvallisuutta kvanttilaskennan tulevaisuutta silmällä pitäen. Tämä asettaa pohjan tulevaisuuden tietoturvalle, minimoiden uudet uhkat ja suojaten nykyisiä järjestelmiä, mikä on erityisen tärkeää herkissä rahoitussovelluksissa, joissa tietosuoja on keskeinen tekijä. <strong><a href=\"https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/\">Lue alkuperäinen →</a></strong></p>\n<h3>Kryptografian vahvistamisen kiihtyvä siirtymä</h3>\n<p>Microsoft on ottanut käyttöön kolme toimintatapaa, jotka vähentävät tulevien kryptografisten riskien vaikutuksia, ja tarjoaa asiakkailleen ohjeita tähän siirtymään. Tähän kuuluu muun muassa post-kvanttikryptografian käyttö sekä perinteisen kryptografian vahvistaminen. Tämä muutoksen vauhdittaminen varmistaa, että organisaatiot pysyvät suojassa sekä nykyisiltä että tulevilta kryptouhkilta. Erityisesti finanssiala hyötyy näistä parannuksista, sillä asiakkaiden data ja transaktiot voidaan suojata entistä tehokkaammin. <strong><a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/\">Lue alkuperäinen →</a></strong></p>\n<h3>Yksinkertaiset ja älykkäämmät raportointivaatimukset</h3>\n<p>Euroopan pankkiviranomainen (EBA) on määrittänyt uudet, yksinkertaisemmat ja älykkäämmät raportointivaatimukset. Tavoitteena on vähentää byrokratiaa ja lisätä raportoinnin suhteellisuutta, mikä parantaa pankkien kykyä vastata sääntelyvaatimuksiin tehokkaasti. Tämä voi johtaa tehokkuuden kasvuun ja säästää aikaa ja resursseja, mikä puolestaan voi vaikuttaa finanssisektorin kilpailukykyyn positiivisesti. <strong><a href=\"https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Microsoftin MDASH-työkalu auttaa tiimejä vahvistamaan kryptografian lähdekoodissa ja suunnittelemaan siirtymistä post-kvanttikryptografiaan. <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/\">Lue lisää</a></li>\n<li>Euroopan tietosuojaneuvoston puheenjohtaja Anu Talus toi esille digitaalisen innovaation ja perusoikeuksien kasvavan merkityksen päättyvän vuoden aikana. <a href=\"https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en\">Lue lisää</a></li>\n<li>Teknologiayritykset turvautuvat metaanipäästöjä lisääviin kaasumoottoreihin datakeskusten kehittämisessä, lisäten ympäristön paineita. <a href=\"https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 7,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 3250,
+  "output_tokens": 1098,
+  "sources": [
+    {
+      "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
+      "url": "https://azure.microsoft.com/updates?id=583590",
+      "source_name": "Azure Service Updates"
+    },
+    {
+      "title": "Strengthening security through modernization",
+      "url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+      "source_name": "Azure Blog"
+    },
+    {
+      "title": "Accelerating the transition to stronger cryptography",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "source_name": "Microsoft Security Blog"
+    },
+    {
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "source_name": "Microsoft Security Blog"
+    },
+    {
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "End of year message from EDPB Chair Anu Talus",
+      "url": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
+      "source_name": "European Data Protection Board"
+    },
+    {
+      "title": "Why people aren’t always on board with longevity research",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "The EBA delivers simpler, smarter and more proportionate reporting requirements",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements",
+      "source_name": "European Banking Authority"
+    }
+  ],
+  "homepage_candidates": [
+    {
+      "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
+      "source_name": "Azure Service Updates",
+      "source_url": "https://azure.microsoft.com/updates?id=583590",
+      "published_at": "2026-12-18T18:22:05+00:00",
+      "summary": "Private network gateway for Azure Databricks is now generally\navailable. It connects Azure Databricks serverless compute to resources in a\ncustomer's virtual network (VNet), and to networks connected to it, through a\nsingle managed gateway. Customers can",
+      "why_relevant": "Azure Databricksin serverless-computen yksityinen verkkoportti muuttaa suoraan sitä, miten voit rakentaa asiakkaiden verkkoeristystä ja pääsyrajoja VNetiin ja siihen kytkettyihin verkkoihin.",
+      "homepage_eligible": true,
+      "homepage_score": 84,
+      "keep_days": 4,
+      "personal_relevance": 4,
+      "strategic_importance": 4,
+      "actionability": 4,
+      "novelty": 5,
+      "event_key": "azure-databricks-private-network-gateway-ga",
+      "category": "tärkea"
+    },
+    {
+      "title": "Strengthening security through modernization",
+      "source_name": "Azure Blog",
+      "source_url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+      "published_at": "2026-12-18T17:00:25+00:00",
+      "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all.\nThe post Strengthening security through modernization appeared first on Microsoft Azure Blog.",
+      "why_relevant": "Microsoftin kuvaama PQC-siirtymä vaikuttaa siihen, miten sinun kannattaa arvioida kryptografisen modernisoinnin aikatauluja, riippuvuuksia ja riskejä finanssiasiakkaiden ratkaisussa.",
+      "homepage_eligible": true,
+      "homepage_score": 79,
+      "keep_days": 5,
+      "personal_relevance": 3,
+      "strategic_importance": 4,
+      "actionability": 3,
+      "novelty": 4,
+      "event_key": "microsoft-pqc-modernization",
+      "category": "tärkea"
+    },
+    {
+      "title": "Accelerating the transition to stronger cryptography",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.\nThe post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog.",
+      "why_relevant": "Microsoft Security Blogin PQC-katsaus on suoraan relevantti, koska se antaa perustaa kryptografian vaihtotarpeen arviointiin sovellus- ja alustatasolla.",
+      "homepage_eligible": true,
+      "homepage_score": 80,
+      "keep_days": 5,
+      "personal_relevance": 3,
+      "strategic_importance": 4,
+      "actionability": 4,
+      "novelty": 4,
+      "event_key": "microsoft-pqc-transition",
+      "category": "tärkea"
+    },
+    {
+      "title": "The EBA delivers simpler, smarter and more proportionate reporting requirements",
+      "source_name": "European Banking Authority",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements",
+      "published_at": "2026-12-18T09:25:21+00:00",
+      "summary": "The European Banking Authority (EBA) today published its final proposals to revise and simplify the Implementing Technical Standards (ITS) on supervisory reporting. The proposals deliver a 53% net reduction in reporting data points, alongside lower reporting frequencies, increased proportionality an",
+      "why_relevant": "EBA:n raportointivaatimusten kevennys vaikuttaa suoraan finanssiasiakkaiden sääntelydataan, joten se voi muuttaa sekä compliance-arkkitehtuuria että tietojen keruun kustannuksia.",
+      "homepage_eligible": true,
+      "homepage_score": 78,
+      "keep_days": 4,
+      "personal_relevance": 4,
+      "strategic_importance": 4,
+      "actionability": 3,
+      "novelty": 4,
+      "event_key": "eba-supervisory-reporting-simplification",
+      "category": "tärkea"
+    }
+  ],
+  "briefing_items": [
+    {
+      "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
+      "source_url": "https://azure.microsoft.com/updates?id=583590",
+      "source_name": "Azure Service Updates",
+      "summary": "Private network gateway for Azure Databricks is now generally\navailable. It connects Azure Databricks serverless compute to resources in a\ncustomer's virtual network (VNet), and to networks connected to it, through a\nsingle managed gateway. Customers can",
+      "event_key": "azure-databricks-private-network-gateway-ga",
+      "score": 84,
+      "relevance": 4,
+      "why_relevant": "Azure Databricksin serverless-computen yksityinen verkkoportti muuttaa suoraan sitä, miten voit rakentaa asiakkaiden verkkoeristystä ja pääsyrajoja VNetiin ja siihen kytkettyihin verkkoihin."
+    },
+    {
+      "title": "Strengthening security through modernization",
+      "source_url": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+      "source_name": "Azure Blog",
+      "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all.\nThe post Strengthening security through modernization appeared first on Microsoft Azure Blog.",
+      "event_key": "microsoft-pqc-modernization",
+      "score": 79,
+      "relevance": 3,
+      "why_relevant": "Microsoftin kuvaama PQC-siirtymä vaikuttaa siihen, miten sinun kannattaa arvioida kryptografisen modernisoinnin aikatauluja, riippuvuuksia ja riskejä finanssiasiakkaiden ratkaisussa."
+    },
+    {
+      "title": "Accelerating the transition to stronger cryptography",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "source_name": "Microsoft Security Blog",
+      "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.\nThe post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog.",
+      "event_key": "microsoft-pqc-transition",
+      "score": 80,
+      "relevance": 3,
+      "why_relevant": "Microsoft Security Blogin PQC-katsaus on suoraan relevantti, koska se antaa perustaa kryptografian vaihtotarpeen arviointiin sovellus- ja alustatasolla."
+    },
+    {
+      "title": "The EBA delivers simpler, smarter and more proportionate reporting requirements",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements",
+      "source_name": "European Banking Authority",
+      "summary": "The European Banking Authority (EBA) today published its final proposals to revise and simplify the Implementing Technical Standards (ITS) on supervisory reporting. The proposals deliver a 53% net reduction in reporting data points, alongside lower reporting frequencies, increased proportionality and the integration of parallel data collections. They aim to reduce reporting costs and improve the efficiency of the reporting framework while keeping it fit for supervisory purposes. To support the i",
+      "event_key": "eba-supervisory-reporting-simplification",
+      "score": 78,
+      "relevance": 4,
+      "why_relevant": "EBA:n raportointivaatimusten kevennys vaikuttaa suoraan finanssiasiakkaiden sääntelydataan, joten se voi muuttaa sekä compliance-arkkitehtuuria että tietojen keruun kustannuksia."
+    }
+  ]
+}

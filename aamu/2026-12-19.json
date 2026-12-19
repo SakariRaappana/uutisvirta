@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-19",
+  "transcript": "Hyvää huomenta ja tervetuloa aamukatsaukseemme. Aloitamme ammatillisella uutisella teknologiasektorilta. Azure Databricksin Private Network Gateway on nyt yleisesti saatavilla. Tämä uusi ominaisuus mahdollistaa Azure Databricksin serverless-computen yhdistämisen asiakkaiden virtuaalisiin verkkoihin (VNet) ja niiden kanssa yhteydessä oleviin verkkoihin hallitun portin kautta. Tämä on merkittävä parannus, sillä se parantaa verkkoeristyksen ja pääsyrajoitusten hallintaa, mikä on erityisen tärkeää tietoturvatietoisten organisaatioiden, kuten finanssiyritysten, kannalta. Tietoturvan ja hallittavuuden parantuessa asiakkaat voivat optimoida palveluympäristöjään entistä tehokkaammin. Uutisen on julkaissut Azure Service Updates.\n\nSiirrytään nyt Ranskan politiikkaan. Ranskan parlamentti on hyväksynyt vuoden 2027 budjetin ilman äänestystä käyttämällä perustuslain erityissäännöstä. Tämä mahdollisti budjetin läpimenon, vaikka se herätti epäluottamuslauseita vasemmiston keskuudessa. Hallituksen käyttämä erikoismenetelmä kuvastaa poliittista jännitettä ja halua viedä talouslinjaukset läpi vastustuksesta huolimatta. Tällä on merkittäviä vaikutuksia EU:n toiseksi suurimman talouden tulevaisuuden suunnittelulle ja euroalueen vakaudelle. RFI English raportoi asiasta.\n\nEuroopan komissio on esittänyt uuden kiertotalouslain, joka tähtää toissijaisten raaka-aineiden markkinoiden vahvistamiseen ja jätteiden käsittelyvaatimusten yhtenäistämiseen EU:ssa. Tämä lainsäädäntöehdotus tukee kestävän kehityksen tavoitteita ja saattaa tuoda merkittäviä hyötyjä teollisuuden ja kierrätyksen saralla, erityisesti Suomessa, missä kiertotalouteen panostetaan voimakkaasti. Lain on tarkoitus edistää resurssitehokkuutta ja vihreää siirtymää EU:n jäsenvaltioissa, mikä voi synnyttää uusia liiketoimintamahdollisuuksia. Lähteenä Google News: European Commission.\n\nLopuksi tarkastelemme EU:n ilmastopolitiikkaa. Puhtaan ammoniakin merkitys kasvaa dekarbonisaatiopyrkimyksissä lannoite-, kemikaali- ja laivanrakennusteollisuudessa. Teollisuus ja päättäjät keskustelevat nyt siitä, mitä muutoksia uusiutuvan energian direktiiviin ja päästökauppajärjestelmään tarvitaan, jotta puhdas ammoniakki saadaan taloudellisesti kannattavaksi. Tämä keskustelu korostaa tarvetta sopeuttaa sääntelyä uusiin teknologioihin, jotta EU pystyy saavuttamaan ilmastotavoitteensa. Tämä voi vaikuttaa suoraan siihen, miten vihreään siirtymään investoidaan tulevaisuudessa Euroopassa. Analyysiä tarjoilee EURACTIV.",
+  "topics": [
+    {
+      "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
+      "source_url": "https://azure.microsoft.com/updates?id=583590",
+      "source_name": "Azure Service Updates",
+      "summary": "Private network gateway for Azure Databricks is now generally\navailable. It connects Azure Databricks serverless compute to resources in a\ncustomer's virtual network (VNet), and to networks connected to it, through a\nsingle managed gateway. Customers can",
+      "event_key": "azure-databricks-private-network-gateway-ga",
+      "score": 84,
+      "relevance": 4,
+      "why_relevant": "Azure Databricksin serverless-computen yksityinen verkkoportti muuttaa suoraan sitä, miten voit rakentaa asiakkaiden verkkoeristystä ja pääsyrajoja VNetiin ja siihen kytkettyihin verkkoihin.",
+      "stream": "datascience-konsultointi",
+      "digest": "datascience-konsultointi/2026-12-19.html",
+      "speech": "Hyvää huomenta ja tervetuloa aamukatsaukseemme. Aloitamme ammatillisella uutisella teknologiasektorilta. Azure Databricksin Private Network Gateway on nyt yleisesti saatavilla. Tämä uusi ominaisuus mahdollistaa Azure Databricksin serverless-computen yhdistämisen asiakkaiden virtuaalisiin verkkoihin (VNet) ja niiden kanssa yhteydessä oleviin verkkoihin hallitun portin kautta. Tämä on merkittävä parannus, sillä se parantaa verkkoeristyksen ja pääsyrajoitusten hallintaa, mikä on erityisen tärkeää tietoturvatietoisten organisaatioiden, kuten finanssiyritysten, kannalta. Tietoturvan ja hallittavuuden parantuessa asiakkaat voivat optimoida palveluympäristöjään entistä tehokkaammin. Uutisen on julkaissut Azure Service Updates."
+    },
+    {
+      "title": "France's parliament finally passes 2027 budget without a vote",
+      "source_url": "https://www.rfi.fr/en/france/20261219-france-s-parliament-finally-passes-2027-budget-without-a-vote",
+      "source_name": "RFI English",
+      "summary": "The French parliament definitively adopted the 2027 state budget late on Friday after the government used a special provision in the constitution to force it through without a vote. The manoeuvre triggered no-confidence motions from its opponents on the left, but they failed to win enough support.",
+      "event_key": "france-2027-budget-forced-through",
+      "score": 88,
+      "relevance": 5,
+      "why_relevant": "Ranskan budjetin läpivienti ilman äänestystä kertoo hallituksen toimintakyvystä ja budjettipolitiikan valtataistelusta, jotka vaikuttavat suoraan EU:n toiseksi suurimman talouden linjaan ja siten myös euroalueeseen.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-19.html",
+      "speech": "Siirrytään nyt Ranskan politiikkaan. Ranskan parlamentti on hyväksynyt vuoden 2027 budjetin ilman äänestystä käyttämällä perustuslain erityissäännöstä. Tämä mahdollisti budjetin läpimenon, vaikka se herätti epäluottamuslauseita vasemmiston keskuudessa. Hallituksen käyttämä erikoismenetelmä kuvastaa poliittista jännitettä ja halua viedä talouslinjaukset läpi vastustuksesta huolimatta. Tällä on merkittäviä vaikutuksia EU:n toiseksi suurimman talouden tulevaisuuden suunnittelulle ja euroalueen vakaudelle. RFI English raportoi asiasta."
+    },
+    {
+      "title": "European Commission Proposes Circular Economy Act to Strengthen EU Market for Secondary Raw Materials and Harmonize Waste Requirements - The National Law Review",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQamN5eS1XamRZNGRMazU0Y2s2bW54UERqQkh1NVEwd1EwOEJvMXVfQUJ3RUhsS1pIeGRWb1hiQ1IwdDBPZHRuVjNhSmxmTkJsc0g5ZEFaM0pKWU52STE2VVQzMUtWQW9sRlVlWEVJRVBLeTdaUGM0UmF3bGN4Tmo4OUlCNF9mbkFRa2hkLWMzUVlSUk1lcnRKS24wQnJ0MlJoRExLVTF2OWR6cnFscThLdHB3b9IBuAFBVV95cUxOcUtCVElYZElkcUtuc21sRGZkMjF2UGh2UjRFUUpEcDJyVnZpdjFCNExrT1lHajhPZjd0ZmFqN2tDZnkxeHZHcjNiUWExTXJ3VjlJeXkxb09iaVBEd0RKMUc3ejN2WFBNVXJHZnpCOTJwWDJSZk1idzJxdmRmelFuOEhfWUV3bXFBTXdwWnF4ejFhWFpoSG9jN2xrZ1RlWktyejNSNEdic3piaE5oXy0zMmZsejh5bzhK?oc=5",
+      "source_name": "Google News: European Commission",
+      "summary": "European Commission Proposes Circular Economy Act to Strengthen EU Market for Secondary Raw Materials and Harmonize Waste Requirements&nbsp;&nbsp;The National Law Review",
+      "event_key": "eu-circular-economy-act-proposal",
+      "score": 82,
+      "relevance": 5,
+      "why_relevant": "Komission kiertotalouslaki voi muuttaa EU:n materiaalivirtoja, jätedirektiivien tulkintaa ja sekundääristen raaka-aineiden markkinoita tavalla, joka vaikuttaa suoraan suomalaisiin teollisuus-, kierrätys- ja vientitoimijoihin.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-19.html",
+      "speech": "Euroopan komissio on esittänyt uuden kiertotalouslain, joka tähtää toissijaisten raaka-aineiden markkinoiden vahvistamiseen ja jätteiden käsittelyvaatimusten yhtenäistämiseen EU:ssa. Tämä lainsäädäntöehdotus tukee kestävän kehityksen tavoitteita ja saattaa tuoda merkittäviä hyötyjä teollisuuden ja kierrätyksen saralla, erityisesti Suomessa, missä kiertotalouteen panostetaan voimakkaasti. Lain on tarkoitus edistää resurssitehokkuutta ja vihreää siirtymää EU:n jäsenvaltioissa, mikä voi synnyttää uusia liiketoimintamahdollisuuksia. Lähteenä Google News: European Commission."
+    },
+    {
+      "title": "Clean ammonia’s cost gap puts EU climate rules to the test [Partner Content]",
+      "source_url": "https://www.rapporteur.com/news/clean-ammonias-cost-gap-puts-eu-climate-rules-to-the-test/",
+      "source_name": "EURACTIV",
+      "summary": "Industry and policymakers agree clean ammonia can help decarbonise fertiliser, chemicals, and shipping, now they outline what revisions to the Renewable Energy Directive and the Emissions Trading System would be needed to make it affordable",
+      "event_key": "eu-clean-ammonia-red-ets-revision",
+      "score": 82,
+      "relevance": 5,
+      "why_relevant": "EU:n uusiutuvan energian ja päästökaupan sääntöjen mahdolliset muutokset voivat suoraan vaikuttaa siihen, millä ehdoilla puhdasta ammoniakkia kannattaa tuottaa, käyttää ja rahoittaa Euroopassa.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-19.html",
+      "speech": "Lopuksi tarkastelemme EU:n ilmastopolitiikkaa. Puhtaan ammoniakin merkitys kasvaa dekarbonisaatiopyrkimyksissä lannoite-, kemikaali- ja laivanrakennusteollisuudessa. Teollisuus ja päättäjät keskustelevat nyt siitä, mitä muutoksia uusiutuvan energian direktiiviin ja päästökauppajärjestelmään tarvitaan, jotta puhdas ammoniakki saadaan taloudellisesti kannattavaksi. Tämä keskustelu korostaa tarvetta sopeuttaa sääntelyä uusiin teknologioihin, jotta EU pystyy saavuttamaan ilmastotavoitteensa. Tämä voi vaikuttaa suoraan siihen, miten vihreään siirtymään investoidaan tulevaisuudessa Euroopassa. Analyysiä tarjoilee EURACTIV."
+    }
+  ],
+  "input_hash": "f10c086b420f08cd1fb59ab807733a4101a0a7391dc09c05cf574c9b924ae818"
+}

@@ -1,46 +1,59 @@
 {
-  "date": "2026-12-18",
-  "transcript": "Hyvää huomenta ja tervetuloa aamukatsaukseen. Aloitamme tänään tärkeällä tiedolla pankkisektorilta. Euroopan pankkiviranomainen, EBA, on juuri julkistanut uudet, yksinkertaistetut raportointivaatimukset EU:n pankkisektorille. Näiden uusien vaatimusten myötä raportointipisteiden määrä vähenee yli puolella, ja raportointitiheyttä lasketaan. Tämä tarkoittaa merkittävää säästöä pankkien raportointikustannuksissa ja lisää joustavuutta raportointiprosesseissa, mikä voi potentiaalisesti parantaa toiminnan tehokkuutta. Muutokset voivat vaikuttaa siihen, kuinka pankit uudistavat tietojärjestelmiään ja prosessejaan tulevaisuudessa. Asiasta kertoi Euroopan pankkiviranomainen.\n\nSiirrytään Euroopan unionin pitkäaikaisiin budjettikysymyksiin. POLITICO:n mukaan viimeisin budjettikokous jouduttiin perumaan, mikä on jättänyt EU:n ja sen jäsenmaat epävarmaan tilanteeseen. Tämä budjetin umpisolmu on erityisen merkittävä, kun otetaan huomioon tulevat tärkeät vaalit Ranskassa, Italiassa ja Puolassa. Budjetin räjähtävät vaikutukset voivat näkyä maatalous- ja koheesiomenoissa ja muissa EU:n keskeisissä menoissa, mikä voi vaikuttaa jokapäiväiseen elämään ja politiikan suuntaan Euroopassa.\n\nKatsotaanpa seuraavaksi digitaalisen maailman tapahtumia. EU on juuri sakottanut TikTokia peräti kaksi miljardia euroa, syynä on sovelluksen haitalliset, riippuvuutta aiheuttavat suunnitteluelementit. Tämä sakko on merkki EU:n vakavasta suhtautumisesta digitaalisiin palveluihin ja sisältöjen sääntelyyn. Päätös heijastaa Euroopan komission halua valvoa tiukemmin teknologiayhtiöiden toimia, mikä voi ajaa muutkin suuryritykset tiukentamaan käyttäjäkokemuksen hallintaa ja sisältölinjauksiaan Euroopan markkinoilla. Rangaistus toimii myös varoituksena muille sosiaalisen median alustoille ja voi vaikuttaa laajemmin markkinoiden dynamiikkaan. Asiasta uutisoi muun muassa Reuters.",
+  "date": "2026-12-19",
+  "transcript": "Hyvää huomenta ja tervetuloa aamukatsaukseemme. Aloitamme ammatillisella uutisella teknologiasektorilta. Azure Databricksin Private Network Gateway on nyt yleisesti saatavilla. Tämä uusi ominaisuus mahdollistaa Azure Databricksin serverless-computen yhdistämisen asiakkaiden virtuaalisiin verkkoihin (VNet) ja niiden kanssa yhteydessä oleviin verkkoihin hallitun portin kautta. Tämä on merkittävä parannus, sillä se parantaa verkkoeristyksen ja pääsyrajoitusten hallintaa, mikä on erityisen tärkeää tietoturvatietoisten organisaatioiden, kuten finanssiyritysten, kannalta. Tietoturvan ja hallittavuuden parantuessa asiakkaat voivat optimoida palveluympäristöjään entistä tehokkaammin. Uutisen on julkaissut Azure Service Updates.\n\nSiirrytään nyt Ranskan politiikkaan. Ranskan parlamentti on hyväksynyt vuoden 2027 budjetin ilman äänestystä käyttämällä perustuslain erityissäännöstä. Tämä mahdollisti budjetin läpimenon, vaikka se herätti epäluottamuslauseita vasemmiston keskuudessa. Hallituksen käyttämä erikoismenetelmä kuvastaa poliittista jännitettä ja halua viedä talouslinjaukset läpi vastustuksesta huolimatta. Tällä on merkittäviä vaikutuksia EU:n toiseksi suurimman talouden tulevaisuuden suunnittelulle ja euroalueen vakaudelle. RFI English raportoi asiasta.\n\nEuroopan komissio on esittänyt uuden kiertotalouslain, joka tähtää toissijaisten raaka-aineiden markkinoiden vahvistamiseen ja jätteiden käsittelyvaatimusten yhtenäistämiseen EU:ssa. Tämä lainsäädäntöehdotus tukee kestävän kehityksen tavoitteita ja saattaa tuoda merkittäviä hyötyjä teollisuuden ja kierrätyksen saralla, erityisesti Suomessa, missä kiertotalouteen panostetaan voimakkaasti. Lain on tarkoitus edistää resurssitehokkuutta ja vihreää siirtymää EU:n jäsenvaltioissa, mikä voi synnyttää uusia liiketoimintamahdollisuuksia. Lähteenä Google News: European Commission.\n\nLopuksi tarkastelemme EU:n ilmastopolitiikkaa. Puhtaan ammoniakin merkitys kasvaa dekarbonisaatiopyrkimyksissä lannoite-, kemikaali- ja laivanrakennusteollisuudessa. Teollisuus ja päättäjät keskustelevat nyt siitä, mitä muutoksia uusiutuvan energian direktiiviin ja päästökauppajärjestelmään tarvitaan, jotta puhdas ammoniakki saadaan taloudellisesti kannattavaksi. Tämä keskustelu korostaa tarvetta sopeuttaa sääntelyä uusiin teknologioihin, jotta EU pystyy saavuttamaan ilmastotavoitteensa. Tämä voi vaikuttaa suoraan siihen, miten vihreään siirtymään investoidaan tulevaisuudessa Euroopassa. Analyysiä tarjoilee EURACTIV.",
   "topics": [
     {
-      "title": "The EBA delivers simpler, smarter and more proportionate reporting requirements",
-      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-delivers-simpler-smarter-and-more-proportionate-reporting-requirements",
-      "source_name": "European Banking Authority",
-      "summary": "The European Banking Authority (EBA) today published its final proposals to revise and simplify the Implementing Technical Standards (ITS) on supervisory reporting. The proposals deliver a 53% net reduction in reporting data points, alongside lower reporting frequencies, increased proportionality and the integration of parallel data collections. They aim to reduce reporting costs and improve the efficiency of the reporting framework while keeping it fit for supervisory purposes. To support the i",
-      "event_key": "eba-reporting-simplification-its-revision",
-      "score": 82,
+      "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
+      "source_url": "https://azure.microsoft.com/updates?id=583590",
+      "source_name": "Azure Service Updates",
+      "summary": "Private network gateway for Azure Databricks is now generally\navailable. It connects Azure Databricks serverless compute to resources in a\ncustomer's virtual network (VNet), and to networks connected to it, through a\nsingle managed gateway. Customers can",
+      "event_key": "azure-databricks-private-network-gateway-ga",
+      "score": 84,
       "relevance": 4,
-      "why_relevant": "EBA:n raportti voi muuttaa pankkiasiakkaiden sääntelyraportoinnin datavaatimuksia ja siten vaikuttaa siihen, miten rakennat raportointi- ja tiedonkeruuprosessit. ",
+      "why_relevant": "Azure Databricksin serverless-computen yksityinen verkkoportti muuttaa suoraan sitä, miten voit rakentaa asiakkaiden verkkoeristystä ja pääsyrajoja VNetiin ja siihen kytkettyihin verkkoihin.",
       "stream": "datascience-konsultointi",
-      "digest": "datascience-konsultointi/2026-12-18.html",
-      "speech": "Hyvää huomenta ja tervetuloa aamukatsaukseen. Aloitamme tänään tärkeällä tiedolla pankkisektorilta. Euroopan pankkiviranomainen, EBA, on juuri julkistanut uudet, yksinkertaistetut raportointivaatimukset EU:n pankkisektorille. Näiden uusien vaatimusten myötä raportointipisteiden määrä vähenee yli puolella, ja raportointitiheyttä lasketaan. Tämä tarkoittaa merkittävää säästöä pankkien raportointikustannuksissa ja lisää joustavuutta raportointiprosesseissa, mikä voi potentiaalisesti parantaa toiminnan tehokkuutta. Muutokset voivat vaikuttaa siihen, kuinka pankit uudistavat tietojärjestelmiään ja prosessejaan tulevaisuudessa. Asiasta kertoi Euroopan pankkiviranomainen."
+      "digest": "datascience-konsultointi/2026-12-19.html",
+      "speech": "Hyvää huomenta ja tervetuloa aamukatsaukseemme. Aloitamme ammatillisella uutisella teknologiasektorilta. Azure Databricksin Private Network Gateway on nyt yleisesti saatavilla. Tämä uusi ominaisuus mahdollistaa Azure Databricksin serverless-computen yhdistämisen asiakkaiden virtuaalisiin verkkoihin (VNet) ja niiden kanssa yhteydessä oleviin verkkoihin hallitun portin kautta. Tämä on merkittävä parannus, sillä se parantaa verkkoeristyksen ja pääsyrajoitusten hallintaa, mikä on erityisen tärkeää tietoturvatietoisten organisaatioiden, kuten finanssiyritysten, kannalta. Tietoturvan ja hallittavuuden parantuessa asiakkaat voivat optimoida palveluympäristöjään entistä tehokkaammin. Uutisen on julkaissut Azure Service Updates."
     },
     {
-      "title": "POLITICO’s festive roundtable: Europe’s budget baubles and New Year’s resolutions",
-      "source_url": "https://www.politico.eu/podcast/brussels-playbook-podcast/politicos-festive-roundtable-europes-budget-baubles-and-new-years-resolutions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source_name": "Politico Europe",
-      "summary": "It’s not the Christmas present that EU leaders had hoped for. A canceled summit meant to agree on a new long-term budget has left Brussels and the capitals in limbo. As crucial elections in France, Italy and Poland come into view, will the New Year deliver a breakthrough? Host Anne McElvoy looks at how things [&#8230;]",
-      "event_key": "eu-long-term-budget-deadlock",
+      "title": "France's parliament finally passes 2027 budget without a vote",
+      "source_url": "https://www.rfi.fr/en/france/20261219-france-s-parliament-finally-passes-2027-budget-without-a-vote",
+      "source_name": "RFI English",
+      "summary": "The French parliament definitively adopted the 2027 state budget late on Friday after the government used a special provision in the constitution to force it through without a vote. The manoeuvre triggered no-confidence motions from its opponents on the left, but they failed to win enough support.",
+      "event_key": "france-2027-budget-forced-through",
       "score": 88,
       "relevance": 5,
-      "why_relevant": "EU:n pitkäaikaisen budjetin jumittuminen vaikuttaa suoraan rahoitusprioriteetteihin, maatalous- ja koheesiomenoihin sekä siihen, mihin poliittiseen suuntaan unioni voi lähivuosina liikkua.",
+      "why_relevant": "Ranskan budjetin läpivienti ilman äänestystä kertoo hallituksen toimintakyvystä ja budjettipolitiikan valtataistelusta, jotka vaikuttavat suoraan EU:n toiseksi suurimman talouden linjaan ja siten myös euroalueeseen.",
       "stream": "politiikka",
-      "digest": "politiikka/2026-12-18.html",
-      "speech": "Siirrytään Euroopan unionin pitkäaikaisiin budjettikysymyksiin. POLITICO:n mukaan viimeisin budjettikokous jouduttiin perumaan, mikä on jättänyt EU:n ja sen jäsenmaat epävarmaan tilanteeseen. Tämä budjetin umpisolmu on erityisen merkittävä, kun otetaan huomioon tulevat tärkeät vaalit Ranskassa, Italiassa ja Puolassa. Budjetin räjähtävät vaikutukset voivat näkyä maatalous- ja koheesiomenoissa ja muissa EU:n keskeisissä menoissa, mikä voi vaikuttaa jokapäiväiseen elämään ja politiikan suuntaan Euroopassa."
+      "digest": "politiikka/2026-12-19.html",
+      "speech": "Siirrytään nyt Ranskan politiikkaan. Ranskan parlamentti on hyväksynyt vuoden 2027 budjetin ilman äänestystä käyttämällä perustuslain erityissäännöstä. Tämä mahdollisti budjetin läpimenon, vaikka se herätti epäluottamuslauseita vasemmiston keskuudessa. Hallituksen käyttämä erikoismenetelmä kuvastaa poliittista jännitettä ja halua viedä talouslinjaukset läpi vastustuksesta huolimatta. Tällä on merkittäviä vaikutuksia EU:n toiseksi suurimman talouden tulevaisuuden suunnittelulle ja euroalueen vakaudelle. RFI English raportoi asiasta."
     },
     {
-      "title": "TikTok fined record $2 billion by EU over harmful addictive designs - Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5",
+      "title": "European Commission Proposes Circular Economy Act to Strengthen EU Market for Secondary Raw Materials and Harmonize Waste Requirements - The National Law Review",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQamN5eS1XamRZNGRMazU0Y2s2bW54UERqQkh1NVEwd1EwOEJvMXVfQUJ3RUhsS1pIeGRWb1hiQ1IwdDBPZHRuVjNhSmxmTkJsc0g5ZEFaM0pKWU52STE2VVQzMUtWQW9sRlVlWEVJRVBLeTdaUGM0UmF3bGN4Tmo4OUlCNF9mbkFRa2hkLWMzUVlSUk1lcnRKS24wQnJ0MlJoRExLVTF2OWR6cnFscThLdHB3b9IBuAFBVV95cUxOcUtCVElYZElkcUtuc21sRGZkMjF2UGh2UjRFUUpEcDJyVnZpdjFCNExrT1lHajhPZjd0ZmFqN2tDZnkxeHZHcjNiUWExTXJ3VjlJeXkxb09iaVBEd0RKMUc3ejN2WFBNVXJHZnpCOTJwWDJSZk1idzJxdmRmelFuOEhfWUV3bXFBTXdwWnF4ejFhWFpoSG9jN2xrZ1RlWktyejNSNEdic3piaE5oXy0zMmZsejh5bzhK?oc=5",
       "source_name": "Google News: European Commission",
-      "summary": "TikTok fined record $2 billion by EU over harmful addictive designs&nbsp;&nbsp;ReutersTikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app&nbsp;&nbsp;The GuardianTikTok's response to the European Commission's Decision about our DSA Obligations&nbsp;&nbsp;Newsroom | TikTokTikTok fined $2 billion by EU over ‘harmful’ addictive app design&nbsp;&nbsp;CNBCEU slaps TikTok with record €1.91 billion fine over 'addictive design'&nbsp;&nbsp;Le Monde.frEU fines TikTok €1.91 billion ",
-      "event_key": "tiktok-eu-record-fine-dsa",
-      "score": 88,
+      "summary": "European Commission Proposes Circular Economy Act to Strengthen EU Market for Secondary Raw Materials and Harmonize Waste Requirements&nbsp;&nbsp;The National Law Review",
+      "event_key": "eu-circular-economy-act-proposal",
+      "score": 82,
       "relevance": 5,
-      "why_relevant": "EU:n ennätyssakko TikTokille osoittaa, että komissio on valmis käyttämään DSA-sääntelyä aggressiivisesti, mikä vaikuttaa suoraan alustojen compliance- ja riskinhallintalinjauksiin Euroopassa.",
+      "why_relevant": "Komission kiertotalouslaki voi muuttaa EU:n materiaalivirtoja, jätedirektiivien tulkintaa ja sekundääristen raaka-aineiden markkinoita tavalla, joka vaikuttaa suoraan suomalaisiin teollisuus-, kierrätys- ja vientitoimijoihin.",
       "stream": "politiikka",
-      "digest": "politiikka/2026-12-18.html",
-      "speech": "Katsotaanpa seuraavaksi digitaalisen maailman tapahtumia. EU on juuri sakottanut TikTokia peräti kaksi miljardia euroa, syynä on sovelluksen haitalliset, riippuvuutta aiheuttavat suunnitteluelementit. Tämä sakko on merkki EU:n vakavasta suhtautumisesta digitaalisiin palveluihin ja sisältöjen sääntelyyn. Päätös heijastaa Euroopan komission halua valvoa tiukemmin teknologiayhtiöiden toimia, mikä voi ajaa muutkin suuryritykset tiukentamaan käyttäjäkokemuksen hallintaa ja sisältölinjauksiaan Euroopan markkinoilla. Rangaistus toimii myös varoituksena muille sosiaalisen median alustoille ja voi vaikuttaa laajemmin markkinoiden dynamiikkaan. Asiasta uutisoi muun muassa Reuters."
+      "digest": "politiikka/2026-12-19.html",
+      "speech": "Euroopan komissio on esittänyt uuden kiertotalouslain, joka tähtää toissijaisten raaka-aineiden markkinoiden vahvistamiseen ja jätteiden käsittelyvaatimusten yhtenäistämiseen EU:ssa. Tämä lainsäädäntöehdotus tukee kestävän kehityksen tavoitteita ja saattaa tuoda merkittäviä hyötyjä teollisuuden ja kierrätyksen saralla, erityisesti Suomessa, missä kiertotalouteen panostetaan voimakkaasti. Lain on tarkoitus edistää resurssitehokkuutta ja vihreää siirtymää EU:n jäsenvaltioissa, mikä voi synnyttää uusia liiketoimintamahdollisuuksia. Lähteenä Google News: European Commission."
+    },
+    {
+      "title": "Clean ammonia’s cost gap puts EU climate rules to the test [Partner Content]",
+      "source_url": "https://www.rapporteur.com/news/clean-ammonias-cost-gap-puts-eu-climate-rules-to-the-test/",
+      "source_name": "EURACTIV",
+      "summary": "Industry and policymakers agree clean ammonia can help decarbonise fertiliser, chemicals, and shipping, now they outline what revisions to the Renewable Energy Directive and the Emissions Trading System would be needed to make it affordable",
+      "event_key": "eu-clean-ammonia-red-ets-revision",
+      "score": 82,
+      "relevance": 5,
+      "why_relevant": "EU:n uusiutuvan energian ja päästökaupan sääntöjen mahdolliset muutokset voivat suoraan vaikuttaa siihen, millä ehdoilla puhdasta ammoniakkia kannattaa tuottaa, käyttää ja rahoittaa Euroopassa.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-19.html",
+      "speech": "Lopuksi tarkastelemme EU:n ilmastopolitiikkaa. Puhtaan ammoniakin merkitys kasvaa dekarbonisaatiopyrkimyksissä lannoite-, kemikaali- ja laivanrakennusteollisuudessa. Teollisuus ja päättäjät keskustelevat nyt siitä, mitä muutoksia uusiutuvan energian direktiiviin ja päästökauppajärjestelmään tarvitaan, jotta puhdas ammoniakki saadaan taloudellisesti kannattavaksi. Tämä keskustelu korostaa tarvetta sopeuttaa sääntelyä uusiin teknologioihin, jotta EU pystyy saavuttamaan ilmastotavoitteensa. Tämä voi vaikuttaa suoraan siihen, miten vihreään siirtymään investoidaan tulevaisuudessa Euroopassa. Analyysiä tarjoilee EURACTIV."
     }
   ],
-  "audio": "2026-12-18-92fa4d55e72feb1c.mp3"
+  "audio": "2026-12-19-70631729033fa4b2.mp3"
 }

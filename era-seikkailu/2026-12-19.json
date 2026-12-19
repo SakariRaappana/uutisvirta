@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-19",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään uutisissa nousivat esille erityisesti luonnonsuojeluun ja eräperinteisiin liittyvät kysymykset. Joitakin keskeisiä teemoja olivat liittovaltion rahoituksen menetys kalastusryhmälle, sorsakantojen väheneminen Suurten järvien alueella sekä Metsästäjäliitolle ja ampumaradoille myönnetty tukirahoitus.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>‘Take Me Fishing’ -ryhmä on lopettanut toimintansa sen jälkeen, kun liittovaltion rahoitus katkesi. Kalastuksen osanotto väheni ensimmäistä kertaa sitten vuoden 2021, ja asiantuntijat uskovat, että nämä asiat liittyvät yhteen. <a href=\"https://www.outdoorlife.com/conservation/take-me-fishing-campaign-dissolved/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Suurten järvien alueella havaittiin merkittävä sinisorsakantojen väheneminen. Vähenemisen syinä ovat olleet muun muassa metsästykseen liittymätön kuolleisuus ja lisääntymiskyvyn heikkeneminen. <a href=\"https://www.outdoorlife.com/hunting/mallard-populations-have-plummeted-in-the-great-lakes-region/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Puolustusvoimien pitkään odotettu maatalouslaki on viimein hyväksytty. Luonnonsuojelujärjestöt pitävät viiden vuoden kestoista lakia positiivisena uutisena yksityismaiden elinympäristölle. <a href=\"https://www.outdoorlife.com/conservation/congress-passes-farm-bill/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Yhdysvaltain Idahossa on käynnissä rikostutkinta sen jälkeen, kun metsästysretkeläisen neljä lintukoiraa ammuttiin kuoliaaksi julkisella maalla. Koetut tunteet ovat voimakkaita, ja metsästäjä vaatii oikeutta. <a href=\"https://www.outdoorlife.com/hunting/four-bird-dogs-killed-idaho/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Maineessa metsästänyt henkilö teki hengenvaarallisen virheen jahdatessaan peuraa. Virhe johti tilanteeseen, jossa hänen metsästyskaverinsa joutuivat jäljittämään häntä. <a href=\"https://www.outdoorlife.com/survival/i-made-this-mistake-on-a-maine-deer-hunt-and-it-nearly-cost-me-my-life/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Suomen Metsästäjäliitto saa 150 000 euroa tukea luonnon- ja riistanhoitoon. Tuki auttaa liittoa edistämään kestävää riistanhoitoa ja luonnon monimuotoisuutta. <a href=\"https://metsastajaliitto.fi/uutiset/metsastajaliitolle-150-000-euroa-luonnon-ja-riistanhoitoon\">Lue lisää</a></p>\n</li>\n<li>\n<p>Suomen hallitus on myöntänyt ampumaradoille lähes 3,4 miljoonaa euroa tukea. Metsästäjäliitto kiittää valtiovaltaa tästä tuesta, joka edistää turvallisuutta ja ampumataitojen kehitystä. <a href=\"https://metsastajaliitto.fi/uutiset/ampumaradoille-lahes-34-miljoonaa-euroa-valtion-rahoitusta\">Lue lisää</a></p>\n</li>\n<li>\n<p>Suomen Latu on julkaissut ohjeita jään turvallisesta paksuudesta. Vaihteleva talvisää voi tehdä jääolosuhteista arvaamattomia, joten turvallisuusvinkit voivat olla tarpeen jääretkille. <a href=\"https://www.suomenlatu.fi/kuinka-paksu-jaan-pitaa-olla/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 8,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 2211,
+  "output_tokens": 831,
+  "sources": [
+    {
+      "title": "‘Take Me Fishing’ Group Shuts Down After Losing Federal Funding",
+      "url": "https://www.outdoorlife.com/conservation/take-me-fishing-campaign-dissolved/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Mallard Populations Have Plummeted in the Great Lakes Region",
+      "url": "https://www.outdoorlife.com/hunting/mallard-populations-have-plummeted-in-the-great-lakes-region/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Back In the Old Days, Kids Learned to Hunt Jackrabbits",
+      "url": "https://www.outdoorlife.com/hunting/back-in-the-old-days-kids-learned-to-hunt-jackrabbits/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "‘About Damn Time.’ Congress Finally Passes Long-Awaited Farm Bill",
+      "url": "https://www.outdoorlife.com/conservation/congress-passes-farm-bill/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "‘I Want Justice.’ Criminal Investigation Underway After 4 Bird Dogs Shot Dead on Public Land",
+      "url": "https://www.outdoorlife.com/hunting/four-bird-dogs-killed-idaho/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "I Made This Mistake on a Maine Deer Hunt and It Nearly Cost Me My Life",
+      "url": "https://www.outdoorlife.com/survival/i-made-this-mistake-on-a-maine-deer-hunt-and-it-nearly-cost-me-my-life/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Metsästäjäliitolle 150 000 euroa luonnon- ja riistanhoitoon",
+      "url": "https://metsastajaliitto.fi/uutiset/metsastajaliitolle-150-000-euroa-luonnon-ja-riistanhoitoon",
+      "source_name": "Metsästäjäliitto"
+    },
+    {
+      "title": "Ampumaradoille lähes 3,4 miljoonaa euroa valtion rahoitusta",
+      "url": "https://metsastajaliitto.fi/uutiset/ampumaradoille-lahes-34-miljoonaa-euroa-valtion-rahoitusta",
+      "source_name": "Metsästäjäliitto"
+    },
+    {
+      "title": "Presidenttiparille hirvipaisti Metsästäjäliiton joulutervehdyksenä",
+      "url": "https://metsastajaliitto.fi/uutiset/presidenttiparille-hirvipaisti-metsastajaliiton-joulutervehdyksena",
+      "source_name": "Metsästäjäliitto"
+    },
+    {
+      "title": "Kuinka paksu jään pitää olla, että sen päällä voi kävellä, hiihtää tai luistella?",
+      "url": "https://www.suomenlatu.fi/kuinka-paksu-jaan-pitaa-olla/",
+      "source_name": "Suomen Latu"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}
