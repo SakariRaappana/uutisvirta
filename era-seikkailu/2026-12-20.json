@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-20",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään esillä on kiehtova tarina, joka yhdistää erämaan mysteerin ja legendan. Kadonnut metsästäjä, vanha ansastaja ja valtava hirvi ovat luoneet tapahtumien kautta erämaamyytin.</p>\n<h2>Tärkeimmät uutiset</h2>\n<p>Ei tärkeitä uutisia tänään.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Salainen erämaamurhamysteeri on johtanut legendaan valtavasta hirviästä. Vanha ansastaja ja kadonnut metsästäjä ovat osa tätä tarinaa, joka kiehtoo niin selviytyjiä kuin eränkävijöitä. <a href=\"https://www.outdoorlife.com/survival/murder-on-the-muskeg/\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 1,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1431,
+  "output_tokens": 177,
+  "sources": [
+    {
+      "title": "Jouluterveiset Suomen Ladusta – asiakaspalvelu joulutauolla 23.12.–6.1.",
+      "url": "https://www.suomenlatu.fi/suomen-ladun-toimisto-suljettuna-joulun-aikaan-2/",
+      "source_name": "Suomen Latu"
+    },
+    {
+      "title": "A Mysterious Backcountry Murder Led to This Haunting Myth About a Giant Bull Moose",
+      "url": "https://www.outdoorlife.com/survival/murder-on-the-muskeg/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "‘I’ll Never See Another One Like Him.’ Georgia Hunter Tags All-White Dwarf Buck",
+      "url": "https://www.outdoorlife.com/hunting/white-dwarf-buck-georgia/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "This Is Why the Old .308 Winchester Will Never Die",
+      "url": "https://www.outdoorlife.com/guns/308-winchester-rifle-cartridge/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}
