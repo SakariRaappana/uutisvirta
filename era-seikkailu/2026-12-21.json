@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-21",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään esillä ovat merkittävät aiheet liittyen petoeläinten metsästykseen ja turvallisuuteen: Ruotsissa susijahdin annetaan alkaa tammikuussa suunnitelmien mukaisesti, poliisille toimituksia tarjoava yritys on kokenut tietomurron, ja Montana tarjoilee näkökulmia metsästyksestä. Lisäksi tarkastellaan HSM:n metsästysammusten käyttöä harrastajien keskuudessa.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Amerikkalainen biologi Julie Cunningham kertoo metsästäjien valmistautumisesta kesän metsästyskauteen ja antaa vinkkejä hirvisijainteihin ja maastovinkkeihin Montanassa. <a href=\"https://www.rokslide.com/behind-the-check-station-with-montana-biologist-julie-cunningham/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Ruotsin kammarrätt antoi päätöksen, jonka mukaan vuoden 2027 susijahti voi alkaa suunnitellusti 2. tammikuuta. Kammarrättin mukaan jahtia ei tarvitse keskeyttää valitusten käsittelyn ajaksi. <a href=\"https://www.jaktojagare.se/kategorier/nyheter/vargjakten-far-starta-den-2-januari-kammarratten-sager-nej-till-jaktstopp/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Ruotsissa poliisin alihankkija on joutunut kyberhyökkäyksen kohteeksi, mikä on saattanut vaarantaa tietoja jäljestysmetsästäjistä, mukaan lukien osoitteet ja aseluvat. Tapaus tutkitaan ja siitä on ilmoitettu viranomaisille. <a href=\"https://www.jaktojagare.se/kategorier/nyheter/cyberattack-hos-polisleverantor-uppgifter-om-eftersoksjagare-kan-ha-lackt/\">Lue lisää</a></p>\n</li>\n<li>\n<p>HSM:n metsästysammuksia on arvioitu Roksliden artikkelissa, jossa keskitytään ammuksien tarkkuuteen ja käyttäjien omiin kokemuksiin sekä käyttämiin ladattaviin komponentteihin. <a href=\"https://www.rokslide.com/hsm-hunting-ammo-review/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 4,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1783,
+  "output_tokens": 501,
+  "sources": [
+    {
+      "title": "Behind the Check Station with Montana Biologist Julie Cunningham",
+      "url": "https://www.rokslide.com/behind-the-check-station-with-montana-biologist-julie-cunningham/",
+      "source_name": "Rokslide"
+    },
+    {
+      "title": "Entä jos lepo ei löydykään sohvalta?",
+      "url": "https://www.suomenlatu.fi/anna-jouluna-lahjaksi-luontoaikaa-ruutuajan-sijaan/",
+      "source_name": "Suomen Latu"
+    },
+    {
+      "title": "Vargjakten får starta den 2 januari – kammarrätten säger nej till jaktstopp",
+      "url": "https://www.jaktojagare.se/kategorier/nyheter/vargjakten-far-starta-den-2-januari-kammarratten-sager-nej-till-jaktstopp/",
+      "source_name": "Jakt & Jägare"
+    },
+    {
+      "title": "Cyberattack hos polisleverantör – uppgifter om eftersöksjägare kan ha läckt",
+      "url": "https://www.jaktojagare.se/kategorier/nyheter/cyberattack-hos-polisleverantor-uppgifter-om-eftersoksjagare-kan-ha-lackt/",
+      "source_name": "Jakt & Jägare"
+    },
+    {
+      "title": "Top 10 Expeditions of 2026: #10 - New Route on Peru's Hardest Peak",
+      "url": "https://explorersweb.com/top-10-expeditions-of-2026-10-new-route-on-perus-hardest-peak/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "How to Catch Jumbo Yellow Perch Through the Ice This Winter",
+      "url": "https://www.outdoorlife.com/fishing/how-to-catch-jumbo-perch-ice-fishing/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "‘We Don’t Know How It Got There.’ This Angler Caught a Record Blue Catfish From a Region Where They’ve Never Been Documented",
+      "url": "https://www.outdoorlife.com/fishing/florida-record-blue-catfish/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Best Ice Fishing Tips and Tactics for Panfish",
+      "url": "https://www.outdoorlife.com/fishing/best-ice-fishing-tips-and-tactics-for-panfish/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "HSM Hunting Ammo Review",
+      "url": "https://www.rokslide.com/hsm-hunting-ammo-review/",
+      "source_name": "Rokslide"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-21",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään Euroopan pankkiviranomainen (EBA) julkaisi uuden metodologian pienille ja monimutkaisille laitoksille suunnattujen Pillar 3 -julkistusten keskitetylle julkaisemiselle. Lisäksi Korean tasavaltaan sijoittuneessa ihmisoikeuspäivän konferenssissa käsiteltiin ihmisoikeuksia ja tekoälyä.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Euroopan pankkiviranomainen (EBA) on julkaissut metodologian pienten ja monimutkaisten laitosten (SNCIs) Pillar 3 -julkistusten keskitettyä julkaisua varten. <a href=\"https://www.eba.europa.eu/publications-and-media/press-releases/eba-implements-efficient-transparent-and-comparable-pillar-3-disclosure-framework-especially-sncis\">Lue lisää</a></p>\n</li>\n<li>\n<p>Ihmisoikeuksien päivänä järjestetty konferenssi keskusteli ihmisoikeuksista ja tekoälystä, ja sen isäntinä toimivat EU:n Korean tasavallan edustusto, Kanadan suurlähetystö ja Seoul National University AI Policy Initiative. <a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdDJ0MjBFU0RQZHVGaVZTT3ZfbmlmS2hzTG8zelRKaV8zUmo5My1IVUtmY0NMQ05ybmg2Mm51VHpKOHhHeDdoMkEwa0pjTkY4eUxudjdnTVFRNDNTc0ZoTFhNUW92SDF3Zk0yWXZ2YUI4VzJld2tWc0F0OXFFcVVibXhfOWR2V2xLZVI4eFFNTC1QNmZ0Zl9rQTNZOWhoRXRIWGtsUUJZc1p1aWZwVmNqR2U1QUNEVGtzLXF2S0RlQXpQWEcxU2syLVhUeDVVTzRlWktfZHdFX2kxRGg3Ullkc2g1STF2UQ?oc=5\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 2,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1837,
+  "output_tokens": 490,
+  "sources": [
+    {
+      "title": "The EBA implements an efficient, transparent and comparable Pillar 3 disclosure framework, especially for SNCIs",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-implements-efficient-transparent-and-comparable-pillar-3-disclosure-framework-especially-sncis",
+      "source_name": "European Banking Authority"
+    },
+    {
+      "title": "The six worst technologies of 2026",
+      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Human Rights Day Conference: Human Rights & AI co-hosted by the EU Delegation to the Republic of Korea, Embassy of Canada and Seoul National University AI Policy Initiative - EEAS",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdDJ0MjBFU0RQZHVGaVZTT3ZfbmlmS2hzTG8zelRKaV8zUmo5My1IVUtmY0NMQ05ybmg2Mm51VHpKOHhHeDdoMkEwa0pjTkY4eUxudjdnTVFRNDNTc0ZoTFhNUW92SDF3Zk0yWXZ2YUI4VzJld2tWc0F0OXFFcVVibXhfOWR2V2xLZVI4eFFNTC1QNmZ0Zl9rQTNZOWhoRXRIWGtsUUJZc1p1aWZwVmNqR2U1QUNEVGtzLXF2S0RlQXpQWEcxU2syLVhUeDVVTzRlWktfZHdFX2kxRGg3Ullkc2g1STF2UQ?oc=5",
+      "source_name": "Google News: EU AI Act"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}
