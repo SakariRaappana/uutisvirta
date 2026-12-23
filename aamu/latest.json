@@ -1,33 +1,72 @@
 {
-  "date": "2026-12-21",
-  "transcript": "Hyvää huomenta ja tervetuloa aamun uutiskatsaukseen. Aloitamme Euroopan puolustusteollisuuden parista. Euroopan komissio on myöntänyt 61,2 miljoonaa euroa rahoitusta Euroopan puolustusteollisuuden ohjelman yhteisiin hankintoihin. Tämän rahoituksen avulla pyritään vahvistamaan EU:n sotilaallista omavaraisuutta ja parantamaan jäsenmaiden välistä koordinointikykyä. Tämä askel viittaa siihen, että Euroopan unioni pyrkii vähentämään riippuvuuttaan kolmansista maista puolustusteollisuuden osalta, mikä voi kiinnostaa sekä poliittisia päättäjiä että puolustusalan toimijoita laajemmin.\n\nSeuraavaksi siirrymme kiertotalouteen liittyviin uutisiin Euroopassa. EURACTIV raportoi, että Jean Hornain ja Michel Derdevet ovat esittäneet EU-tason Circular Economy Act -lakialoitteen, joka tähtää tuottajan vastuun vahvistamiseen ja sekundääriraaka-aineiden markkinoiden kehittämiseen. Tavoitteena on tehdä kiertotaloudesta EU:n kilpailukyvyn kulmakivi ja antaa se tuki strategiselle autonomialle. Tämä lainsäädäntö voisi muuttaa merkittävästi yritysten sääntely- ja investointiympäristöä sekä raaka-aineiden saatavuutta, mikä on erityisen relevanttia yritysmaailmalle ja kestävän kehityksen edistämiselle.",
+  "date": "2026-12-23",
+  "transcript": "Hyvää huomenta ja tervetuloa aamun uutiskatsaukseen. Aloitamme tärkeällä uutisella tietoturva-alalta. Microsoft Security Blog on raportoinut Storm-3429-nimisen uhkan, joka käyttää valtuutettuja tunnuksia Ivanti-integraatioista murtautuakseen Microsoft Graph -järjestelmään. Tämä mahdollistaa hyökkääjille pääsyn arkaluonteisiin sähköpostitietoihin ja tiedustelutietojen keräämisen. Organisaatiot, jotka luottavat näihin palveluihin, voivat altistua merkittäville tietoturvariskeille, mikä korostaa parempien valvontamekanismien tarvetta pilvi-infrastruktuurissa.\n\nSeuraavaksi pankkisääntelyyn: Euroopan pankkiviranomainen, EBA, on ehdottanut kohdennettuja yksinkertaistuksia luottoriskipuitteiston parantamiseksi. Tavoitteena on lisätä järjestelmän tehokkuutta ja riskitietoisuutta samalla säilyttäen taloudellinen vakaus. Nämä muutokset voivat merkittävästi vaikuttaa pankkien toimintaan, vähentäen hallinnollista taakkaa ja kustannuksia. Tämä on erityisen tärkeää finanssialan toimijoille, jotka joutuvat sopeutumaan uusiin sääntelykehyksiin.\n\nKatsotaanpa seuraavaksi merkittävää uutista verkkokehittämisen ja tietoturvan alalta. Node.js-alustasta on löydetty kriittinen JSON.parse-haavoittuvuus, joka mahdollistaa sovellusten kaatamisen ja jopa haitallisen koodin suorittamisen. Tämä lisää painetta kehittäjille päivittää ohjelmistojaan ja ylläpitää korkeaa tietoturvatasoa. Kehittäjien tulisi ryhtyä välittömiin toimenpiteisiin korjauspakettien eli päivitysten asentamiseksi suojellakseen järjestelmiä potentiaalisilta hyökkäyksiltä.\n\nEU:n kiertotalous on seuraavana listalla. Euroopan komissio on esitellyt uuden kiertotalousasetuksen, jolla pyritään vahvistamaan kierrätysraaka-aineiden markkinoita ja yhdenmukaistamaan jätehuollon vaatimukset. Tämä kehitys voi johtaa kestävän kehityksen käytäntöjen laajempaan omaksumiseen, tarjoten uusia taloudellisia mahdollisuuksia kiertotalouteen investoiville yrityksille. Toteutuessaan asetus voi merkittävästi vaikuttaa teollisuuden ja yritysten kilpailukykyyn Euroopassa.\n\nLopuksi tarkastellaan Kiinan harvinaisia maametalleja koskevaa tilannetta. The Guardian raportoi, että Kiina saattaa suunnitella harvinaisten maametallien vientikieltoa, mikä olisi vastaus Yhdysvaltojen tekemiin rajoituksiin tekoälysirujen viennissä. Jos tämä toteutuu, se voi nostaa maametallien hintoja ja vaikuttaa merkittävästi globaalien toimitusketjujen toimintaan, erityisesti korkean teknologian teollisuudessa. Tämä voi aiheuttaa muutoksia yritysten hankintaketjuihin ja tuotantostrategioihin ympäri maailmaa.",
   "topics": [
     {
-      "title": "Commission allocates €61.2 million to boost Europe's Common Procurement under the European Defence Industry Programme - https://defence-industry-space.ec.europa.eu/",
-      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY245QXhfYVBiTWtzNEZXc3ZYbUNmU0VmNmF2M0k4RHVwYkxfZnNiLXVvT0xMVjVhNzY2dW9TejRnQnluX3BnZjhyVnJIV2M3VTNtclIwdWFOc3E1ZFpvcGpPdnA1UWJRN21pbXJBTkJxT1RDQmgwblFhMXp3OUs2amFIT2hzSVVZelJLYkUwS0wzLVdPeHN4WXo5LWNFd1o3WHlKTHBrWDlSMnliNWw4SE5TUTBGZUJFbEpSRVAzVElaQnJaVGJNamNXYVV3c1VSZWFpNkJNcUJEMWVoMUxrQ3hPQUhHekt5dUNOa3k2OA?oc=5",
-      "source_name": "Google News: European Commission",
-      "summary": "Commission allocates €61.2 million to boost Europe's Common Procurement under the European Defence Industry Programme&nbsp;&nbsp;https://defence-industry-space.ec.europa.eu/",
-      "event_key": "eu-common-procurement-edip-funding",
-      "score": 84,
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "source_name": "Microsoft Security Blog",
+      "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.\nThe post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog.",
+      "event_key": "storm-3429-ivanti-entra-graph-recon",
+      "score": 93,
       "relevance": 5,
-      "why_relevant": "EU:n yhteishankintojen rahoitus puolustusalan ohjelmassa kertoo, mihin suuntaan unionin puolustusteollisuus integroituu ja millaisia hankintoja jäsenmailta todennäköisesti odotetaan lähivuosina.",
-      "stream": "politiikka",
-      "digest": "politiikka/2026-12-21.html",
-      "speech": "Hyvää huomenta ja tervetuloa aamun uutiskatsaukseen. Aloitamme Euroopan puolustusteollisuuden parista. Euroopan komissio on myöntänyt 61,2 miljoonaa euroa rahoitusta Euroopan puolustusteollisuuden ohjelman yhteisiin hankintoihin. Tämän rahoituksen avulla pyritään vahvistamaan EU:n sotilaallista omavaraisuutta ja parantamaan jäsenmaiden välistä koordinointikykyä. Tämä askel viittaa siihen, että Euroopan unioni pyrkii vähentämään riippuvuuttaan kolmansista maista puolustusteollisuuden osalta, mikä voi kiinnostaa sekä poliittisia päättäjiä että puolustusalan toimijoita laajemmin."
+      "why_relevant": "Tämä paljastaa käytännön hyökkäysketjun Microsoft Entra- ja Graph-ympäristöissä sekä antaa konkreettiset tutkinta- ja torjuntaohjeet, jotka vaikuttavat suoraan asiakkaiden identiteetti- ja mailbox-suojaukseen.",
+      "stream": "datascience-konsultointi",
+      "digest": "datascience-konsultointi/2026-12-23.html",
+      "speech": "Hyvää huomenta ja tervetuloa aamun uutiskatsaukseen. Aloitamme tärkeällä uutisella tietoturva-alalta. Microsoft Security Blog on raportoinut Storm-3429-nimisen uhkan, joka käyttää valtuutettuja tunnuksia Ivanti-integraatioista murtautuakseen Microsoft Graph -järjestelmään. Tämä mahdollistaa hyökkääjille pääsyn arkaluonteisiin sähköpostitietoihin ja tiedustelutietojen keräämisen. Organisaatiot, jotka luottavat näihin palveluihin, voivat altistua merkittäville tietoturvariskeille, mikä korostaa parempien valvontamekanismien tarvetta pilvi-infrastruktuurissa."
     },
     {
-      "title": "Making the Circular Economy Act a true driver of European competitiveness and strategic autonomy [Promoted Content]",
-      "source_url": "https://www.rapporteur.com/opinion/making-the-circular-economy-act-a-true-driver-of-european-competitiveness-and-strategic-autonomy/",
-      "source_name": "EURACTIV",
-      "summary": "Following Confrontations Europe’s conference “Circular Europe: From Ambition to Industrial Reality”, Jean Hornain and Michel Derdevet advocate for a Circular Economy Act that strengthens producer responsibility, develops markets for secondary raw materials and makes circularity a cornerstone of European competitiveness and strategic autonomy.",
-      "event_key": "eu-circular-economy-act",
-      "score": 0,
+      "title": "​The EBA proposes targeted simplification of the EU credit risk framework to enhance efficiency and risk sensitivity while preserving prudential soundness",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplification-eu-credit-risk-framework-enhance-efficiency-and-risk",
+      "source_name": "European Banking Authority",
+      "summary": "​The European Banking Authority (EBA) today published five reports covering the prudential treatment of specialised lending exposures, securities financing transactions (SFTs) and leasing exposures under the Capital Requirements Regulation (CRR). The reports propose targeted improvements to simplify the EU credit risk framework, enhance its efficiency and risk-sensitivity, and reduce unnecessary complexity, while preserving prudential soundness and maintaining broad alignment with international ",
+      "event_key": "eba-targeted-simplification-credit-risk-framework",
+      "score": 88,
       "relevance": 5,
-      "why_relevant": "EU:n kiertotalouslaki voi muuttaa yritysten sääntely- ja investointiympäristöä sekä raaka-aineiden saatavuutta, mikä on suoraan relevanttia talous- ja politiikkaseurannassa.",
+      "why_relevant": "EBA:n ehdottama CRR-viitekehyksen kohdennettu yksinkertaistus voi muuttaa suoraan pankkiasiakkaiden luottoriskimallien, SFT-käsittelyn ja leasing-altistusten toteutustapaa sekä pääomavaikutusten arviointia.",
+      "stream": "datascience-konsultointi",
+      "digest": "datascience-konsultointi/2026-12-23.html",
+      "speech": "Seuraavaksi pankkisääntelyyn: Euroopan pankkiviranomainen, EBA, on ehdottanut kohdennettuja yksinkertaistuksia luottoriskipuitteiston parantamiseksi. Tavoitteena on lisätä järjestelmän tehokkuutta ja riskitietoisuutta samalla säilyttäen taloudellinen vakaus. Nämä muutokset voivat merkittävästi vaikuttaa pankkien toimintaan, vähentäen hallinnollista taakkaa ja kustannuksia. Tämä on erityisen tärkeää finanssialan toimijoille, jotka joutuvat sopeutumaan uusiin sääntelykehyksiin."
+    },
+    {
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "source_name": "Microsoft Security Blog",
+      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.\nThe post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog.",
+      "event_key": "nodejs-json-parse-cve-2026-143945",
+      "score": 86,
+      "relevance": 4,
+      "why_relevant": "Node.js:n kriittinen JSON.parse-haavoittuvuus voi pakottaa päivittämään agentti- ja käyttöliittymäpalveluita nopeasti, jos teillä on Node-pohjaisia tuotantokomponentteja tai työkaluintegraatioita.",
+      "stream": "datascience-konsultointi",
+      "digest": "datascience-konsultointi/2026-12-23.html",
+      "speech": "Katsotaanpa seuraavaksi merkittävää uutista verkkokehittämisen ja tietoturvan alalta. Node.js-alustasta on löydetty kriittinen JSON.parse-haavoittuvuus, joka mahdollistaa sovellusten kaatamisen ja jopa haitallisen koodin suorittamisen. Tämä lisää painetta kehittäjille päivittää ohjelmistojaan ja ylläpitää korkeaa tietoturvatasoa. Kehittäjien tulisi ryhtyä välittömiin toimenpiteisiin korjauspakettien eli päivitysten asentamiseksi suojellakseen järjestelmiä potentiaalisilta hyökkäyksiltä."
+    },
+    {
+      "title": "European Commission Proposes Circular Economy Act to Strengthen EU Market for Secondary Raw Materials and Harmonize Waste Requirements - JD Supra",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmM0MFVJMkFDUUF6UE95YXF4bVFTblp2dm9fd1NzLWo0Y2RMS3QtTlp4MHhjQjdxa2E0M1R2dU16akJnVmJpNDNMSnQ3ZjB3U3ExT1NaV24zQjY5M1Q2dDV3MkEwT2h3WGJ6aERfc1h5dlpmbm9NMVVhM09DXzk5c1ZzaEJ1VFk?oc=5",
+      "source_name": "Google News: European Commission",
+      "summary": "European Commission Proposes Circular Economy Act to Strengthen EU Market for Secondary Raw Materials and Harmonize Waste Requirements&nbsp;&nbsp;JD Supra",
+      "event_key": "eu-circular-economy-act-proposal",
+      "score": 0,
+      "relevance": 4,
+      "why_relevant": "Komission ehdotus voi muuttaa EU:ssa kierrätysraaka-aineiden markkinoita ja jätevaatimuksia tavalla, joka vaikuttaa suoraan suomalaisiin teollisuus-, kierrätys- ja investointipäätöksiin.",
       "stream": "politiikka",
-      "digest": "politiikka/2026-12-21.html",
-      "speech": "Seuraavaksi siirrymme kiertotalouteen liittyviin uutisiin Euroopassa. EURACTIV raportoi, että Jean Hornain ja Michel Derdevet ovat esittäneet EU-tason Circular Economy Act -lakialoitteen, joka tähtää tuottajan vastuun vahvistamiseen ja sekundääriraaka-aineiden markkinoiden kehittämiseen. Tavoitteena on tehdä kiertotaloudesta EU:n kilpailukyvyn kulmakivi ja antaa se tuki strategiselle autonomialle. Tämä lainsäädäntö voisi muuttaa merkittävästi yritysten sääntely- ja investointiympäristöä sekä raaka-aineiden saatavuutta, mikä on erityisen relevanttia yritysmaailmalle ja kestävän kehityksen edistämiselle."
+      "digest": "politiikka/2026-12-23.html",
+      "speech": "EU:n kiertotalous on seuraavana listalla. Euroopan komissio on esitellyt uuden kiertotalousasetuksen, jolla pyritään vahvistamaan kierrätysraaka-aineiden markkinoita ja yhdenmukaistamaan jätehuollon vaatimukset. Tämä kehitys voi johtaa kestävän kehityksen käytäntöjen laajempaan omaksumiseen, tarjoten uusia taloudellisia mahdollisuuksia kiertotalouteen investoiville yrityksille. Toteutuessaan asetus voi merkittävästi vaikuttaa teollisuuden ja yritysten kilpailukykyyn Euroopassa."
+    },
+    {
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "source_url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "source_name": "The Guardian — World",
+      "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictionsChina is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, potentially giving it leverage over semiconductor manufacturers worldwide, including in",
+      "event_key": "china-rare-earth-export-ban-us-chip-curbs",
+      "score": 0,
+      "relevance": 4,
+      "why_relevant": "Kiina harkitsee harvinaisten maametallien vientirajoituksia vastauksena Yhdysvaltojen sirupakotteisiin, mikä voi suoraan kiristää Euroopan teollisuuden raaka-ainesaantia ja pakottaa varautumaan toimitusketjuriskeihin.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-23.html",
+      "speech": "Lopuksi tarkastellaan Kiinan harvinaisia maametalleja koskevaa tilannetta. The Guardian raportoi, että Kiina saattaa suunnitella harvinaisten maametallien vientikieltoa, mikä olisi vastaus Yhdysvaltojen tekemiin rajoituksiin tekoälysirujen viennissä. Jos tämä toteutuu, se voi nostaa maametallien hintoja ja vaikuttaa merkittävästi globaalien toimitusketjujen toimintaan, erityisesti korkean teknologian teollisuudessa. Tämä voi aiheuttaa muutoksia yritysten hankintaketjuihin ja tuotantostrategioihin ympäri maailmaa."
     }
   ],
-  "audio": "2026-12-21-32091ef61afe17ec.mp3"
+  "audio": "2026-12-23-415fb19c53339fe7.mp3"
 }

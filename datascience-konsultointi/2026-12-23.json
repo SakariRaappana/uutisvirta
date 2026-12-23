@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-23",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään EBA esitteli ehdotuksia EU:n luottoriskipuitteiston yksinkertaistamiseksi, Microsoft raportoi Storm-3429-hyökkäysten kohdentumisesta Ivanti-integraatioihin, ja Node.js:n JSON.parse-haavoittuvuus nostettiin esiin. Lisäksi esillä olivat InterXionin DORA-valitukseen liittyvä päätös ja EBA:n päivitetyt ohjeet varjopankkiin liittyvistä altistuksista.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>EBA ehdottaa EU:n luottoriskipuitteiston yksinkertaistamista</h3>\n<p>Euroopan pankkiviranomainen (EBA) on ehdottanut kohdennettuja yksinkertaistuksia EU:n luottoriskipuitteistoon. Tavoitteena on parantaa järjestelmän tehokkuutta ja riskitietoisuutta säilyttäen samalla taloudellinen vakaus. Ehdotukset sisältävät muun muassa parannuksia raportointivaatimuksiin ja riskin arviointimenetelmiin, joiden uskotaan helpottavan pankkien hallinnollista taakkaa. Tämä muutos voi vaikuttaa merkittävästi rahoitusalan teknologisiin ratkaisuihin ja vähentää monimutkaisuutta asiakkaiden ratkaisuissa. <strong><a href=\"https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplification-eu-credit-risk-framework-enhance-efficiency-and-risk\">Lue alkuperäinen →</a></strong></p>\n<h3>Storm-3429 käyttää AOF:ja ja kohdistaa Ivanti-integrointitunnukset</h3>\n<p>Microsoft Security Blog raportoi Storm-3429-nimisen uhkan, joka käyttää AOF-tekniikoita Ivanti-integrointitunnusten hyödyntämiseksi. Tämä mahdollistaa pääsyn Microsoft Graph -palveluun ja sähköpostilaatikoihin. Hyökkääjät pyrkivät keräämään tiedustelutietoa ja käyttämään valtuutettuja pääsyoikeuksia, mikä korostaa integraatioturvallisuuden merkitystä varsinkin finanssialan ohjelmistoissa ja infrastruktuurissa. Tämä havainto voi vaikuttaa asiakkaiden tietoturvakäytäntöihin ja vaatii parempia valvontamekanismeja pilvipohjaisissa järjestelmissä. <strong><a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/\">Lue alkuperäinen →</a></strong></p>\n<h3>Suojautuminen Node.js:n kriittistä JSON.parse-haavoittuvuutta vastaan</h3>\n<p>Node.js:stä on löydetty kriittinen haavoittuvuus (CVE-2026-143945), joka mahdollistaa hyökkääjien kaataa sovelluksia hyödyntämällä JSON.parse-toimintoa. Tämä haavoittuvuus voi johtaa järjestelmän epävakaisuuteen ja palvelunestohyökkäyksiin, mikä edellyttää välitöntä päivittämistä ja varautumista kehittäjiltä. Tällaisissa haavoittuvuuksissa on tärkeää, että kehittäjät pitävät kirjasto- ja ohjelmistokirjastonsa ajan tasalla ja noudattavat parhaimpia turvallisuuskäytäntöjä. <strong><a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Euroopan rahoitusvalvontaviranomaisten yhteinen valituslautakunta hylkäsi InterXionin valituksen DORA:n nimeämiseen liittyen, vahvistaen aiemman päätöksen. <a href=\"https://www.eba.europa.eu/publications-and-media/press-releases/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation\">Lue lisää</a></li>\n<li>EBA julkisti päivitetyt ohjeet varjopankkialtistusten rajoista, määrittäen miten laitosten tulee hallita näihin liittyviä riskejä. <a href=\"https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-amended-guidelines-limits-exposures-shadow-banking-entities\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 5,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 4086,
+  "output_tokens": 980,
+  "sources": [
+    {
+      "title": "This astrophysicist’s techniques could reveal the very first stars",
+      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "​The EBA proposes targeted simplification of the EU credit risk framework to enhance efficiency and risk sensitivity while preserving prudential soundness",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplification-eu-credit-risk-framework-enhance-efficiency-and-risk",
+      "source_name": "European Banking Authority"
+    },
+    {
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "source_name": "Microsoft Security Blog"
+    },
+    {
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "source_name": "Microsoft Security Blog"
+    },
+    {
+      "title": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation",
+      "source_name": "European Banking Authority"
+    },
+    {
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "​The EBA publishes amended Guidelines on limits on exposures to shadow banking entities",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-amended-guidelines-limits-exposures-shadow-banking-entities",
+      "source_name": "European Banking Authority"
+    }
+  ],
+  "homepage_candidates": [
+    {
+      "title": "​The EBA proposes targeted simplification of the EU credit risk framework to enhance efficiency and risk sensitivity while preserving prudential soundness",
+      "source_name": "European Banking Authority",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplification-eu-credit-risk-framework-enhance-efficiency-and-risk",
+      "published_at": "2026-12-23T09:00:00+00:00",
+      "summary": "​The European Banking Authority (EBA) today published five reports covering the prudential treatment of specialised lending exposures, securities financing transactions (SFTs) and leasing exposures under the Capital Requirements Regulation (CRR). The reports propose targeted improvements to simplify",
+      "why_relevant": "EBA:n ehdottama CRR-viitekehyksen kohdennettu yksinkertaistus voi muuttaa suoraan pankkiasiakkaiden luottoriskimallien, SFT-käsittelyn ja leasing-altistusten toteutustapaa sekä pääomavaikutusten arviointia.",
+      "homepage_eligible": true,
+      "homepage_score": 88,
+      "keep_days": 5,
+      "personal_relevance": 5,
+      "strategic_importance": 5,
+      "actionability": 4,
+      "novelty": 4,
+      "event_key": "eba-targeted-simplification-credit-risk-framework",
+      "category": "tärkea"
+    },
+    {
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "published_at": "2026-12-23T03:35:12+00:00",
+      "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.\nThe post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on",
+      "why_relevant": "Tämä paljastaa käytännön hyökkäysketjun Microsoft Entra- ja Graph-ympäristöissä sekä antaa konkreettiset tutkinta- ja torjuntaohjeet, jotka vaikuttavat suoraan asiakkaiden identiteetti- ja mailbox-suojaukseen.",
+      "homepage_eligible": true,
+      "homepage_score": 93,
+      "keep_days": 4,
+      "personal_relevance": 5,
+      "strategic_importance": 5,
+      "actionability": 5,
+      "novelty": 5,
+      "event_key": "storm-3429-ivanti-entra-graph-recon",
+      "category": "tärkea"
+    },
+    {
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "published_at": "2026-12-23T02:43:08+00:00",
+      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.\nThe post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog.",
+      "why_relevant": "Node.js:n kriittinen JSON.parse-haavoittuvuus voi pakottaa päivittämään agentti- ja käyttöliittymäpalveluita nopeasti, jos teillä on Node-pohjaisia tuotantokomponentteja tai työkaluintegraatioita.",
+      "homepage_eligible": true,
+      "homepage_score": 86,
+      "keep_days": 3,
+      "personal_relevance": 4,
+      "strategic_importance": 4,
+      "actionability": 5,
+      "novelty": 5,
+      "event_key": "nodejs-json-parse-cve-2026-143945",
+      "category": "tärkea"
+    }
+  ],
+  "briefing_items": [
+    {
+      "title": "​The EBA proposes targeted simplification of the EU credit risk framework to enhance efficiency and risk sensitivity while preserving prudential soundness",
+      "source_url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-simplification-eu-credit-risk-framework-enhance-efficiency-and-risk",
+      "source_name": "European Banking Authority",
+      "summary": "​The European Banking Authority (EBA) today published five reports covering the prudential treatment of specialised lending exposures, securities financing transactions (SFTs) and leasing exposures under the Capital Requirements Regulation (CRR). The reports propose targeted improvements to simplify the EU credit risk framework, enhance its efficiency and risk-sensitivity, and reduce unnecessary complexity, while preserving prudential soundness and maintaining broad alignment with international ",
+      "event_key": "eba-targeted-simplification-credit-risk-framework",
+      "score": 88,
+      "relevance": 5,
+      "why_relevant": "EBA:n ehdottama CRR-viitekehyksen kohdennettu yksinkertaistus voi muuttaa suoraan pankkiasiakkaiden luottoriskimallien, SFT-käsittelyn ja leasing-altistusten toteutustapaa sekä pääomavaikutusten arviointia."
+    },
+    {
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "source_name": "Microsoft Security Blog",
+      "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.\nThe post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog.",
+      "event_key": "storm-3429-ivanti-entra-graph-recon",
+      "score": 93,
+      "relevance": 5,
+      "why_relevant": "Tämä paljastaa käytännön hyökkäysketjun Microsoft Entra- ja Graph-ympäristöissä sekä antaa konkreettiset tutkinta- ja torjuntaohjeet, jotka vaikuttavat suoraan asiakkaiden identiteetti- ja mailbox-suojaukseen."
+    },
+    {
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "source_name": "Microsoft Security Blog",
+      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.\nThe post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog.",
+      "event_key": "nodejs-json-parse-cve-2026-143945",
+      "score": 86,
+      "relevance": 4,
+      "why_relevant": "Node.js:n kriittinen JSON.parse-haavoittuvuus voi pakottaa päivittämään agentti- ja käyttöliittymäpalveluita nopeasti, jos teillä on Node-pohjaisia tuotantokomponentteja tai työkaluintegraatioita."
+    }
+  ]
+}

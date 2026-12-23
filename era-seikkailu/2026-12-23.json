@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-23",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään erämaailmassa kerrotaan YETI Skala -reppujen testituloksista, legendaarisesta hiihtoretkestä Mount Everestillä, gemsok-kuulutuksista Lännessä ja metsästyslupien hintojen noususta Yhdysvalloissa. Erilaiset varusteet ja sääntelyt herättävät kiinnostusta eräseikkailuiden harrastajissa.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Rokslider sivustolla arvioitiin YETI Skala 32L ja 50L reppuja, joita testattiin kesän aikana useilla retkillä. Reppuja käytettiin hyödyksi tiedustelumatkoilla ja patikoinneissa. <a href=\"https://www.rokslide.com/yeti-skala-32l-and-50l-backpack-review/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Bartek Ziemski teki vaikuttavan suorituksen laskettelemalla ilman happea Mount Everestin ja Lhotsen alas, mikä nosti hänet vuoden 2026 kymmenen parhaan retken listalle. <a href=\"https://explorersweb.com/top-10-expeditions-of-2026-8-bartek-ziemski-skis-everest/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Uuden tutkimuksen mukaan afrikkalainen antilooppilaji, gemsok, voisi laajentaa elinalueitaan Yhdysvalloissa. Tutkimus ei kuitenkaan ota huomioon metsästäjien roolia tässä kehityksessä. <a href=\"https://www.outdoorlife.com/conservation/gemsbok-american-west/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Metsästys- ja kalastuslupien hinnat ovat nousussa Yhdysvalloissa muun muassa inflaation, vähäisten verokertymien ja paikoin pienenevien eläinkantojen vuoksi. Tästä syystä peuralupa voi nykyään maksaa jopa 678 dollaria. <a href=\"https://www.outdoorlife.com/conservation/hunting-license-fee-increases/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 4,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1716,
+  "output_tokens": 451,
+  "sources": [
+    {
+      "title": "YETI Skala 32L and 50L Backpack Review",
+      "url": "https://www.rokslide.com/yeti-skala-32l-and-50l-backpack-review/",
+      "source_name": "Rokslide"
+    },
+    {
+      "title": "Top 10 Expeditions of 2026: #8 - Bartek Ziemski Skis Everest",
+      "url": "https://explorersweb.com/top-10-expeditions-of-2026-8-bartek-ziemski-skis-everest/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "A New Study Says Nonnative Gemsbok Could Take Over the West. It Forgot to Account for Hunters",
+      "url": "https://www.outdoorlife.com/conservation/gemsbok-american-west/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "The Best Kayak Fishing Tips from a Pro Angler",
+      "url": "https://www.outdoorlife.com/fishing/the-best-kayak-fishing-tips-from-a-pro-angler/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "A $678 Deer Tag? Here’s Why Hunting (and Fishing) Licenses Are Soaring",
+      "url": "https://www.outdoorlife.com/conservation/hunting-license-fee-increases/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Suomen Ladun hallitus valitsi varapuheenjohtajat vuodelle 2027",
+      "url": "https://www.suomenlatu.fi/suomen-ladun-hallitus-valitsi-varapuheenjohtajat-vuodelle-2027/",
+      "source_name": "Suomen Latu"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}
