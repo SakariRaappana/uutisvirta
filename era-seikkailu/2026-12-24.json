@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-24",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään esitellään huolta Kiinan reaktiosta Everestin West Ridge -reittiin ja keskustellaan maalla liikkumista rajoittavien säädösten mahdollisesta kumoamisesta Yhdysvaltain julkisilla mailla. Duck hunting -kiväärit ja YETI-reput ovat testeissä, sekä huomioidaan havaitut viat 22 Creedmoor -patruunassa.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Everestin West Ridge -reitti aiheuttaa huolta, sillä se ei ole vain kiipeilyllinen haaste, vaan voi myös johtaa diplomatiaongelmiin Kiinan kanssa, mikä voi vaikuttaa tuleviin kiipeilyluviin. <a href=\"https://explorersweb.com/everest-west-ridge-expeditions-raise-concern-about-chinas-reaction/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Outdoor Life on testannut parhaita sorsanmetsästykseen tarkoitettuja haulikkoja vuosien varrella, ja esittelee 11 parasta asettaan, jotka on testattu sekä radalla että maastossa. <a href=\"https://www.outdoorlife.com/guns/best-duck-guns-field-tested/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Yhdysvaltain Bureau of Land Management (BLM) harkitsee maastoajoneuvojen, kuten mönkijöiden ja moottorikelkkojen sallimista aiemmin rajatuilla julkisilla maa-alueilla, mikä voi uhata julkisilla mailla tapahtuvaa metsästystä. <a href=\"https://www.outdoorlife.com/conservation/blm-lift-off-roading-restrictions/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Testausten aikana on havaittu, että 22 Creedmoor -patruunoissa, vaikka ne tarjoavatkin ennennäkemätöntä ballistista suorituskykyä, voi esiintyä luodin epävakautta, mikä saattaa heikentää metsästystuloksia. <a href=\"https://www.outdoorlife.com/guns/we-found-a-hidden-flaw-in-the-22-creedmoor/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Rokslide arvioi YETI Skala -reppuja (32L ja 50L) käytännön testeissä kesän aikana. Repun mukavuutta ja käytännöllisyyttä arvioitiin useilla retkillä ja tiedustelumatkoilla. <a href=\"https://www.rokslide.com/yeti-skala-32l-and-50l-backpack-review/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 5,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1799,
+  "output_tokens": 551,
+  "sources": [
+    {
+      "title": "Everest West Ridge Expeditions Raise Concern About China's Reaction",
+      "url": "https://explorersweb.com/everest-west-ridge-expeditions-raise-concern-about-chinas-reaction/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "KRÖNIKA: Vin och drever med hög svansföring",
+      "url": "https://www.jaktojagare.se/kategorier/opinion/kronika-vin-och-drever-med-hog-svansforing/",
+      "source_name": "Jakt & Jägare"
+    },
+    {
+      "title": "The 11 Best Duck Hunting Shotguns, Tested on the Range and in the Field",
+      "url": "https://www.outdoorlife.com/guns/best-duck-guns-field-tested/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "‘A Major Threat to Public-Land Hunting.’ BLM to Lift Off-Roading Restrictions in Some Wilderness Areas",
+      "url": "https://www.outdoorlife.com/conservation/blm-lift-off-roading-restrictions/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "I Found An Interesting Flaw When Range Testing the 22 Creedmoor",
+      "url": "https://www.outdoorlife.com/guns/we-found-a-hidden-flaw-in-the-22-creedmoor/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "How to Book a Guided Fishing Trip — Without Getting Totally Ripped Off",
+      "url": "https://www.outdoorlife.com/fishing/how-to-book-a-guided-fishing-trip-without-getting-totally-ripped-off/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "My Dad’s Trophy Buck Was Stolen from Deer Camp. I Resolved to Bring It Back",
+      "url": "https://www.outdoorlife.com/hunting/dads-trophy-buck/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "YETI Skala 32L and 50L Backpack Review",
+      "url": "https://www.rokslide.com/yeti-skala-32l-and-50l-backpack-review/",
+      "source_name": "Rokslide"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}

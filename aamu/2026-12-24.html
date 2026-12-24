@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aamukatsaus 2026-12-24 · Uutisvirta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #F0F1EB;
+      --surface: #E7E9E2;
+      --border: #C6CAC0;
+      --rule: #1B1D19;
+      --text: #191C18;
+      --muted: #6A6F65;
+      --accent: #3A6558;
+      --accent-pale: #C6D8D3;
+      --accent-border: #7AB0A4;
+      --stamp: #8A4C34;
+      --font-mono: "Courier Prime", "Courier New", Courier, monospace;
+      --font-serif: "Lora", Georgia, serif;
+      --font-display: "Playfair Display", Georgia, serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121519;
+        --surface: #1A1E22;
+        --border: #282D31;
+        --rule: #D8DDD8;
+        --text: #DCE1DC;
+        --muted: #787E78;
+        --accent: #78B8AB;
+        --accent-pale: #182824;
+        --accent-border: #3D7068;
+        --stamp: #C07A5A;
+      }
+    }
+
+    html { font-size: 18px; }
+    body {
+      font-family: var(--font-serif);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── MASTHEAD ───────────────────────────── */
+    .site-header {
+      border-top: 3px solid var(--rule);
+    }
+    .masthead-row {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0.6rem 1.5rem 0.55rem;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .logo {
+      font-family: var(--font-mono);
+      font-size: 1rem;
+      font-weight: bold;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .masthead-date {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+    .nav-strip {
+      border-top: 1px solid var(--border);
+      border-bottom: 2px solid var(--rule);
+      padding: 0.45rem 1.5rem;
+    }
+    .nav-strip nav {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      gap: 1.75rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .nav-strip a {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .nav-strip a:hover { color: var(--accent); }
+    .nav-strip a.active {
+      color: var(--text);
+      border-bottom: 1.5px solid var(--text);
+    }
+
+    /* ── PAGE ───────────────────────────────── */
+    .page {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 1.75rem 1.5rem 5rem;
+    }
+
+    /* ── TYPOGRAPHY ─────────────────────────── */
+    h1 {
+      font-family: var(--font-display);
+      font-size: 2.1rem;
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      margin-bottom: 0.2rem;
+      text-wrap: balance;
+    }
+    h2 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.32;
+      margin: 2rem 0 0.65rem;
+      text-wrap: balance;
+    }
+    h3 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 400;
+      margin: 1.5rem 0 0.4rem;
+    }
+    p { margin-bottom: 0.9rem; max-width: 68ch; }
+    p:last-child { margin-bottom: 0; }
+    ul, ol { padding-left: 1.4rem; margin-bottom: 0.85rem; }
+    li { margin-bottom: 0.25rem; }
+    a { color: var(--accent); }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.83em;
+      background: var(--surface);
+      padding: 0.1em 0.35em;
+      border: 1px solid var(--border);
+    }
+    hr { border: none; border-top: 1px solid var(--border); margin: 1.75rem 0; }
+
+    /* ── META BAR ───────────────────────────── */
+    .meta {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .meta span + span::before { content: " · "; }
+
+    /* ── DIGEST BODY (Markdown-rendered content) ── */
+    .digest-body h2 {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: normal;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-top: 2px solid var(--text);
+      padding-top: 0.55rem;
+      margin: 2.2rem 0 1.2rem;
+    }
+    .digest-body h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.32;
+      margin: 0 0 0.7rem;
+      text-wrap: balance;
+    }
+
+    /* ── DEEP DIVE (JS-injected wrapper around h3 blocks) ── */
+    .deep-dive {
+      background: var(--accent-pale);
+      border-left: 3px solid var(--accent-border);
+      padding: 1.1rem 1.4rem 1.1rem 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+    .deep-dive p { font-size: 0.97rem; }
+    .deep-dive p:last-child { margin-bottom: 0; }
+
+    /* ── BRIEF LIST (JS-injected class on ul) ── */
+    .brief-list { list-style: none; padding: 0; }
+    .brief-list li {
+      padding: 0.72rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+      line-height: 1.56;
+      max-width: 68ch;
+    }
+    .brief-list li:last-child { border-bottom: none; }
+
+    /* ── DAY NAV ────────────────────────────── */
+    .day-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+    .day-nav a { color: var(--accent); text-decoration: none; }
+    .day-nav a:hover { text-decoration: underline; }
+
+    /* ── ARCHIVE LIST ───────────────────────── */
+    .archive-list { list-style: none; padding: 0; border-top: 2px solid var(--text); }
+    .archive-list li {
+      display: flex;
+      gap: 1.5rem;
+      align-items: baseline;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .archive-list li:last-child { border-bottom: none; }
+    .archive-list .date {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      min-width: 6rem;
+      flex-shrink: 0;
+      letter-spacing: 0.04em;
+    }
+    .archive-list a { color: var(--text); font-size: 0.93rem; text-decoration: none; }
+    .archive-list a:hover { color: var(--accent); }
+
+    /* ── STREAM CARDS ───────────────────────── */
+    .stream-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 0;
+      border-top: 2px solid var(--text);
+    }
+    .stream-card {
+      padding: 1.1rem 2rem 1.1rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .stream-card h2 {
+      font-size: 1rem;
+      margin-top: 0;
+      margin-bottom: 0.2rem;
+      font-weight: 400;
+    }
+    .stream-card h2 a { color: var(--text); text-decoration: none; }
+    .stream-card h2 a:hover { color: var(--accent); }
+    .stream-card .last-updated {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+    .stream-card .last-updated a { color: var(--accent); text-decoration: none; }
+
+    /* ── SOURCES ────────────────────────────── */
+    details {
+      margin-top: 2.5rem;
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }
+    details summary {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      cursor: pointer;
+      list-style: none;
+    }
+    details[open] summary { margin-bottom: 0.6rem; }
+    .source-list { list-style: none; padding: 0; margin-top: 0.4rem; }
+    .source-list li {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .source-list a { color: var(--accent); text-decoration: none; }
+    .source-list a:hover { text-decoration: underline; }
+
+    /* ── DAY SECTION (collapsible per-day digest) ── */
+    .day-section {
+      margin-top: 0;
+      border-top: 2px solid var(--rule);
+      padding-top: 0;
+    }
+    .day-section > summary {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--text);
+      text-transform: none;
+      padding: 1.25rem 0 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 0;
+    }
+    .day-section > summary::-webkit-details-marker { display: none; }
+    .day-section > summary::after {
+      content: "▾";
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+    .day-section:not([open]) > summary::after { content: "▸"; }
+    .day-section-body { padding-bottom: 2.5rem; }
+
+    /* ── ARCHIVE SECTION ────────────────────── */
+    .archive-section {
+      margin-top: 0;
+      border-top: 2px solid var(--rule);
+      padding-top: 0;
+    }
+    .archive-section > summary {
+      padding: 0.9rem 0;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+    .archive-section > summary::-webkit-details-marker { display: none; }
+    .archive-list--plain { border-top: none; margin-top: 0.25rem; }
+
+    /* ── DAY SPACER ─────────────────────────── */
+    .day-spacer {
+      height: 0;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="masthead-row">
+      <a href="../index.html" class="logo">Uutisvirta</a>
+      <span class="masthead-date" id="site-date"></span>
+    </div>
+    <div class="nav-strip">
+      <nav>
+        
+        <a href="../datascience-konsultointi/index.html"
+           >
+          Datascience konsultointi
+        </a>
+        
+        <a href="../era-seikkailu/index.html"
+           >
+          Erä &amp; seikkailu
+        </a>
+        
+        <a href="../politiikka/index.html"
+           >
+          Politiikka
+        </a>
+        
+      </nav>
+    </div>
+  </header>
+  <main class="page">
+    
+<h1>Aamukatsaus <time>2026-12-24</time></h1>
+
+
+
+<section id="nosto-1">
+  <h2>1. Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom - Council, European Union</h2>
+  <p>Hyvää huomenta ja tervetuloa aamun uutiskatsaukseen. Aloitamme vahvalla poliittisella uutisella Euroopan suunnalta. Euroopan neuvosto, Euroopan komissio sekä Ranskan, Saksan, Italian, Puolan ja Yhdistyneen kuningaskunnan johtajat ovat antaneet yhteisen lausunnon Ukrainan tilanteesta. Tässä lausunnossa korostetaan diplomaattisten ratkaisuiden merkitystä ja painotetaan taloudellisia sekä poliittisia tukitoimia Ukrainan vakauttamiseksi. Tämä osoittaa laajaa eurooppalaista yksimielisyyttä ja korostaa EU:n roolia kansainvälisten kriisien hallinnassa. Suomelle lausunto on merkittävä, sillä se vaikuttaa myös Suomen toimintaympäristöön EU:n jäsenenä. Lähde: Google News European Commission.</p>
+  <p><a href="../politiikka/2026-12-24.html">Lue päivän digesti</a> · <a href="https://news.google.com/rss/articles/CBMimwJBVV95cUxONk1LWUhTeVBoVnU4ckpPczhkQm1PZFNDT0Nfd0o5bFJySS1UUkpzM0prY1lObW5tVkRrVkNRNklTRmcwaTEydFI4WE04T3N5UktJTE1fekNYU0lOcGJkT1k1Nm5sT0pQdFFLTzd2YmFtY0psd2syTXVJcDAxSTI4dmptdmdXbGdHelk1enAtNDJJOWtZd3pLaUlpdi1sUktpUkY4aWY4NE9IQm1BbFZpTzhyMzJZTUpxbGp2aTcwdG13cVlaR0RRQzhybldwM1pITG9menYtOUV1NnpMcXAySjJrNnludmdQQ0RvQmFaZVUzM3IxQjVpemJNTk9hbVVvNEl2RzJXcjU3RFlYdlNlNDN2bzYyTGNLZkFn?oc=5">Google News: European Commission</a></p>
+</section>
+
+<section id="nosto-2">
+  <h2>2. US, China extend trade truce by six months amid AI chip tensions</h2>
+  <p>Seuraavaksi siirrymme Yhdysvaltojen ja Kiinan välisiin kauppasuhteisiin. Maat ovat sopineet jatkavansa kauppasopua kuudella kuukaudella, mikä on tervetullut uutinen maailmanlaajuiselle taloudelle. Tämä päätös tulee aikana, jolloin maiden keskinäiset erimielisyydet erityisesti tekoälyn mikrosirujen osalta ovat kasvussa. Sopimuksen jatkaminen auttaa välttämään kauppasodan syvenemisen, joka voisi vaikuttaa haitallisesti myös eurooppalaisiin yrityksiin ja toimitusketjuihin. Näin ollen tämä vaikuttaa suoraan myös Suomen teknologia- ja vientialaan. Lähde: Deutsche Welle.</p>
+  <p><a href="../politiikka/2026-12-24.html">Lue päivän digesti</a> · <a href="https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf">Deutsche Welle</a></p>
+</section>
+
+<section id="nosto-3">
+  <h2>3. AfD remigration plans in Saxony-Anhalt: How far can they go?</h2>
+  <p>Kolmas aiheemme tänä aamuna on Saksan poliittiselta näyttämöltä, jossa oikeistopopulistinen AfD-puolue on Saksin-Anhaltissa ehdottanut maahanmuuttovastaista &#39;remigraatiokoordinaatio&#39;-toimistoa. Tämän suunnitelman laillisuus on herättänyt keskustelua, sillä sen on arvioitu rikkovan perustuslaillisia oikeuksia. AfD:n politiikka heijastaa laajempaa keskustelua Euroopassa maahanmuuttopolitiikan ja perustuslaillisten rajojen välillä, mikä voi luoda uusia haasteita EU:n yhtenäisyydelle maahanmuuttokysymyksissä. Tämä on erityisen kiinnostava aihe Suomessa, jossa keskustellaan samankaltaisista teemoista. Lähde: Deutsche Welle.</p>
+  <p><a href="../politiikka/2026-12-24.html">Lue päivän digesti</a> · <a href="https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf">Deutsche Welle</a></p>
+</section>
+
+<button type="button" id="copy">Kopioi katsaus</button>
+<output id="copied" aria-live="polite"></output>
+<script>
+document.getElementById('copy').onclick = async function () {
+  const topics = [{"digest": "politiikka/2026-12-24.html", "event_key": "eu-leaders-joint-statement", "relevance": 5, "score": 88, "source_name": "Google News: European Commission", "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONk1LWUhTeVBoVnU4ckpPczhkQm1PZFNDT0Nfd0o5bFJySS1UUkpzM0prY1lObW5tVkRrVkNRNklTRmcwaTEydFI4WE04T3N5UktJTE1fekNYU0lOcGJkT1k1Nm5sT0pQdFFLTzd2YmFtY0psd2syTXVJcDAxSTI4dmptdmdXbGdHelk1enAtNDJJOWtZd3pLaUlpdi1sUktpUkY4aWY4NE9IQm1BbFZpTzhyMzJZTUpxbGp2aTcwdG13cVlaR0RRQzhybldwM1pITG9menYtOUV1NnpMcXAySjJrNnludmdQQ0RvQmFaZVUzM3IxQjVpemJNTk9hbVVvNEl2RzJXcjU3RFlYdlNlNDN2bzYyTGNLZkFn?oc=5", "speech": "Hyv\u00e4\u00e4 huomenta ja tervetuloa aamun uutiskatsaukseen. Aloitamme vahvalla poliittisella uutisella Euroopan suunnalta. Euroopan neuvosto, Euroopan komissio sek\u00e4 Ranskan, Saksan, Italian, Puolan ja Yhdistyneen kuningaskunnan johtajat ovat antaneet yhteisen lausunnon Ukrainan tilanteesta. T\u00e4ss\u00e4 lausunnossa korostetaan diplomaattisten ratkaisuiden merkityst\u00e4 ja painotetaan taloudellisia sek\u00e4 poliittisia tukitoimia Ukrainan vakauttamiseksi. T\u00e4m\u00e4 osoittaa laajaa eurooppalaista yksimielisyytt\u00e4 ja korostaa EU:n roolia kansainv\u00e4listen kriisien hallinnassa. Suomelle lausunto on merkitt\u00e4v\u00e4, sill\u00e4 se vaikuttaa my\u00f6s Suomen toimintaymp\u00e4rist\u00f6\u00f6n EU:n j\u00e4senen\u00e4. L\u00e4hde: Google News European Commission.", "stream": "politiikka", "summary": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom\u0026nbsp;\u0026nbsp;Council, European Union", "title": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom - Council, European Union", "why_relevant": "EU:n ja keskeisten j\u00e4senmaiden yhteislausunto voi viitata merkitt\u00e4v\u00e4\u00e4n ulko- tai turvallisuuspoliittiseen linjaukseen, joka vaikuttaa Euroopan suunnan lis\u00e4ksi my\u00f6s Suomen toimintaymp\u00e4rist\u00f6\u00f6n."}, {"digest": "politiikka/2026-12-24.html", "event_key": "us-china-trade-truce-ai-chips-extension", "relevance": 5, "score": 0, "source_name": "Deutsche Welle", "source_url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf", "speech": "Seuraavaksi siirrymme Yhdysvaltojen ja Kiinan v\u00e4lisiin kauppasuhteisiin. Maat ovat sopineet jatkavansa kauppasopua kuudella kuukaudella, mik\u00e4 on tervetullut uutinen maailmanlaajuiselle taloudelle. T\u00e4m\u00e4 p\u00e4\u00e4t\u00f6s tulee aikana, jolloin maiden keskin\u00e4iset erimielisyydet erityisesti teko\u00e4lyn mikrosirujen osalta ovat kasvussa. Sopimuksen jatkaminen auttaa v\u00e4ltt\u00e4m\u00e4\u00e4n kauppasodan syvenemisen, joka voisi vaikuttaa haitallisesti my\u00f6s eurooppalaisiin yrityksiin ja toimitusketjuihin. N\u00e4in ollen t\u00e4m\u00e4 vaikuttaa suoraan my\u00f6s Suomen teknologia- ja vientialaan. L\u00e4hde: Deutsche Welle.", "stream": "politiikka", "summary": "Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing\u0027s access to advanced AI chips, the reprieve hangs by a thin thread.", "title": "US, China extend trade truce by six months amid AI chip tensions", "why_relevant": "Yhdysvaltojen ja Kiinan tullitauon jatko sek\u00e4 AI-siruihin liittyv\u00e4t rajoitukset vaikuttavat suoraan Euroopan teknologia- ja vientiymp\u00e4rist\u00f6\u00f6n sek\u00e4 globaaleihin toimitusketjuihin."}, {"digest": "politiikka/2026-12-24.html", "event_key": "afd-remigration-saxony-anhalt", "relevance": 5, "score": 0, "source_name": "Deutsche Welle", "source_url": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf", "speech": "Kolmas aiheemme t\u00e4n\u00e4 aamuna on Saksan poliittiselta n\u00e4ytt\u00e4m\u00f6lt\u00e4, jossa oikeistopopulistinen AfD-puolue on Saksin-Anhaltissa ehdottanut maahanmuuttovastaista \u0027remigraatiokoordinaatio\u0027-toimistoa. T\u00e4m\u00e4n suunnitelman laillisuus on her\u00e4tt\u00e4nyt keskustelua, sill\u00e4 sen on arvioitu rikkovan perustuslaillisia oikeuksia. AfD:n politiikka heijastaa laajempaa keskustelua Euroopassa maahanmuuttopolitiikan ja perustuslaillisten rajojen v\u00e4lill\u00e4, mik\u00e4 voi luoda uusia haasteita EU:n yhten\u00e4isyydelle maahanmuuttokysymyksiss\u00e4. T\u00e4m\u00e4 on erityisen kiinnostava aihe Suomessa, jossa keskustellaan samankaltaisista teemoista. L\u00e4hde: Deutsche Welle.", "stream": "politiikka", "summary": "In the German state of Saxony-Anhalt, the new far-right AfD government plans to set up a \"remigration coordination office.\" Not all of its proposals are feasible, but challenging them in court could be a problem.", "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?", "why_relevant": "AfD:n suunnitelma perustaa \u2018remigraatiokoordinaatio\u2019 osoittaa, miten Saksan aluepolitiikassa testataan maahanmuuttoon ja oikeusvaltioon liittyvi\u00e4 rajoja, joilla voi olla laajempi EU-vaikutus."}];
+  const text = topics.map((topic, index) => [
+    (index + 1) + '. ' + topic.title, topic.speech, topic.source_url,
+    new URL('../' + topic.digest, location.href).href
+  ].join('\n')).join('\n\n');
+  try {
+    await navigator.clipboard.writeText('Aamukatsaus 2026-12-24\n\n' + text);
+    document.getElementById('copied').textContent = 'Katsaus kopioitu.';
+  } catch {
+    document.getElementById('copied').textContent = 'Kopiointi estyi. Voit valita ja kopioida tekstin sivulta.';
+  }
+};
+</script>
+
+
+  </main>
+  <script>
+    (function() {
+      var d = new Date();
+      var days = ['Su','Ma','Ti','Ke','To','Pe','La'];
+      var months = ['tammik.','helmik.','maalisk.','huhtik.','toukok.','kesäk.','heinäk.','elok.','syysk.','lokak.','marrask.','jouluk.'];
+      var el = document.getElementById('site-date');
+      if (el) el.textContent = days[d.getDay()] + ' ' + d.getDate() + '. ' + months[d.getMonth()] + ' ' + d.getFullYear();
+
+      document.querySelectorAll('a[href]').forEach(function(a) {
+        var href = a.getAttribute('href');
+        if (href && href.startsWith('http')) {
+          a.setAttribute('target', '_blank');
+          a.setAttribute('rel', 'noopener');
+        }
+      });
+
+      document.querySelectorAll('.digest-body').forEach(function(body) {
+        body.querySelectorAll('h3').forEach(function(h3) {
+          var div = document.createElement('div');
+          div.className = 'deep-dive';
+          h3.parentNode.insertBefore(div, h3);
+          div.appendChild(h3);
+          var next = div.nextSibling;
+          while (next && next.nodeName !== 'H2' && next.nodeName !== 'H3') {
+            var n = next.nextSibling;
+            div.appendChild(next);
+            next = n;
+          }
+        });
+        body.querySelectorAll('ul').forEach(function(ul) {
+          ul.classList.add('brief-list');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

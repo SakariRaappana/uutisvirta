@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-24",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään saimme katsauksen tekoälypohjaisten hyökkäysten taloudellisiin etuihin ja haasteisiin. Reaaliaikaisista keskusteluista hyökkääjien ja tekoälyagenttien välillä saatiin uusia tietoja, jotka paljastavat prosessin monimutkaisuuden ja suunnitelmien epäonnistumiset.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Microsoft Security Blogissa kerrotaan, että tekoälypohjaiset hyökkäykset ovat käyneet edullisemmiksi, mutta eivät aina suju odotetusti. Hyökkääjien ja heidän AI-agenttiensa välisistä keskusteluista selviää yllättäviä yksityiskohtia suunnitelmien kulissien takaisessa toteutuksessa. <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 1,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1498,
+  "output_tokens": 226,
+  "sources": [
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "source_name": "Microsoft Security Blog"
+    },
+    {
+      "title": "The problem with crop-based jet fuel",
+      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "source_name": "MIT Technology Review — AI"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}

@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-24",
+  "transcript": "Hyvää huomenta ja tervetuloa aamun uutiskatsaukseen. Aloitamme vahvalla poliittisella uutisella Euroopan suunnalta. Euroopan neuvosto, Euroopan komissio sekä Ranskan, Saksan, Italian, Puolan ja Yhdistyneen kuningaskunnan johtajat ovat antaneet yhteisen lausunnon Ukrainan tilanteesta. Tässä lausunnossa korostetaan diplomaattisten ratkaisuiden merkitystä ja painotetaan taloudellisia sekä poliittisia tukitoimia Ukrainan vakauttamiseksi. Tämä osoittaa laajaa eurooppalaista yksimielisyyttä ja korostaa EU:n roolia kansainvälisten kriisien hallinnassa. Suomelle lausunto on merkittävä, sillä se vaikuttaa myös Suomen toimintaympäristöön EU:n jäsenenä. Lähde: Google News European Commission.\n\nSeuraavaksi siirrymme Yhdysvaltojen ja Kiinan välisiin kauppasuhteisiin. Maat ovat sopineet jatkavansa kauppasopua kuudella kuukaudella, mikä on tervetullut uutinen maailmanlaajuiselle taloudelle. Tämä päätös tulee aikana, jolloin maiden keskinäiset erimielisyydet erityisesti tekoälyn mikrosirujen osalta ovat kasvussa. Sopimuksen jatkaminen auttaa välttämään kauppasodan syvenemisen, joka voisi vaikuttaa haitallisesti myös eurooppalaisiin yrityksiin ja toimitusketjuihin. Näin ollen tämä vaikuttaa suoraan myös Suomen teknologia- ja vientialaan. Lähde: Deutsche Welle.\n\nKolmas aiheemme tänä aamuna on Saksan poliittiselta näyttämöltä, jossa oikeistopopulistinen AfD-puolue on Saksin-Anhaltissa ehdottanut maahanmuuttovastaista 'remigraatiokoordinaatio'-toimistoa. Tämän suunnitelman laillisuus on herättänyt keskustelua, sillä sen on arvioitu rikkovan perustuslaillisia oikeuksia. AfD:n politiikka heijastaa laajempaa keskustelua Euroopassa maahanmuuttopolitiikan ja perustuslaillisten rajojen välillä, mikä voi luoda uusia haasteita EU:n yhtenäisyydelle maahanmuuttokysymyksissä. Tämä on erityisen kiinnostava aihe Suomessa, jossa keskustellaan samankaltaisista teemoista. Lähde: Deutsche Welle.",
+  "topics": [
+    {
+      "title": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom - Council, European Union",
+      "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONk1LWUhTeVBoVnU4ckpPczhkQm1PZFNDT0Nfd0o5bFJySS1UUkpzM0prY1lObW5tVkRrVkNRNklTRmcwaTEydFI4WE04T3N5UktJTE1fekNYU0lOcGJkT1k1Nm5sT0pQdFFLTzd2YmFtY0psd2syTXVJcDAxSTI4dmptdmdXbGdHelk1enAtNDJJOWtZd3pLaUlpdi1sUktpUkY4aWY4NE9IQm1BbFZpTzhyMzJZTUpxbGp2aTcwdG13cVlaR0RRQzhybldwM1pITG9menYtOUV1NnpMcXAySjJrNnludmdQQ0RvQmFaZVUzM3IxQjVpemJNTk9hbVVvNEl2RzJXcjU3RFlYdlNlNDN2bzYyTGNLZkFn?oc=5",
+      "source_name": "Google News: European Commission",
+      "summary": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom&nbsp;&nbsp;Council, European Union",
+      "event_key": "eu-leaders-joint-statement",
+      "score": 88,
+      "relevance": 5,
+      "why_relevant": "EU:n ja keskeisten jäsenmaiden yhteislausunto voi viitata merkittävään ulko- tai turvallisuuspoliittiseen linjaukseen, joka vaikuttaa Euroopan suunnan lisäksi myös Suomen toimintaympäristöön.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-24.html",
+      "speech": "Hyvää huomenta ja tervetuloa aamun uutiskatsaukseen. Aloitamme vahvalla poliittisella uutisella Euroopan suunnalta. Euroopan neuvosto, Euroopan komissio sekä Ranskan, Saksan, Italian, Puolan ja Yhdistyneen kuningaskunnan johtajat ovat antaneet yhteisen lausunnon Ukrainan tilanteesta. Tässä lausunnossa korostetaan diplomaattisten ratkaisuiden merkitystä ja painotetaan taloudellisia sekä poliittisia tukitoimia Ukrainan vakauttamiseksi. Tämä osoittaa laajaa eurooppalaista yksimielisyyttä ja korostaa EU:n roolia kansainvälisten kriisien hallinnassa. Suomelle lausunto on merkittävä, sillä se vaikuttaa myös Suomen toimintaympäristöön EU:n jäsenenä. Lähde: Google News European Commission."
+    },
+    {
+      "title": "US, China extend trade truce by six months amid AI chip tensions",
+      "source_url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle",
+      "summary": "Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.",
+      "event_key": "us-china-trade-truce-ai-chips-extension",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "Yhdysvaltojen ja Kiinan tullitauon jatko sekä AI-siruihin liittyvät rajoitukset vaikuttavat suoraan Euroopan teknologia- ja vientiympäristöön sekä globaaleihin toimitusketjuihin.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-24.html",
+      "speech": "Seuraavaksi siirrymme Yhdysvaltojen ja Kiinan välisiin kauppasuhteisiin. Maat ovat sopineet jatkavansa kauppasopua kuudella kuukaudella, mikä on tervetullut uutinen maailmanlaajuiselle taloudelle. Tämä päätös tulee aikana, jolloin maiden keskinäiset erimielisyydet erityisesti tekoälyn mikrosirujen osalta ovat kasvussa. Sopimuksen jatkaminen auttaa välttämään kauppasodan syvenemisen, joka voisi vaikuttaa haitallisesti myös eurooppalaisiin yrityksiin ja toimitusketjuihin. Näin ollen tämä vaikuttaa suoraan myös Suomen teknologia- ja vientialaan. Lähde: Deutsche Welle."
+    },
+    {
+      "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
+      "source_url": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle",
+      "summary": "In the German state of Saxony-Anhalt, the new far-right AfD government plans to set up a \"remigration coordination office.\" Not all of its proposals are feasible, but challenging them in court could be a problem.",
+      "event_key": "afd-remigration-saxony-anhalt",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "AfD:n suunnitelma perustaa ‘remigraatiokoordinaatio’ osoittaa, miten Saksan aluepolitiikassa testataan maahanmuuttoon ja oikeusvaltioon liittyviä rajoja, joilla voi olla laajempi EU-vaikutus.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-24.html",
+      "speech": "Kolmas aiheemme tänä aamuna on Saksan poliittiselta näyttämöltä, jossa oikeistopopulistinen AfD-puolue on Saksin-Anhaltissa ehdottanut maahanmuuttovastaista 'remigraatiokoordinaatio'-toimistoa. Tämän suunnitelman laillisuus on herättänyt keskustelua, sillä sen on arvioitu rikkovan perustuslaillisia oikeuksia. AfD:n politiikka heijastaa laajempaa keskustelua Euroopassa maahanmuuttopolitiikan ja perustuslaillisten rajojen välillä, mikä voi luoda uusia haasteita EU:n yhtenäisyydelle maahanmuuttokysymyksissä. Tämä on erityisen kiinnostava aihe Suomessa, jossa keskustellaan samankaltaisista teemoista. Lähde: Deutsche Welle."
+    }
+  ],
+  "input_hash": "c70deb560081e9a4ca64f790e9836492dac6640fd18862e295df40d400b2c77f"
+}
