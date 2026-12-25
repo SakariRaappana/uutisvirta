@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-25",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään erä- ja seikkailumaailmassa tapahtui koskettavia ja jännittäviä hetkiä. Kertoja kuvaili pitkää ja vaativaa caribou-metsästysreissua, ja toinen artikkeli kuvaili huskyjen yllättävää paluuta ilman ajajaansa. Everestin länsireitin retkikunnat ovat herättäneet diplomaattisia huolia, ja ruotsalainen kolumnisti muisteli ensimmäistä metsästyskumppaniaan.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Jack O’Connorin pojan metsästysmatka vei hänet 25 mailin vaellukselle ilman vettä suuren cariboun jäljissä. Tämä metsästysmatka osoitti hänen kärsivällisyytensä ja kestokykynsä. <a href=\"https://www.outdoorlife.com/hunting/oconnor-caribou-hunt/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Kun Pete DeBruinin huskyt saapuivat mökin luokse ilman kuskia jouluaattona, oli selvää, että apua tarvittiin nopeasti. Tässä kerronnassa kuvataan kiireellistä toimintaa koiravaljakonpitäjän pelastamiseksi. <a href=\"https://www.outdoorlife.com/survival/trapper-dogsled-frozen-river-rescue/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Everestin länsireitin retkikunnat nostivat esiin huolia, jotka eivät ole vain vuorikiipeilyn ongelma, vaan voivat myös muuttua Kiinan diplomaattiseksi haasteeksi. Tämä voi vaikuttaa tulevaan kiipeilytoimintaan. <a href=\"https://explorersweb.com/everest-west-ridge-expeditions-raise-concern-about-chinas-reaction/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Per Sinding-Larsenin kolumnissa viniesittely sai hänet muistelemaan pehmolelujaan, erityisesti drever Prickenia, hänen ensimmäistä metsästyskumppaniaan. <a href=\"https://www.jaktojagare.se/kategorier/opinion/kronika-vin-och-drever-med-hog-svansforing/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 4,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1743,
+  "output_tokens": 484,
+  "sources": [
+    {
+      "title": "The Caribou Hunt That Proved Jack O’Connor’s Son Had the Patience of a True Hunter",
+      "url": "https://www.outdoorlife.com/hunting/oconnor-caribou-hunt/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "He Was Supposed to Spend Christmas With Us. Then His Sled Dogs Showed Up Without Him",
+      "url": "https://www.outdoorlife.com/survival/trapper-dogsled-frozen-river-rescue/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "‘Razors for Teeth.’ I Chased Golden Dorado in the Headwaters of the Amazon",
+      "url": "https://www.outdoorlife.com/fishing/golden-dorado-fly-fishing/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Everest West Ridge Expeditions Raise Concern About China's Reaction",
+      "url": "https://explorersweb.com/everest-west-ridge-expeditions-raise-concern-about-chinas-reaction/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "KRÖNIKA: Vin och drever med hög svansföring",
+      "url": "https://www.jaktojagare.se/kategorier/opinion/kronika-vin-och-drever-med-hog-svansforing/",
+      "source_name": "Jakt & Jägare"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}
