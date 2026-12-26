@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-26",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään erämaailmassa seurataan kahden nuoren omavaraisviljelijän selviytymistä karhujen ja vaikeiden olosuhteiden keskellä sekä nuoren metsästäjän ainutlaatuista kokemusta vuorileijonien jäljittämisestä.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Nuori omavaraisviljelijä koki haastavan hirvijahdin -59 asteen pakkasessa, mutta onnistui hankkimaan ensimmäisen kanadanhirvensä joulupöytään huolimatta jäätyneistä aseista, paleltuneista varpaista ja uhkaavasta tulipalosta. <a href=\"https://www.outdoorlife.com/survival/homesteaders-survive-moose-hunt/\">Lue lisää</a></p>\n</li>\n<li>\n<p>14-vuotias metsästäjä vietti joululomansa jäljittäen vuorileijonia vyötärönkorkuisessa lumessa vanhan raskaan kiväärin ja kouluttamattomien koirien kanssa, mikä teki metsästyskokemuksesta ikimuistoisen. <a href=\"https://www.outdoorlife.com/hunting/mountain-lion-tracking-dogs/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 2,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1538,
+  "output_tokens": 275,
+  "sources": [
+    {
+      "title": "How Two Broke Homesteaders Survived a Moose Hunt (and a Fire) at 59 Below Zero",
+      "url": "https://www.outdoorlife.com/survival/homesteaders-survive-moose-hunt/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "I’m Shooting Homestead Rabbits to Save My Truck, and My Marriage",
+      "url": "https://www.outdoorlife.com/hunting/homestead-rabbit-hunting/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "When I Was 14, I Spent My Christmas Break Tracking Mountain Lions Behind My Dogs",
+      "url": "https://www.outdoorlife.com/hunting/mountain-lion-tracking-dogs/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}
