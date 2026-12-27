@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-27",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään uutisissa käsiteltiin läheltä piti -tilannetta leijonan kanssa safarilla sekä talven mittaista kamppailua ketterän ilveksen kanssa Michiganin metsissä.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Safarilla tapahtui vaarallinen tilanne, jossa leijonatar yritti hyökätä metsästysretkueen kimppuun. Onnistunut pelastus operaation johtajan ansiosta pelasti tilanteen. <a href=\"https://www.outdoorlife.com/hunting/simbas-everywhere-a-lioness-nearly-mauled-us-on-safari/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Michiganin metsissä talvi kului yrittäessä jäljittää ovelaa vanhaa ilvestä, joka onnistui jatkuvasti pakenemaan jäljittäjien koiria. Tapaus kyseenalaisti huhut alueella liikkuvista puumista. <a href=\"https://www.outdoorlife.com/hunting/bobcat-hunting-northwoods/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 2,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1525,
+  "output_tokens": 228,
+  "sources": [
+    {
+      "title": "Top 10 Expeditions of 2026: #4 -- First Ascent of the East Face of Yaomei Feng",
+      "url": "https://explorersweb.com/top-10-expeditions-of-2026-4-first-ascent-of-the-east-face-of-yaomei-feng/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "‘Simbas Everywhere.’ A Lioness Nearly Mauled Us on Safari",
+      "url": "https://www.outdoorlife.com/hunting/simbas-everywhere-a-lioness-nearly-mauled-us-on-safari/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "This Wise, Old Bobcat Outsmarted My Best Dogs All Winter Long",
+      "url": "https://www.outdoorlife.com/hunting/bobcat-hunting-northwoods/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "A Legendary Outdoor Writer’s 8 Closest Encounters with Death",
+      "url": "https://www.outdoorlife.com/adventure/times-i-almost-died-outdoors/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}
