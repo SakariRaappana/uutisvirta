@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-28",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään uutisissa: Kolme espanjalaista kiipeilijää saavutti ensimmäisinä Jugal II -huipun Kathmandun lähellä, ja Metsästäjäliitto järjestää kilpailun, jossa suunnitellaan uusi lippis nuorisotyölle.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Kolme espanjalaista kiipeilijää suoritti onnistuneesti Jugal II -vuoren ensimmäisen nousun Kathmandun lähellä. Nousu oli teknisesti haastava, ja lähes pystysuorat seinät jatkuivat vain 50 metriä ennen huippua. <a href=\"https://explorersweb.com/top-10-expeditions-of-2026-3-first-ascent-of-jugal-ii/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Metsästäjäliitto kutsuu suunnittelemaan nuorisotyölle uudenlippiksen, jonka voittaja saa lahjakortin Eräkonttiin. <a href=\"https://metsastajaliitto.fi/uutiset/suunnittele-metsastajaliiton-nuorisotyolle-uusi-lippis-ja-voita-lahjakortti-erakonttiin\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 2,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1583,
+  "output_tokens": 269,
+  "sources": [
+    {
+      "title": "Top 10 Expeditions of 2026: #3 -- First Ascent of Jugal II",
+      "url": "https://explorersweb.com/top-10-expeditions-of-2026-3-first-ascent-of-jugal-ii/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "Stop Filleting Your Bluegills. Use This Method Instead for the Ultimate Fish Fry",
+      "url": "https://www.outdoorlife.com/fishing/stop-filleting-your-bluegills-use-this-method-instead-for-the-ultimate-fish-fry/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Our Dream Safari Turned Into a Nightmare When Our Camp Was Attacked by Rebels",
+      "url": "https://www.outdoorlife.com/survival/our-dream-safari-turned-into-a-nightmare-when-our-camp-was-attacked-by-rebels/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Suunnittele Metsästäjäliiton nuorisotyölle uusi lippis ja voita lahjakortti Eräkonttiin!",
+      "url": "https://metsastajaliitto.fi/uutiset/suunnittele-metsastajaliiton-nuorisotyolle-uusi-lippis-ja-voita-lahjakortti-erakonttiin",
+      "source_name": "Metsästäjäliitto"
+    },
+    {
+      "title": "Euro Nymphing Might Be an Efficient Way to Catch Trout, But It’s Not Really Fly Fishing",
+      "url": "https://www.outdoorlife.com/fishing/euro-nymphing-not-fly-fishing/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}

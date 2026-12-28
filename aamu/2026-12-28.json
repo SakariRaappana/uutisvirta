@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-28",
+  "transcript": "Hyvää huomenta ja tervetuloa aamun uutiskatsaukseen! Tärkein uutisemme tänään liittyy Saksan asevientiin. Deutsche Wellen mukaan Saksa saavutti ennätykselliset asevientiluvut vuonna 2026, mikä merkitsee 55 prosentin lisäystä aikaisempiin ennätyksiin verrattuna. Tämä kehitys on herättänyt keskustelua maan turvallisuus- ja teollisuusstrategioista sekä niiden vaikutuksista laajemmin EU:n puolustuspolitiikkaan ja vientirajoituksiin. Asevientien kasvu Lähi-idän ja Aasian markkinoille aiheuttaa myös huolta alueellisen vakauden kannalta. Tämä aihe vaatii Saksan hallitukselta vakuutteluja sekä paikallisesti että kansainvälisesti.",
+  "topics": [
+    {
+      "title": "Germany news: Arms exports hit record high in 2026",
+      "source_url": "https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle",
+      "summary": "Preliminary government data suggests 2026 saw a massive 55% increase on the previous record for arms exports. Meanwhile, an apartment collapse in Leverkusen has turned deadly. Follow DW for the latest.",
+      "event_key": "germany-arms-exports-record-high-2026",
+      "score": 84,
+      "relevance": 5,
+      "why_relevant": "Saksan asevientien ennätyskasvu kertoo konkreettisesta muutoksesta Euroopan turvallisuus- ja teollisuuslinjassa, mikä vaikuttaa EU:n puolustuspolitiikkaan ja vientirajoituskeskusteluun.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-28.html",
+      "speech": "Hyvää huomenta ja tervetuloa aamun uutiskatsaukseen! Tärkein uutisemme tänään liittyy Saksan asevientiin. Deutsche Wellen mukaan Saksa saavutti ennätykselliset asevientiluvut vuonna 2026, mikä merkitsee 55 prosentin lisäystä aikaisempiin ennätyksiin verrattuna. Tämä kehitys on herättänyt keskustelua maan turvallisuus- ja teollisuusstrategioista sekä niiden vaikutuksista laajemmin EU:n puolustuspolitiikkaan ja vientirajoituksiin. Asevientien kasvu Lähi-idän ja Aasian markkinoille aiheuttaa myös huolta alueellisen vakauden kannalta. Tämä aihe vaatii Saksan hallitukselta vakuutteluja sekä paikallisesti että kansainvälisesti."
+    }
+  ],
+  "input_hash": "a932c75d6a4f3ccd2049fb3b3f0247dc78bb3240e5a8131c0902003205fdec66"
+}
