@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-29",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään esillä ovat muun muassa kanalintujen metsästäjille tärkeä Minnesotan metsästysleiri, merkittävän suurisarvisen peuran kaato julkisella maalla, sekä Jägarnas Riksförbundin tietomurron uutiset. Lisäksi tutustutaan lumijäljitykseen ja kaniinimetsästyksen pariin.</p>\n<h2>Tärkeimmät uutiset</h2>\n<p><em>(Ei tärkeitä uutisia tänään)</em></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Minnesota on säilynyt vahvana riekkojen metsästyskohteena, vaikka muualla Yhdysvalloissa kanta on vähentynyt dramaattisesti. <a href=\"https://www.outdoorlife.com/hunting/photos-minnesota-ruffed-grouse-camp/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Metsästäjä onnistui kaatamaan yhden suurimmista peuroista osavaltion historiassa julkisella maalla, vaikka ei ole koskaan keskittänyt metsästystään pelkästään sarvien saamiseen. <a href=\"https://www.outdoorlife.com/hunting/biggest-bucks-in-state-history-on-public-land/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Jägarnas Riksförbund kohtasi tietovuodon, kun yksi sen alihankkijoista joutui tietomurron kohteeksi joulun aikana. Monet asiakasrekisterit, mukaan lukien JRF:n jäsenten tiedot, kopioitiin. <a href=\"https://www.jaktojagare.se/kategorier/nyheter/uppgifter-om-jrf-medlemmar-kopierade-vid-dataintrang/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Kirjoittaja jakaa kokemuksiaan kojootteja jäljittäessään lumella, mikä tarjoaa näkymiä kojoottilaumojen paluuseen ja niiden jäljitykseen. <a href=\"https://www.outdoorlife.com/hunting/heres-what-i-learned-from-snow-tacking-coyotes/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Kaniinimetsästys on yksi talven helpoimmista ja hauskimmista pienriistan metsästystavoista. Tässä vinkit, kuinka päästä mukaan tähän metsästysmuotoon. <a href=\"https://www.outdoorlife.com/hunting/how-to-hunt-rabbits-tips/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 5,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1826,
+  "output_tokens": 512,
+  "sources": [
+    {
+      "title": "Photos from One of the Last Great Grouse Camps in the Country",
+      "url": "https://www.outdoorlife.com/hunting/photos-minnesota-ruffed-grouse-camp/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "I Lived With Largemouth Bass for 10 Years and I Learned the Secrets About Why They Strike",
+      "url": "https://www.outdoorlife.com/fishing/i-lived-with-largemouth-bass-for-10-years/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "He Tagged One of the Biggest Bucks in State History on Public Land — During His Last Hunt of the Season",
+      "url": "https://www.outdoorlife.com/hunting/biggest-bucks-in-state-history-on-public-land/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Uppgifter om JRF-medlemmar kopierade vid dataintrång",
+      "url": "https://www.jaktojagare.se/kategorier/nyheter/uppgifter-om-jrf-medlemmar-kopierade-vid-dataintrang/",
+      "source_name": "Jakt & Jägare"
+    },
+    {
+      "title": "Here’s What I Learned from Snow Tacking Coyotes",
+      "url": "https://www.outdoorlife.com/hunting/heres-what-i-learned-from-snow-tacking-coyotes/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "How to Hunt Rabbits: Everything You Need to Know About the Best Small Game Hunt of Winter",
+      "url": "https://www.outdoorlife.com/hunting/how-to-hunt-rabbits-tips/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}

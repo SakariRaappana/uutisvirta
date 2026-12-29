@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-29",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään julkaistiin uusi preview-ominaisuus, joka mahdollistaa SQL Server -tietokantojen helpon päivittämisen Azure SQL Database Hyperscaleen SSMS:n kautta.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Azure SQL Database Hyperscale -ominaisuuden public preview on nyt saatavilla. Uusi toiminto tarjoaa yhden klikkauksen polun SQL Server -tietokantojen modernisointiin suoraan SQL Server Management Studiosta käsin. <a href=\"https://azure.microsoft.com/updates?id=583246\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 1,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1485,
+  "output_tokens": 124,
+  "sources": [
+    {
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "[In preview] Public Preview: One click upgrade to Hyperscale",
+      "url": "https://azure.microsoft.com/updates?id=583246",
+      "source_name": "Azure Service Updates"
+    },
+    {
+      "title": "Microsoft CEO Satya Nadella Wants An “Emergency Brake” For AI Agents, Questions Whether The AI Boom Will Actually Leave People Better Off - Wccftech",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWXhhY3FkWENKWlVFQ1NCemxOalVXeGU2dkV2OUI3TTV5MEowRDJ6WmlNSk1VOTBha0MxMHViNmVwNDI3Q0tMRm14NFdkNk44aXRjZEtRQ2ctTk9vdlA1V3hHcnZuOHFtUURQQzJJTUIxZ1lrR3JWcXRJRms0b3ZGcUtzejk2QS1YRW9aV1ZIdDQ4ejV2aWQwZ2hqRkdaRVduVkk3bFJIWC1sWS1SXzZja3NKTWpOZVEyY3hXV0ZVQk80Vk5ZV1RWdktoQlptUFVZNjRMVnVfSmRUQ3RJeC1tbDE4alVpU1V2cHY5M9IB8gFBVV95cUxNRVJYWEtKUlhHZkJvSkRiTkRCeHhIamVXZktFRVVxdG5KWGFyYUFCODlIejZ1Q1BMX2lzZW11bjYwU3JFUEJmdE13NGVFQURaOE9ac044V0EtYlJKalI5X2RmckVzZnJtMDdRMHhBSldiNWhudzBlLWhWQURwR1UyR2hldWl0WXp3MGdxTklwd0RyLW0ycDdlcEFmTjdDMEl0SnhPVVF2WXB1U2VXaF9mNFlOMkEzaV9IcmtGTUw5WWRSN19GZk5TaW9VUklfeVdwQWp3R1BtT3RISXRRYTloelIwRklBNGRPQ21Ya1AwX3BHZw?oc=5",
+      "source_name": "Google News: (\"AI agents\" OR \"agentic AI\") (security OR safeguards OR guidance)"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}
