@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-30",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään Microsoftin tutkimuskeskus esitteli uutta &quot;Self-Managing Agent Teams&quot; -kehystä (SMAT), joka pystyy automatisoimaan 125 000 rivin koodin luomisen kolmessa tunnissa ja vähentämään kustannuksia yli 40 prosentilla. Akateemisten instituutioiden kanssa yhteistyössä kehitetty malli lupaa vastaavan kustannusten alenemisen AI-agenttien käytössä.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>Microsoft Research Asia julkisti &quot;Self-Managing Agent Teams&quot; -kehyksen</h3>\n<p>Microsoft Research Asia on julkistanut uuden &quot;Self-Managing Agent Teams&quot; (SMAT) -kehyksen, joka on suunniteltu parantamaan ohjelmistoagenttien tehokkuutta. Tämä kehys kykenee tuottamaan jopa 125 000 riviä koodia vain kolmessa tunnissa, mikä on merkittävä ajansäästö perinteisiin menetelmiin verrattuna. Tämä innovaatio voi potentiaalisesti vähentää kehityskustannuksia yli 40 prosentilla, mikä tekee siitä houkuttelevan vaihtoehdon yrityksille, jotka etsivät kustannustehokkaita ohjelmistoratkaisuja. Kehys tarjoaa myös itsenäisesti hallinnoivia agenttitiimejä, jotka parantavat yhteistyötä ja koordinointia suurissa projekteissa. Tämä voisi vaikuttaa merkittävästi siihen, miten tulevaisuudessa rakennetaan monimutkaisia AI-ratkaisuja. <strong><a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1JSlJYWTc4UHBENWU1YkRUcU56SVoxdjRUS2VRc0s4MldUSW9QWHowS0VkUC1STVZSNmFENjBRajg5ejY1dW96VmNRUlV1LW1zaXhDYjAwbzJhdVROeGE0RDc0UEZOdzl3TWFRNU1pN2o3Q1VnT0E?oc=5\">Lue alkuperäinen →</a></strong></p>\n<h3>Microsoft ja akateemiset yhteisöt esittävät AI-agenttien tiimikehitystä</h3>\n<p>Microsoft yhdessä useiden akateemisten instituutioiden kanssa on ehdottanut uutta kehystä autonomisten AI-agenttien tiimien hallintaan. Tämä yhteistyössä kehitetty malli mahdollistaa AI-agenttien tehokkaamman yhteistyön, mikä johtaa yli 40 prosentin kustannusvähennyksiin ohjelmoinnin testauksissa. Malli parantaa agenttien kykyä toimia itsenäisesti monimutkaisissa ympäristöissä ja vähentää käsin tehtävän työn määrää. Tämä voisi muuttaa tapaa, jolla AI-agenttijärjestelmiä kehitetään ja otetaan käyttöön eri toimialoilla, mukaan lukien finanssiala, missä itseohjautuvia järjestelmiä voidaan hyödyntää petostentorjunnassa ja riskienhallinnassa. <strong><a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOTZ5TG1ZZGpHWWJjWDY1Z0ltam9OREozNFpFcFllbmNtajd6aWJTSW4xcUJzWGViUzM1UTdQTG9GVkhPRDhjWnNWd0RRU1FqeDBEWmcxWVVqX1ZvSGx1WGRXejdUOHhNaUFqZl91SGJhWlJveHJzNjRlbkV4SXdERmlmaEJ4N1BDR2JQaHRCVXZqaDY2WkszN2J4NVBSUnhFeUM1Rk43cDlkYnhKVEkxbEdIUnRHMEY1?oc=5\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<p><em>Tänään ei ole lyhytmainintoja.</em></p>\n",
+  "item_count": 2,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 3117,
+  "output_tokens": 887,
+  "sources": [
+    {
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Here are the climate highs and lows of 2026",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Microsoft Research Asia Unveils \"Self-Managing Agent Teams\" Framework SMAT: 125,000 Lines of Code in Three Hours, Costs Cut by More Than 40% - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JSlJYWTc4UHBENWU1YkRUcU56SVoxdjRUS2VRc0s4MldUSW9QWHowS0VkUC1STVZSNmFENjBRajg5ejY1dW96VmNRUlV1LW1zaXhDYjAwbzJhdVROeGE0RDc0UEZOdzl3TWFRNU1pN2o3Q1VnT0E?oc=5",
+      "source_name": "Google News: Microsoft Agent Framework"
+    },
+    {
+      "title": "Microsoft and academic institutions propose a framework for autonomous AI agent teaming; model invocation costs drop by over 40% in programming tests - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOTZ5TG1ZZGpHWWJjWDY1Z0ltam9OREozNFpFcFllbmNtajd6aWJTSW4xcUJzWGViUzM1UTdQTG9GVkhPRDhjWnNWd0RRU1FqeDBEWmcxWVVqX1ZvSGx1WGRXejdUOHhNaUFqZl91SGJhWlJveHJzNjRlbkV4SXdERmlmaEJ4N1BDR2JQaHRCVXZqaDY2WkszN2J4NVBSUnhFeUM1Rk43cDlkYnhKVEkxbEdIUnRHMEY1?oc=5",
+      "source_name": "Google News: Microsoft Agent Framework"
+    }
+  ],
+  "homepage_candidates": [
+    {
+      "title": "Microsoft Research Asia Unveils \"Self-Managing Agent Teams\" Framework SMAT: 125,000 Lines of Code in Three Hours, Costs Cut by More Than 40% - BigGo Finance",
+      "source_name": "Google News: Microsoft Agent Framework",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JSlJYWTc4UHBENWU1YkRUcU56SVoxdjRUS2VRc0s4MldUSW9QWHowS0VkUC1STVZSNmFENjBRajg5ejY1dW96VmNRUlV1LW1zaXhDYjAwbzJhdVROeGE0RDc0UEZOdzl3TWFRNU1pN2o3Q1VnT0E?oc=5",
+      "published_at": "2026-12-29T18:15:00+00:00",
+      "summary": "Microsoft Research Asia Unveils \"Self-Managing Agent Teams\" Framework SMAT: 125,000 Lines of Code in Three Hours, Costs Cut by More Than 40%&nbsp;&nbsp;BigGo Finance",
+      "why_relevant": "Uusi SMAT-kehys ja yli 40 %:n kustannuslasku vaikuttavat suoraan siihen, milloin kannattaa käyttää erillisiä agentteja ja mitä arkkitehtuuria asiakkaan monia-agenttisovelluksiin valitsisi.",
+      "homepage_eligible": true,
+      "homepage_score": 88,
+      "keep_days": 4,
+      "personal_relevance": 5,
+      "strategic_importance": 4,
+      "actionability": 4,
+      "novelty": 4,
+      "event_key": "microsoft-smat-agent-teaming-framework",
+      "category": "tärkea"
+    },
+    {
+      "title": "Microsoft and academic institutions propose a framework for autonomous AI agent teaming; model invocation costs drop by over 40% in programming tests - Moomoo",
+      "source_name": "Google News: Microsoft Agent Framework",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOTZ5TG1ZZGpHWWJjWDY1Z0ltam9OREozNFpFcFllbmNtajd6aWJTSW4xcUJzWGViUzM1UTdQTG9GVkhPRDhjWnNWd0RRU1FqeDBEWmcxWVVqX1ZvSGx1WGRXejdUOHhNaUFqZl91SGJhWlJveHJzNjRlbkV4SXdERmlmaEJ4N1BDR2JQaHRCVXZqaDY2WkszN2J4NVBSUnhFeUM1Rk43cDlkYnhKVEkxbEdIUnRHMEY1?oc=5",
+      "published_at": "2026-12-29T15:24:33+00:00",
+      "summary": "Microsoft and academic institutions propose a framework for autonomous AI agent teaming; model invocation costs drop by over 40% in programming tests&nbsp;&nbsp;Moomoo",
+      "why_relevant": "Kuvaus Microsoftin ja akateemisten instituutioiden agenttiteaming-viitekehyksestä sekä yli 40 % pienemmistä kutsukustannuksista on suoraan hyödyllinen, kun arvioit Foundry- ja Agent Framework -pohjaisten ratkaisujen kustannus- ja rakennevalintoja.",
+      "homepage_eligible": true,
+      "homepage_score": 87,
+      "keep_days": 4,
+      "personal_relevance": 5,
+      "strategic_importance": 4,
+      "actionability": 4,
+      "novelty": 4,
+      "event_key": "microsoft-smat-agent-teaming-framework",
+      "category": "tärkea"
+    }
+  ],
+  "briefing_items": [
+    {
+      "title": "Microsoft Research Asia Unveils \"Self-Managing Agent Teams\" Framework SMAT: 125,000 Lines of Code in Three Hours, Costs Cut by More Than 40% - BigGo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JSlJYWTc4UHBENWU1YkRUcU56SVoxdjRUS2VRc0s4MldUSW9QWHowS0VkUC1STVZSNmFENjBRajg5ejY1dW96VmNRUlV1LW1zaXhDYjAwbzJhdVROeGE0RDc0UEZOdzl3TWFRNU1pN2o3Q1VnT0E?oc=5",
+      "source_name": "Google News: Microsoft Agent Framework",
+      "summary": "Microsoft Research Asia Unveils \"Self-Managing Agent Teams\" Framework SMAT: 125,000 Lines of Code in Three Hours, Costs Cut by More Than 40%&nbsp;&nbsp;BigGo Finance",
+      "event_key": "microsoft-smat-agent-teaming-framework",
+      "score": 88,
+      "relevance": 5,
+      "why_relevant": "Uusi SMAT-kehys ja yli 40 %:n kustannuslasku vaikuttavat suoraan siihen, milloin kannattaa käyttää erillisiä agentteja ja mitä arkkitehtuuria asiakkaan monia-agenttisovelluksiin valitsisi."
+    },
+    {
+      "title": "Microsoft and academic institutions propose a framework for autonomous AI agent teaming; model invocation costs drop by over 40% in programming tests - Moomoo",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOTZ5TG1ZZGpHWWJjWDY1Z0ltam9OREozNFpFcFllbmNtajd6aWJTSW4xcUJzWGViUzM1UTdQTG9GVkhPRDhjWnNWd0RRU1FqeDBEWmcxWVVqX1ZvSGx1WGRXejdUOHhNaUFqZl91SGJhWlJveHJzNjRlbkV4SXdERmlmaEJ4N1BDR2JQaHRCVXZqaDY2WkszN2J4NVBSUnhFeUM1Rk43cDlkYnhKVEkxbEdIUnRHMEY1?oc=5",
+      "source_name": "Google News: Microsoft Agent Framework",
+      "summary": "Microsoft and academic institutions propose a framework for autonomous AI agent teaming; model invocation costs drop by over 40% in programming tests&nbsp;&nbsp;Moomoo",
+      "event_key": "microsoft-smat-agent-teaming-framework",
+      "score": 87,
+      "relevance": 5,
+      "why_relevant": "Kuvaus Microsoftin ja akateemisten instituutioiden agenttiteaming-viitekehyksestä sekä yli 40 % pienemmistä kutsukustannuksista on suoraan hyödyllinen, kun arvioit Foundry- ja Agent Framework -pohjaisten ratkaisujen kustannus- ja rakennevalintoja."
+    }
+  ]
+}

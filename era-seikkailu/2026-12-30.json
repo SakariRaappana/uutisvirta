@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-30",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Metsästäjäliitto on esittänyt, että 500 euron ASF-näytepalkkio palautettaisiin ja maksettaisiin metsästysseuroille ja -seurueille. Tämä toimenpide ehdotetaan villisikojen metsästyksen ja näytteiden toimittamisen kannusteeksi, ja tavoitteena on vähentää palkkioon liittyviä epäkohtia.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h3>Metsästäjäliitto vaatii: Näytepalkkio takaisin 500 euroon, suoritus seuroille!</h3>\n<p>Metsästäjäliitto on vedonnut Ruokavirastoon, jotta ASF-näytepalkkio palautettaisiin 500 euroon. Nykyisin pienemmäksi laskettu palkkio koetaan riittämättömäksi villisikojen metsästyksen ja näytteenoton kannustimena. Liitto uskoo, että korotettu palkkio rohkaisisi metsästäjiä toimittamaan enemmän näytteitä Ruokavirastolle, mikä edistäisi tautivalvontaa. Lisäksi liitto ehdottaa, että palkkio maksettaisiin suoraan metsästysseuroille ja -seurueille, mikä voisi vähentää mahdollisia palkkioon liittyviä lieveilmiöitä. Tavoitteena on parantaa yhteistyötä metsästäjien ja viranomaisten välillä, jotta estettäisiin afrikkalaisen sikaruton leviäminen tehokkaammin. <strong><a href=\"https://metsastajaliitto.fi/uutiset/metsastajaliitto-vaatii-naytepalkkio-takaisin-500-euroon-suoritus-seuroille\">Lue alkuperäinen →</a></strong></p>\n<h2>Lyhytmaininnat</h2>\n<p>Ei lyhytmainintoja tänään.</p>\n",
+  "item_count": 1,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 2151,
+  "output_tokens": 408,
+  "sources": [
+    {
+      "title": "Metsästäjäliitto vaatii: Näytepalkkio takaisin 500 euroon, suoritus seuroille!",
+      "url": "https://metsastajaliitto.fi/uutiset/metsastajaliitto-vaatii-naytepalkkio-takaisin-500-euroon-suoritus-seuroille",
+      "source_name": "Metsästäjäliitto"
+    },
+    {
+      "title": "Top 10 Expeditions of 2026: #1 -- Sosbun Brakk",
+      "url": "https://explorersweb.com/top-10-expeditions-of-2026-1-sosbun-brakk/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "Outdoor Life Once Published the Perspective of an Anti Hunter. It Still Serves as a Good Warning Today",
+      "url": "https://www.outdoorlife.com/opinion/hunter-turned-anti/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "‘You Be Cool, I’m Fine.’ Second Grader Takes Giant Buck Thanks to His Long-Range Competitive Shooting Training",
+      "url": "https://www.outdoorlife.com/hunting/second-grader-takes-buck-thanks-to-his-competitive-shooting-training/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "I Bow Hunted the Notorious Mountain Lion of Pace Canyon",
+      "url": "https://www.outdoorlife.com/hunting/i-bow-hunted-the-notorious-mountain-lion-of-pace-canyon/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Gear Failure Causes New Delay For Kobusch",
+      "url": "https://explorersweb.com/gear-failure-causes-new-delay-for-kobusch/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "How to Catch Giant Pike Through the Ice This Winter",
+      "url": "https://www.outdoorlife.com/fishing/ice-fishing-pike-tips/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": [
+    {
+      "title": "Metsästäjäliitto vaatii: Näytepalkkio takaisin 500 euroon, suoritus seuroille!",
+      "source_url": "https://metsastajaliitto.fi/uutiset/metsastajaliitto-vaatii-naytepalkkio-takaisin-500-euroon-suoritus-seuroille",
+      "source_name": "Metsästäjäliitto",
+      "summary": "Metsästäjäliitto vaatii: Näytepalkkio takaisin 500 euroon, suoritus seuroille!\n\n            Ei\n      suvi.honkavaara\nKe, 30.12.2026 - 12:37\n\n\n              \n\n\n\n      \n            Metsästäjäliitto pitää 500 euron ASF-näytepalkkiota tärkeänä kannustimena villisikojen metsästyksessä ja näytteiden lähettämisessä Ruokavirastolle. Liiton mukaan palkkion alentamisen sijaan se tulisi maksaa metsästysseuroille ja -seurueille, mikä vähentäisi palkkioon liittyviä lieveilmiöitä.\n      \n      \n              ",
+      "event_key": "metsastajaliitto-naytepalkkio-500e",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "Näytepalkkion nostaminen vaikuttaa suoraan metsästysseurojen riistakäytäntöihin ja siihen, miten kanalintujen kannanseurantaa ja näytteiden keruuta kannattaa järjestää."
+    }
+  ]
+}
