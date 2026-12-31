@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-31",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään Erä &amp; seikkailu -uutisdigesti keskittyy kahteen lyhytmainintaan, joissa käsitellään asehallinnan yksinkertaistamista Ruotsissa sekä parhaiden EDC-veitsien arviointia vuodelle 2026.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Ruotsin Jägarnas Riksförbundin puheenjohtaja korostaa tarvetta, että hallitus tehostaa metsänhoitoa ja asehallinnon yksinkertaistamista tulevina vuosina. <a href=\"https://www.jaktojagare.se/kategorier/opinion/ledare-rattning-i-leden-nu/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Outdoor Life testasi yli 40 EDC-veistä, valiten 16 parasta leikkaustehon, ergonomian, kantamisen helppouden ja käyttötuntuman perusteella. <a href=\"https://www.outdoorlife.com/gear/best-edc-knives-2027/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 2,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1548,
+  "output_tokens": 220,
+  "sources": [
+    {
+      "title": "Other Notable Expeditions of 2026",
+      "url": "https://explorersweb.com/other-notable-expeditions-of-2026/",
+      "source_name": "ExploresWeb"
+    },
+    {
+      "title": "LEDARE: Rättning i leden – nu!",
+      "url": "https://www.jaktojagare.se/kategorier/opinion/ledare-rattning-i-leden-nu/",
+      "source_name": "Jakt & Jägare"
+    },
+    {
+      "title": "I Hunted a Giant Texas Buck on Diablo Hill",
+      "url": "https://www.outdoorlife.com/hunting/i-hunted-a-giant-texas-buck-on-diablo-hill/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "The 16 Best EDC Knives of 2026, More Than 40 Knives Tested",
+      "url": "https://www.outdoorlife.com/gear/best-edc-knives-2027/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "Jack O’Connor Once Hunted Urial Rams in Iran with a Prince",
+      "url": "https://www.outdoorlife.com/hunting/jack-oconnor-iran-sheep-hunt/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "I Caught Giant Blue Catfish in the Shadow of Capitol Hill",
+      "url": "https://www.outdoorlife.com/fishing/winter-blue-catfish-dc/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-31",
+  "transcript": "Hyvää huomenta, ja tervetuloa tämän aamun uutiskatsaukseen! Aloitamme Saksan Bundeswehrin varustautumisohjelmasta, joka on käynnistetty ennätyksellisellä puolustusbudjetilla. Vuoteen 2027 mennessä Saksan asevoimilla on mahdollisuus lisääntyvään kapasiteettiin, mikä nostaa maan puolustusmenot poikkeuksellisen korkealle. Tämä kehitys herättää kysymyksiä siitä, käytetäänkö varat oikeisiin kohteisiin ja miten Saksa sopeutuu globaaleihin turvallisuushaasteisiin. Keskusteluun nousee myös Saksan asema Euroopan turvallisuusarkkitehtuurissa. DW kertoo lisää aiheesta.",
+  "topics": [
+    {
+      "title": "Germany's Bundeswehr races to rearm — but at what cost?",
+      "source_url": "https://www.dw.com/en/germany-s-bundeswehr-races-to-rearm-but-at-what-cost/a-80314143?maca=en-rss-en-all-1573-rdf",
+      "source_name": "Deutsche Welle",
+      "summary": "Germany's armed forces will have more money than ever in 2027. But the record budget raises questions: Will it be spent on the right weapons? Can they manage to recruit thousands of new soldiers?",
+      "event_key": "germany-bundeswehr-rearm-budget-2027",
+      "score": 0,
+      "relevance": 4,
+      "why_relevant": "Saksan puolustusbudjetin ja asevoimien uudelleenvarustelun eteneminen vaikuttaa suoraan EU:n turvallisuuspolitiikkaan ja siihen, miten Eurooppa jakaa puolustusvastuuta tulevina vuosina.",
+      "stream": "politiikka",
+      "digest": "politiikka/2026-12-31.html",
+      "speech": "Hyvää huomenta, ja tervetuloa tämän aamun uutiskatsaukseen! Aloitamme Saksan Bundeswehrin varustautumisohjelmasta, joka on käynnistetty ennätyksellisellä puolustusbudjetilla. Vuoteen 2027 mennessä Saksan asevoimilla on mahdollisuus lisääntyvään kapasiteettiin, mikä nostaa maan puolustusmenot poikkeuksellisen korkealle. Tämä kehitys herättää kysymyksiä siitä, käytetäänkö varat oikeisiin kohteisiin ja miten Saksa sopeutuu globaaleihin turvallisuushaasteisiin. Keskusteluun nousee myös Saksan asema Euroopan turvallisuusarkkitehtuurissa. DW kertoo lisää aiheesta."
+    }
+  ],
+  "input_hash": "235eea8426dfe49ee05b1fd7a53ae7dfe947a2504fb45799ad5536fc11b8a7b7"
+}

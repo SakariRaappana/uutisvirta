@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-31",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään julkaistiin uusi artikkeli Microsoft Security Blogissa, joka käsittelee uhkaintiedon hyödyntämistä tekoälyvetoisten hyökkäysten torjunnassa.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Microsoft Security Blog esittelee, kuinka he hyödyntävät Microsoft Perception- ja Microsoft Defender-palveluita uusien tekoälyvetoisten uhkien torjumiseksi. Tämä artikkeli täydentää aiempaa asiakasohjeistusta ja agenttipuolustusta, jotka esiteltiin joulukuun aikana. <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 1,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1506,
+  "output_tokens": 174,
+  "sources": [
+    {
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+      "source_name": "Microsoft Security Blog"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}
