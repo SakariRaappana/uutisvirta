@@ -1,0 +1,24 @@
+{
+  "date": "2027-01-01",
+  "stream_slug": "datascience-konsultointi",
+  "stream_name": "Datascience konsultointi",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään käsitellään Microsoftin uuden MAI Cyber 2 Flash -ratkaisun vaikutuksia kyberturvallisuuteen, erityisesti kuinka tekoäly voi muuttaa hyökkäyksien kustannusrakenteita ja parantaa puolustautumisstrategioita.</p>\n<h2>Tärkeimmät uutiset</h2>\n<p><em>Ei tärkeitä uutisia tänään.</em></p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Microsoftin MAI Cyber 2 Flash -ratkaisu MDASH-alustalla lupaa muuttaa agenttilähtöisen kyberturvallisuuden taloudellisia tekijöitä. Tekoäly auttaa alentamaan hyökkäysten kustannuksia, tunnistamaan haavoittuvuuksia ja optimoimaan mallien kustannuksia, mikä parantaa puolustajien toimintamahdollisuuksia. <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 1,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1512,
+  "output_tokens": 229,
+  "sources": [
+    {
+      "title": "Until breathing feels good",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "source_name": "MIT Technology Review — AI"
+    },
+    {
+      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "source_name": "Microsoft Security Blog"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-01",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään keskeinen uutinen käsitteli Yhdysvalloissa suunnitteilla olevaa muutosta, jonka myötä BLM aikoo höllentää maastoliikennesääntöjään. Tämä voi synnyttää ongelmia teillä suoritettavassa metsästyksessä, kun sivuvaunulliset mönkijät yleistyvät.</p>\n<h2>Tärkeimmät uutiset</h2>\n<p>Ei tärkeitä uutisia tänään.</p>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>Outdoor Life -podcastin jaksossa otettiin esille Bureau of Land Managementin (BLM) suunnitelma lieventää maastoliikennesääntöjään. Muutokset voivat lisätä tienvarsilla tapahtuvaa metsästystä, mikä herättää huolta. <a href=\"https://www.outdoorlife.com/conservation/road-hunting-problem-podcast/\">Lue lisää</a></li>\n</ul>\n",
+  "item_count": 1,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1431,
+  "output_tokens": 202,
+  "sources": [
+    {
+      "title": "‘I Couldn’t Escape the Side-by-Sides.’ Here’s Why We’re About to Have a Road Hunting Problem",
+      "url": "https://www.outdoorlife.com/conservation/road-hunting-problem-podcast/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "A Bad Shot on a Buffalo Hunt Nearly Cost Me My Life",
+      "url": "https://www.outdoorlife.com/hunting/bad-shot-on-a-cape-buffalo-hunt-nearly-cost-me-my-life/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "These 10 Fishing Gear Hacks Will Save Money and Help You Catch More Fish",
+      "url": "https://www.outdoorlife.com/fishing/10-fishing-gear-hacks-will-save-you-money/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}
