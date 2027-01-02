@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-02",
+  "transcript": "Hyvää huomenta ja tervetuloa päivän uutiskatsaukseen. Aloitamme politiikalla: Saksan liittokansleri Friedrich Merz on kokenut vuoden 2026 haasteelliseksi, ja ennusteet vuodelle 2027 eivät lupaa helpotusta. Merzin hallinnolla on historiallisen alhaiset hyväksyntäluvut, ja hän on joutunut isoon kiistaan EU-kumppaneiden kanssa liittyen Ukrainan rahoitukseen. Tämä voi vaikuttaa merkittävästi Saksan ja myös koko EU:n kykyyn tehdä yhtenäisiä päätöksiä ja vaikuttaa Euroopan poliittiseen tasapainoon. Tämä tilanne on seurattava, sillä se voi muuttaa EU:n sisäistä dynamiikkaa.\n\nLähde: DW News.\n\nToisena ajankohtaisena aiheenamme on EU:n päätös lopettaa venäläisen nesteytetyn maakaasun, eli LNG:n, tuonti. Tämä päätös astui voimaan ja liittyy eurooppalaisiin toimiin katkaista energiariippuvuus Venäjästä Ukrainan sodan vuoksi. Muutoksen odotetaan vaikuttavan energiaturvallisuuteen, hintatasoon ja erityisesti Itä-Euroopan ja Pohjoismaiden, kuten Suomen, kaasumarkkinoihin. Jäsenvaltioiden on nyt kiireesti etsittävä vaihtoehtoisia energialähteitä ja kehitettävä infrastruktuuria huoltovarmuuden ylläpitämiseksi.\n\nLähde: The Local Sweden.",
+  "topics": [
+    {
+      "title": "DW News. . Historically low approval ratings, a clash with EU partners over Ukraine funding and more delays on reform. German Chancellor Friedrich Merz may have had a tough 2026, but here's why 2027 could even get worse. #dwgermanpolitics - Facebook",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSUd3eGluVDRnLTE1emlaNHYtNzM4cXotWXJjUTNYaVk3RzRLZkQ5UUozMHRDS2twMmI1blZLXy1BWTFEM1NNUU5HTXFuOThuV0xqaHJrLTBjT1ZoVHJDTnJlS2VtblItUWZNLWplLXh5S2tfcUQwVmo1ZVJ2ZlMtcGVwSjE3Q3V5QTFrczQ1R1dpa1Z2Rk8zZEEtOFJVN1NldVBKX0pVbVFBUy1BVmk5SURnemFqQVRqX3hFaHdzUzNMcUNkYXBEak9tV1kyRkFqYlg2VXU1dUxaMTRUdzd0OQ?oc=5",
+      "source_name": "Google News: EU budget",
+      "summary": "DW News. . Historically low approval ratings, a clash with EU partners over Ukraine funding and more delays on reform. German Chancellor Friedrich Merz may have had a tough 2026, but here's why 2027 could even get worse. #dwgermanpolitics&nbsp;&nbsp;Facebook",
+      "event_key": "saksan-merz-paatelma-eu-ukraina-rahoitus",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "Saksan liittokanslerin heikko asema ja kiista EU:n Ukrainan-rahoituksesta vaikuttavat suoraan siihen, miten EU pystyy jatkossa rahoittamaan Ukrainaa ja viemään läpi päätöksiä.",
+      "stream": "politiikka",
+      "digest": "politiikka/2027-01-02.html",
+      "speech": "Hyvää huomenta ja tervetuloa päivän uutiskatsaukseen. Aloitamme politiikalla: Saksan liittokansleri Friedrich Merz on kokenut vuoden 2026 haasteelliseksi, ja ennusteet vuodelle 2027 eivät lupaa helpotusta. Merzin hallinnolla on historiallisen alhaiset hyväksyntäluvut, ja hän on joutunut isoon kiistaan EU-kumppaneiden kanssa liittyen Ukrainan rahoitukseen. Tämä voi vaikuttaa merkittävästi Saksan ja myös koko EU:n kykyyn tehdä yhtenäisiä päätöksiä ja vaikuttaa Euroopan poliittiseen tasapainoon. Tämä tilanne on seurattava, sillä se voi muuttaa EU:n sisäistä dynamiikkaa.\n\nLähde: DW News."
+    },
+    {
+      "title": "EU ban on Russian LNG imports comes into effect",
+      "source_url": "https://www.thelocal.se/20270101/eu-ban-on-russian-lng-imports-comes-into-effect",
+      "source_name": "The Local Sweden",
+      "summary": "The European Union ended imports of Russian liquefied natural gas (LNG) on Friday, as it moves to fully wean itself off Russian energy imports following Moscow's invasion of Ukraine.",
+      "event_key": "eu-venajan-lng-tuontikielto-voimaan",
+      "score": 0,
+      "relevance": 5,
+      "why_relevant": "Venäläisen LNG:n tuonnin päättyminen on merkittävä askel EU:n energiapolitiikassa ja voi vaikuttaa kaasumarkkinoihin, hintatasoon ja huoltovarmuuteen myös Suomessa.",
+      "stream": "politiikka",
+      "digest": "politiikka/2027-01-02.html",
+      "speech": "Toisena ajankohtaisena aiheenamme on EU:n päätös lopettaa venäläisen nesteytetyn maakaasun, eli LNG:n, tuonti. Tämä päätös astui voimaan ja liittyy eurooppalaisiin toimiin katkaista energiariippuvuus Venäjästä Ukrainan sodan vuoksi. Muutoksen odotetaan vaikuttavan energiaturvallisuuteen, hintatasoon ja erityisesti Itä-Euroopan ja Pohjoismaiden, kuten Suomen, kaasumarkkinoihin. Jäsenvaltioiden on nyt kiireesti etsittävä vaihtoehtoisia energialähteitä ja kehitettävä infrastruktuuria huoltovarmuuden ylläpitämiseksi.\n\nLähde: The Local Sweden."
+    }
+  ],
+  "input_hash": "a273c56865c4d9dc53434c5e18e53382e30213cf46e7d0ed116e83095f1da523"
+}

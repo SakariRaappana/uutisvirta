@@ -1,0 +1,39 @@
+{
+  "date": "2027-01-02",
+  "stream_slug": "era-seikkailu",
+  "stream_name": "Erä & seikkailu",
+  "body_html": "<h2>Päivän yhteenveto</h2>\n<p>Tänään huomiota kiinnittävät ampuma-aseisiin liittyvät varusteet ja ammunnan tarkkuusvinkit, kuten haulikon valinta ja pitkän matkan ammuntaan sopivat varusteet. Lisäksi eräseikkailu vie meidät historian poluille, kun kirjoittaja seuraa Jack Londonin jalanjälkiä Klondikelle.</p>\n<h2>Tärkeimmät uutiset</h2>\n<h2>Lyhytmaininnat</h2>\n<ul>\n<li>\n<p>Jos etsit oikeaa haulikkoa, joka sopii vartalotyyppiisi ja ampumistyylisi, Outdoor Life tarjoaa käytännön vinkkejä oikean aseen valitsemiseen. <a href=\"https://www.outdoorlife.com/guns/how-to-find-a-shotgun-that-actually-fits-you/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Outdoor Life on testannut ja valinnut parhaat uudet varusteet pitkän matkan ammuntaan ja tarkkuusammuntaan. Näihin kuuluvat muun muassa suosituimmat ampuma- ja metsästystuotteet. <a href=\"https://www.outdoorlife.com/gear/best-long-range-shooting-gear/\">Lue lisää</a></p>\n</li>\n<li>\n<p>Kirjoittaja ja hänen tyttöystävänsä seurasivat Jack Londonin historiallista reittiä Klondiken kultaryntäyksen paikoille Yukoniin. Tällä matkalla he inspiroituivat Jack Londonin kirjoituksista ja Klondiken kultaryntäyksen historiasta. <a href=\"https://www.outdoorlife.com/adventure/i-retraced-jack-londons-journey-to-the-klondike/\">Lue lisää</a></p>\n</li>\n</ul>\n",
+  "item_count": 3,
+  "model": "gpt-4o-2024-08-06",
+  "input_tokens": 1608,
+  "output_tokens": 354,
+  "sources": [
+    {
+      "title": "‘Massacre at Jackson’s Canyon.’ Revisiting the Dark Days of Predator Poisoning and an Eagle Mass Die Off",
+      "url": "https://www.outdoorlife.com/conservation/massacre-at-jacksons-canyon-revisiting-the-dark-days-of-predator-poisoning-and-a-mass-eagle-die-off/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "How to Find a Shotgun That Actually Fits You",
+      "url": "https://www.outdoorlife.com/guns/how-to-find-a-shotgun-that-actually-fits-you/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "The Best Long-Range Shooting and Hunting Gear, Chosen By Our Shooting Editor",
+      "url": "https://www.outdoorlife.com/gear/best-long-range-shooting-gear/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "One Shot Ended Jack O’Connor’s Lifelong Search for This Big Game Trophy",
+      "url": "https://www.outdoorlife.com/hunting/oconnor-whitetail-buck-northwest/",
+      "source_name": "Outdoor Life"
+    },
+    {
+      "title": "I Retraced Jack London’s Journey to the Klondike",
+      "url": "https://www.outdoorlife.com/adventure/i-retraced-jack-londons-journey-to-the-klondike/",
+      "source_name": "Outdoor Life"
+    }
+  ],
+  "homepage_candidates": [],
+  "briefing_items": []
+}

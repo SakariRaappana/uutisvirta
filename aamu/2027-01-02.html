@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aamukatsaus 2027-01-02 · Uutisvirta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #F0F1EB;
+      --surface: #E7E9E2;
+      --border: #C6CAC0;
+      --rule: #1B1D19;
+      --text: #191C18;
+      --muted: #6A6F65;
+      --accent: #3A6558;
+      --accent-pale: #C6D8D3;
+      --accent-border: #7AB0A4;
+      --stamp: #8A4C34;
+      --font-mono: "Courier Prime", "Courier New", Courier, monospace;
+      --font-serif: "Lora", Georgia, serif;
+      --font-display: "Playfair Display", Georgia, serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121519;
+        --surface: #1A1E22;
+        --border: #282D31;
+        --rule: #D8DDD8;
+        --text: #DCE1DC;
+        --muted: #787E78;
+        --accent: #78B8AB;
+        --accent-pale: #182824;
+        --accent-border: #3D7068;
+        --stamp: #C07A5A;
+      }
+    }
+
+    html { font-size: 18px; }
+    body {
+      font-family: var(--font-serif);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── MASTHEAD ───────────────────────────── */
+    .site-header {
+      border-top: 3px solid var(--rule);
+    }
+    .masthead-row {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0.6rem 1.5rem 0.55rem;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .logo {
+      font-family: var(--font-mono);
+      font-size: 1rem;
+      font-weight: bold;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .masthead-date {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+    .nav-strip {
+      border-top: 1px solid var(--border);
+      border-bottom: 2px solid var(--rule);
+      padding: 0.45rem 1.5rem;
+    }
+    .nav-strip nav {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      gap: 1.75rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .nav-strip a {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .nav-strip a:hover { color: var(--accent); }
+    .nav-strip a.active {
+      color: var(--text);
+      border-bottom: 1.5px solid var(--text);
+    }
+
+    /* ── PAGE ───────────────────────────────── */
+    .page {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 1.75rem 1.5rem 5rem;
+    }
+
+    /* ── TYPOGRAPHY ─────────────────────────── */
+    h1 {
+      font-family: var(--font-display);
+      font-size: 2.1rem;
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      margin-bottom: 0.2rem;
+      text-wrap: balance;
+    }
+    h2 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.32;
+      margin: 2rem 0 0.65rem;
+      text-wrap: balance;
+    }
+    h3 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 400;
+      margin: 1.5rem 0 0.4rem;
+    }
+    p { margin-bottom: 0.9rem; max-width: 68ch; }
+    p:last-child { margin-bottom: 0; }
+    ul, ol { padding-left: 1.4rem; margin-bottom: 0.85rem; }
+    li { margin-bottom: 0.25rem; }
+    a { color: var(--accent); }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.83em;
+      background: var(--surface);
+      padding: 0.1em 0.35em;
+      border: 1px solid var(--border);
+    }
+    hr { border: none; border-top: 1px solid var(--border); margin: 1.75rem 0; }
+
+    /* ── META BAR ───────────────────────────── */
+    .meta {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .meta span + span::before { content: " · "; }
+
+    /* ── DIGEST BODY (Markdown-rendered content) ── */
+    .digest-body h2 {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: normal;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-top: 2px solid var(--text);
+      padding-top: 0.55rem;
+      margin: 2.2rem 0 1.2rem;
+    }
+    .digest-body h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.32;
+      margin: 0 0 0.7rem;
+      text-wrap: balance;
+    }
+
+    /* ── DEEP DIVE (JS-injected wrapper around h3 blocks) ── */
+    .deep-dive {
+      background: var(--accent-pale);
+      border-left: 3px solid var(--accent-border);
+      padding: 1.1rem 1.4rem 1.1rem 1.2rem;
+      margin-bottom: 1.25rem;
+    }
+    .deep-dive p { font-size: 0.97rem; }
+    .deep-dive p:last-child { margin-bottom: 0; }
+
+    /* ── BRIEF LIST (JS-injected class on ul) ── */
+    .brief-list { list-style: none; padding: 0; }
+    .brief-list li {
+      padding: 0.72rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+      line-height: 1.56;
+      max-width: 68ch;
+    }
+    .brief-list li:last-child { border-bottom: none; }
+
+    /* ── DAY NAV ────────────────────────────── */
+    .day-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+    .day-nav a { color: var(--accent); text-decoration: none; }
+    .day-nav a:hover { text-decoration: underline; }
+
+    /* ── ARCHIVE LIST ───────────────────────── */
+    .archive-list { list-style: none; padding: 0; border-top: 2px solid var(--text); }
+    .archive-list li {
+      display: flex;
+      gap: 1.5rem;
+      align-items: baseline;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .archive-list li:last-child { border-bottom: none; }
+    .archive-list .date {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      min-width: 6rem;
+      flex-shrink: 0;
+      letter-spacing: 0.04em;
+    }
+    .archive-list a { color: var(--text); font-size: 0.93rem; text-decoration: none; }
+    .archive-list a:hover { color: var(--accent); }
+
+    /* ── STREAM CARDS ───────────────────────── */
+    .stream-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 0;
+      border-top: 2px solid var(--text);
+    }
+    .stream-card {
+      padding: 1.1rem 2rem 1.1rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .stream-card h2 {
+      font-size: 1rem;
+      margin-top: 0;
+      margin-bottom: 0.2rem;
+      font-weight: 400;
+    }
+    .stream-card h2 a { color: var(--text); text-decoration: none; }
+    .stream-card h2 a:hover { color: var(--accent); }
+    .stream-card .last-updated {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+    .stream-card .last-updated a { color: var(--accent); text-decoration: none; }
+
+    /* ── SOURCES ────────────────────────────── */
+    details {
+      margin-top: 2.5rem;
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }
+    details summary {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      cursor: pointer;
+      list-style: none;
+    }
+    details[open] summary { margin-bottom: 0.6rem; }
+    .source-list { list-style: none; padding: 0; margin-top: 0.4rem; }
+    .source-list li {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .source-list a { color: var(--accent); text-decoration: none; }
+    .source-list a:hover { text-decoration: underline; }
+
+    /* ── DAY SECTION (collapsible per-day digest) ── */
+    .day-section {
+      margin-top: 0;
+      border-top: 2px solid var(--rule);
+      padding-top: 0;
+    }
+    .day-section > summary {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--text);
+      text-transform: none;
+      padding: 1.25rem 0 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 0;
+    }
+    .day-section > summary::-webkit-details-marker { display: none; }
+    .day-section > summary::after {
+      content: "▾";
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+    .day-section:not([open]) > summary::after { content: "▸"; }
+    .day-section-body { padding-bottom: 2.5rem; }
+
+    /* ── ARCHIVE SECTION ────────────────────── */
+    .archive-section {
+      margin-top: 0;
+      border-top: 2px solid var(--rule);
+      padding-top: 0;
+    }
+    .archive-section > summary {
+      padding: 0.9rem 0;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+    .archive-section > summary::-webkit-details-marker { display: none; }
+    .archive-list--plain { border-top: none; margin-top: 0.25rem; }
+
+    /* ── DAY SPACER ─────────────────────────── */
+    .day-spacer {
+      height: 0;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="masthead-row">
+      <a href="../index.html" class="logo">Uutisvirta</a>
+      <span class="masthead-date" id="site-date"></span>
+    </div>
+    <div class="nav-strip">
+      <nav>
+        
+        <a href="../datascience-konsultointi/index.html"
+           >
+          Datascience konsultointi
+        </a>
+        
+        <a href="../era-seikkailu/index.html"
+           >
+          Erä &amp; seikkailu
+        </a>
+        
+        <a href="../politiikka/index.html"
+           >
+          Politiikka
+        </a>
+        
+      </nav>
+    </div>
+  </header>
+  <main class="page">
+    
+<h1>Aamukatsaus <time>2027-01-02</time></h1>
+
+
+
+<section id="nosto-1">
+  <h2>1. DW News. . Historically low approval ratings, a clash with EU partners over Ukraine funding and more delays on reform. German Chancellor Friedrich Merz may have had a tough 2026, but here&#39;s why 2027 could even get worse. #dwgermanpolitics - Facebook</h2>
+  <p>Hyvää huomenta ja tervetuloa päivän uutiskatsaukseen. Aloitamme politiikalla: Saksan liittokansleri Friedrich Merz on kokenut vuoden 2026 haasteelliseksi, ja ennusteet vuodelle 2027 eivät lupaa helpotusta. Merzin hallinnolla on historiallisen alhaiset hyväksyntäluvut, ja hän on joutunut isoon kiistaan EU-kumppaneiden kanssa liittyen Ukrainan rahoitukseen. Tämä voi vaikuttaa merkittävästi Saksan ja myös koko EU:n kykyyn tehdä yhtenäisiä päätöksiä ja vaikuttaa Euroopan poliittiseen tasapainoon. Tämä tilanne on seurattava, sillä se voi muuttaa EU:n sisäistä dynamiikkaa.</p><p>Lähde: DW News.</p>
+  <p><a href="../politiikka/2027-01-02.html">Lue päivän digesti</a> · <a href="https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSUd3eGluVDRnLTE1emlaNHYtNzM4cXotWXJjUTNYaVk3RzRLZkQ5UUozMHRDS2twMmI1blZLXy1BWTFEM1NNUU5HTXFuOThuV0xqaHJrLTBjT1ZoVHJDTnJlS2VtblItUWZNLWplLXh5S2tfcUQwVmo1ZVJ2ZlMtcGVwSjE3Q3V5QTFrczQ1R1dpa1Z2Rk8zZEEtOFJVN1NldVBKX0pVbVFBUy1BVmk5SURnemFqQVRqX3hFaHdzUzNMcUNkYXBEak9tV1kyRkFqYlg2VXU1dUxaMTRUdzd0OQ?oc=5">Google News: EU budget</a></p>
+</section>
+
+<section id="nosto-2">
+  <h2>2. EU ban on Russian LNG imports comes into effect</h2>
+  <p>Toisena ajankohtaisena aiheenamme on EU:n päätös lopettaa venäläisen nesteytetyn maakaasun, eli LNG:n, tuonti. Tämä päätös astui voimaan ja liittyy eurooppalaisiin toimiin katkaista energiariippuvuus Venäjästä Ukrainan sodan vuoksi. Muutoksen odotetaan vaikuttavan energiaturvallisuuteen, hintatasoon ja erityisesti Itä-Euroopan ja Pohjoismaiden, kuten Suomen, kaasumarkkinoihin. Jäsenvaltioiden on nyt kiireesti etsittävä vaihtoehtoisia energialähteitä ja kehitettävä infrastruktuuria huoltovarmuuden ylläpitämiseksi.</p><p>Lähde: The Local Sweden.</p>
+  <p><a href="../politiikka/2027-01-02.html">Lue päivän digesti</a> · <a href="https://www.thelocal.se/20270101/eu-ban-on-russian-lng-imports-comes-into-effect">The Local Sweden</a></p>
+</section>
+
+<button type="button" id="copy">Kopioi katsaus</button>
+<output id="copied" aria-live="polite"></output>
+<script>
+document.getElementById('copy').onclick = async function () {
+  const topics = [{"digest": "politiikka/2027-01-02.html", "event_key": "saksan-merz-paatelma-eu-ukraina-rahoitus", "relevance": 5, "score": 0, "source_name": "Google News: EU budget", "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSUd3eGluVDRnLTE1emlaNHYtNzM4cXotWXJjUTNYaVk3RzRLZkQ5UUozMHRDS2twMmI1blZLXy1BWTFEM1NNUU5HTXFuOThuV0xqaHJrLTBjT1ZoVHJDTnJlS2VtblItUWZNLWplLXh5S2tfcUQwVmo1ZVJ2ZlMtcGVwSjE3Q3V5QTFrczQ1R1dpa1Z2Rk8zZEEtOFJVN1NldVBKX0pVbVFBUy1BVmk5SURnemFqQVRqX3hFaHdzUzNMcUNkYXBEak9tV1kyRkFqYlg2VXU1dUxaMTRUdzd0OQ?oc=5", "speech": "Hyv\u00e4\u00e4 huomenta ja tervetuloa p\u00e4iv\u00e4n uutiskatsaukseen. Aloitamme politiikalla: Saksan liittokansleri Friedrich Merz on kokenut vuoden 2026 haasteelliseksi, ja ennusteet vuodelle 2027 eiv\u00e4t lupaa helpotusta. Merzin hallinnolla on historiallisen alhaiset hyv\u00e4ksynt\u00e4luvut, ja h\u00e4n on joutunut isoon kiistaan EU-kumppaneiden kanssa liittyen Ukrainan rahoitukseen. T\u00e4m\u00e4 voi vaikuttaa merkitt\u00e4v\u00e4sti Saksan ja my\u00f6s koko EU:n kykyyn tehd\u00e4 yhten\u00e4isi\u00e4 p\u00e4\u00e4t\u00f6ksi\u00e4 ja vaikuttaa Euroopan poliittiseen tasapainoon. T\u00e4m\u00e4 tilanne on seurattava, sill\u00e4 se voi muuttaa EU:n sis\u00e4ist\u00e4 dynamiikkaa.\n\nL\u00e4hde: DW News.", "stream": "politiikka", "summary": "DW News. . Historically low approval ratings, a clash with EU partners over Ukraine funding and more delays on reform. German Chancellor Friedrich Merz may have had a tough 2026, but here\u0027s why 2027 could even get worse. #dwgermanpolitics\u0026nbsp;\u0026nbsp;Facebook", "title": "DW News. . Historically low approval ratings, a clash with EU partners over Ukraine funding and more delays on reform. German Chancellor Friedrich Merz may have had a tough 2026, but here\u0027s why 2027 could even get worse. #dwgermanpolitics - Facebook", "why_relevant": "Saksan liittokanslerin heikko asema ja kiista EU:n Ukrainan-rahoituksesta vaikuttavat suoraan siihen, miten EU pystyy jatkossa rahoittamaan Ukrainaa ja viem\u00e4\u00e4n l\u00e4pi p\u00e4\u00e4t\u00f6ksi\u00e4."}, {"digest": "politiikka/2027-01-02.html", "event_key": "eu-venajan-lng-tuontikielto-voimaan", "relevance": 5, "score": 0, "source_name": "The Local Sweden", "source_url": "https://www.thelocal.se/20270101/eu-ban-on-russian-lng-imports-comes-into-effect", "speech": "Toisena ajankohtaisena aiheenamme on EU:n p\u00e4\u00e4t\u00f6s lopettaa ven\u00e4l\u00e4isen nesteytetyn maakaasun, eli LNG:n, tuonti. T\u00e4m\u00e4 p\u00e4\u00e4t\u00f6s astui voimaan ja liittyy eurooppalaisiin toimiin katkaista energiariippuvuus Ven\u00e4j\u00e4st\u00e4 Ukrainan sodan vuoksi. Muutoksen odotetaan vaikuttavan energiaturvallisuuteen, hintatasoon ja erityisesti It\u00e4-Euroopan ja Pohjoismaiden, kuten Suomen, kaasumarkkinoihin. J\u00e4senvaltioiden on nyt kiireesti etsitt\u00e4v\u00e4 vaihtoehtoisia energial\u00e4hteit\u00e4 ja kehitett\u00e4v\u00e4 infrastruktuuria huoltovarmuuden yll\u00e4pit\u00e4miseksi.\n\nL\u00e4hde: The Local Sweden.", "stream": "politiikka", "summary": "The European Union ended imports of Russian liquefied natural gas (LNG) on Friday, as it moves to fully wean itself off Russian energy imports following Moscow\u0027s invasion of Ukraine.", "title": "EU ban on Russian LNG imports comes into effect", "why_relevant": "Ven\u00e4l\u00e4isen LNG:n tuonnin p\u00e4\u00e4ttyminen on merkitt\u00e4v\u00e4 askel EU:n energiapolitiikassa ja voi vaikuttaa kaasumarkkinoihin, hintatasoon ja huoltovarmuuteen my\u00f6s Suomessa."}];
+  const text = topics.map((topic, index) => [
+    (index + 1) + '. ' + topic.title, topic.speech, topic.source_url,
+    new URL('../' + topic.digest, location.href).href
+  ].join('\n')).join('\n\n');
+  try {
+    await navigator.clipboard.writeText('Aamukatsaus 2027-01-02\n\n' + text);
+    document.getElementById('copied').textContent = 'Katsaus kopioitu.';
+  } catch {
+    document.getElementById('copied').textContent = 'Kopiointi estyi. Voit valita ja kopioida tekstin sivulta.';
+  }
+};
+</script>
+
+
+  </main>
+  <script>
+    (function() {
+      var d = new Date();
+      var days = ['Su','Ma','Ti','Ke','To','Pe','La'];
+      var months = ['tammik.','helmik.','maalisk.','huhtik.','toukok.','kesäk.','heinäk.','elok.','syysk.','lokak.','marrask.','jouluk.'];
+      var el = document.getElementById('site-date');
+      if (el) el.textContent = days[d.getDay()] + ' ' + d.getDate() + '. ' + months[d.getMonth()] + ' ' + d.getFullYear();
+
+      document.querySelectorAll('a[href]').forEach(function(a) {
+        var href = a.getAttribute('href');
+        if (href && href.startsWith('http')) {
+          a.setAttribute('target', '_blank');
+          a.setAttribute('rel', 'noopener');
+        }
+      });
+
+      document.querySelectorAll('.digest-body').forEach(function(body) {
+        body.querySelectorAll('h3').forEach(function(h3) {
+          var div = document.createElement('div');
+          div.className = 'deep-dive';
+          h3.parentNode.insertBefore(div, h3);
+          div.appendChild(h3);
+          var next = div.nextSibling;
+          while (next && next.nodeName !== 'H2' && next.nodeName !== 'H3') {
+            var n = next.nextSibling;
+            div.appendChild(next);
+            next = n;
+          }
+        });
+        body.querySelectorAll('ul').forEach(function(ul) {
+          ul.classList.add('brief-list');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
